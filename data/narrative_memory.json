@@ -1,6 +1,1351 @@
 {
-    "last_updated": "2026-11-28T20:45:37.974160+00:00",
+    "last_updated": "2026-11-29T01:53:06.390655+00:00",
     "arcs": [
+        {
+            "arc_id": "de204a54-d579-4791-b30c-69b15f6f99bf",
+            "title": "Israeli strikes kill at least three, including",
+            "keywords": [
+                "gaza",
+                "includ",
+                "israeli",
+                "kill",
+                "least",
+                "strik",
+                "three",
+                "unrwa",
+                "worker"
+            ],
+            "entity_signature": "IL:PS:diplomacy:geopolitics:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-23T18:36:49.785998+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 8,
+            "chapter_titles": [
+                "Israeli strikes kill at least three, including UNRWA worker, in Gaza",
+                "Hamas security chief killed in Israeli air strike on Gaza City",
+                "Israeli air strike kills Hamas internal security chief in Gaza",
+                "Israeli strikes on Gaza kill senior Hamas security official and six other people, medics say",
+                "Israeli air strike kills senior Hamas security official in Gaza",
+                "Israeli strike kills senior Hamas security official and family in Gaza City",
+                "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+                "Hamas chief's last surviving son escapes Israeli strike in Gaza"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Middle East",
+                "France 24",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "9f48edaa-d080-4c37-8266-aa1ba32a3f12",
+            "title": "Two Italians killed in attack on Kuwait site",
+            "keywords": [
+                "attack",
+                "deni",
+                "involve",
+                "iran",
+                "italian",
+                "kill",
+                "kuwait",
+                "sit",
+                "two"
+            ],
+            "entity_signature": "IR:IT:attack:conflict:ir",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-26T20:23:09.497579+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "Two Italians killed in attack on Kuwait site, Iran denies involvement",
+                "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+                "Iran denies role in drone attack that killed Italians in Kuwait",
+                "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+                "Italians killed in Kuwait: Why is Iran denying responsibility?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Middle East",
+                "New York Times",
+                "Reuters",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "166d0530-100d-4e21-b33a-874b3edfd190",
+            "title": "Israel kills two MSF staff in targeted strike on",
+            "keywords": [
+                "clinic",
+                "gaza",
+                "israel",
+                "kill",
+                "msf",
+                "strik",
+                "target",
+                "two"
+            ],
+            "entity_signature": "IL:PS:conflict:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-28T03:43:56.998582+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "Israel kills two MSF staff in targeted strike on Gaza clinic",
+                "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+                "Israeli strike kills two Doctors Without Borders staff in Gaza",
+                "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+                "Israeli strike on Gaza kills two medics from Doctors Without Borders"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "af4c0cce-45f6-4ae3-ae24-868c7deb5ed7",
+            "title": "Argentina's bid to stop Falklands oil drilling",
+            "keywords": [
+                "argentina",
+                "bid",
+                "drill",
+                "falkland",
+                "oil",
+                "reject",
+                "stop"
+            ],
+            "entity_signature": "AR:IL:UK:ar:argentina",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-11-28T12:44:16.686042+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Argentina's bid to stop Falklands oil drilling rejected",
+                "Argentina fails to block UK-led oil drilling off Falkland Islands",
+                "International court rejects Argentina's bid to halt Falklands oil project"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News",
+                "SCMP",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9efb0f9d-4ff1-4f49-8bf6-ced4c9891568",
+            "title": "Nvidia Halts Sales to Southeast Asia as U.S",
+            "keywords": [
+                "asia",
+                "china",
+                "halt",
+                "nvidia",
+                "restric",
+                "sal",
+                "southeast",
+                "tighten"
+            ],
+            "entity_signature": "ASEAN:CN:US:asean:asean sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-26T20:23:09.497579+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+                "Nvidia hits pause on chip shipments to Southeast Asia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times",
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "86336530-5852-45db-be59-7b3528b88da5",
+            "title": "Death-sentenced Sheikh Hasina's planned return",
+            "keywords": [
+                "bangladesh",
+                "bind",
+                "death",
+                "edg",
+                "hasina",
+                "india",
+                "plann",
+                "put",
+                "return",
+                "sentenc"
+            ],
+            "entity_signature": "BD:IN:bangladesh:bd:death-",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-11-27T03:03:59.410946+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
+                "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "a1fedb72-62dd-4471-81cc-c95a7be5c71d",
+            "title": "Abroad, Spain's Leader Is a Left-Wing Hero. Will",
+            "keywords": [
+                "abroad",
+                "hero",
+                "hom",
+                "leader",
+                "left",
+                "los",
+                "power",
+                "spain",
+                "wing"
+            ],
+            "entity_signature": "ES:Donald:Donald Trump:abroad, spain's leader is a left-wing hero. will he:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-28T12:44:16.686042+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Abroad, Spain's Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+                "Spain's Election Could Oust Sánchez, a Left-Wing Hero Abroad"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "d6471122-f842-41c8-9657-057576c1f188",
+            "title": "Ruling party makes gains in Taiwan local",
+            "keywords": [
+                "china",
+                "elec",
+                "gain",
+                "local",
+                "mak",
+                "parti",
+                "rul",
+                "taiwan",
+                "watch"
+            ],
+            "entity_signature": "CN:TW:china:cn:governance",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Ruling party makes gains in Taiwan local elections watched by China",
+                "Threat from China looms large over Taiwan's local elections"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "f4f39ced-b797-4126-9281-db589c9c72aa",
+            "title": "Iran used Musk's Starlink in attacks on US",
+            "keywords": [
+                "attack",
+                "forc",
+                "iran",
+                "musk",
+                "report",
+                "starlink",
+                "used"
+            ],
+            "entity_signature": "IL:IR:US:Elon:Elon Musk",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Iran used Musk's Starlink in attacks on US forces, report says",
+                "Iran reportedly used Starlink in military operations against U.S."
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP",
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "ddd8dfa8-be28-471f-b9fb-19b50c1770e9",
+            "title": "Swiss tourist killed and British and Americans",
+            "keywords": [
+                "american",
+                "british",
+                "cameroon",
+                "elephant",
+                "injur",
+                "kill",
+                "swiss",
+                "tourist"
+            ],
+            "entity_signature": "CH:UK:US:and british and americans injured:ch",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-25T18:45:34.294581+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Swiss tourist killed and British and Americans injured by elephants in Cameroon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e3a536f8-37bb-4962-ae02-a3596c2e052c",
+            "title": "Sri Lankan asylum seeker killed himself after",
+            "keywords": [
+                "asylum",
+                "eswatini",
+                "kill",
+                "lankan",
+                "seeker",
+                "sent",
+                "sri"
+            ],
+            "entity_signature": "UK:asylum seeker:civilians & impacted communities:civilians & impacted communities (asylum seeker)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-25T18:45:34.294581+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0f4c1a22-f98d-4ff1-ad8d-609dfd2b0ecf",
+            "title": "At least 31 killed as fuel tanker crash ignites",
+            "keywords": [
+                "cairo",
+                "crash",
+                "fir",
+                "fuel",
+                "highway",
+                "ignit",
+                "kill",
+                "larg",
+                "least",
+                "tanker"
+            ],
+            "entity_signature": "EG:as fuel tanker crash ignites large fire:at least 31:economy",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-26T02:02:33.891526+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "366e0e0d-8379-4a33-adde-46c38c0813f3",
+            "title": "Thirty-one killed in massive fire as fuel tanker",
+            "keywords": [
+                "cairo",
+                "crash",
+                "fir",
+                "fuel",
+                "highway",
+                "kill",
+                "massiv",
+                "one",
+                "tanker",
+                "thirti"
+            ],
+            "entity_signature": "EG:eg:egypt:killed",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-26T11:18:26.665015+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "ae68e718-784f-42f9-8757-94c95c0e6627",
+            "title": "New Zealand's ruling coalition falls short of",
+            "keywords": [
+                "coali",
+                "fall",
+                "major",
+                "new",
+                "one",
+                "parliamentari",
+                "rul",
+                "seat",
+                "short",
+                "zealand"
+            ],
+            "entity_signature": "NZ:coalition falls short of parliamentary majority:governance:new zealand",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-27T03:03:59.410946+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Zealand's ruling coalition falls short of parliamentary majority by one seat"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "a1d16c76-d40f-4ac4-8e08-8181c5830bec",
+            "title": "New Zealand election: final results show ruling",
+            "keywords": [
+                "coali",
+                "elec",
+                "final",
+                "govern",
+                "minor",
+                "need",
+                "new",
+                "parti",
+                "result",
+                "rul"
+            ],
+            "entity_signature": "NZ:coalition needs minor party:election:final results show",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-27T03:03:59.410946+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Zealand election: final results show ruling coalition needs minor party to govern"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e0adbdd2-df55-445a-925c-8d587a728780",
+            "title": "Zelensky criticises 'strange' Trump-Putin",
+            "keywords": [
+                "criticis",
+                "friendship",
+                "interview",
+                "putin",
+                "strang",
+                "trump",
+                "zelenski"
+            ],
+            "entity_signature": "RU:UA:US:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-27T12:56:59.746047+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "a77f965a-1a04-401a-9320-ed56892c1a69",
+            "title": "Inside Saudi Arabia, Houthi attacks test",
+            "keywords": [
+                "arabia",
+                "attack",
+                "houthi",
+                "imag",
+                "insid",
+                "kingdom",
+                "saudi",
+                "secur",
+                "test"
+            ],
+            "entity_signature": "SA:attacks:collective_faction:houthi",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-27T12:56:59.746047+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "28bc841f-5a65-4859-87ef-10f30235d056",
+            "title": "Egyptian authorities arrest motorist over tanker",
+            "keywords": [
+                "arrest",
+                "authoriti",
+                "crash",
+                "egyptian",
+                "kill",
+                "motorist",
+                "tanker"
+            ],
+            "entity_signature": "EG:arrest:economy:eg",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-27T12:56:59.746047+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Egyptian authorities arrest motorist over tanker crash that killed 31"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "2e386637-fc76-40e1-96e0-dfc52806d405",
+            "title": "Weary of war but with no sign of backing down",
+            "keywords": [
+                "another",
+                "back",
+                "fac",
+                "kyiv",
+                "punish",
+                "sign",
+                "war",
+                "weari",
+                "winter"
+            ],
+            "entity_signature": "UA:conflict:geopolitics:of backing down, kyiv faces another punishing winter",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-27T21:51:14.993017+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Weary of war but with no sign of backing down, Kyiv faces another punishing winter"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "787c321e-9dc9-404e-bd68-64d7ca8ac9cc",
+            "title": "Climate Talks Imploded, but the 'Age of",
+            "keywords": [
+                "age",
+                "chief",
+                "climat",
+                "electric",
+                "energi",
+                "implod",
+                "roll",
+                "talk"
+            ],
+            "entity_signature": "climate:climate talks imploded, but the 'age of electricity' rolls on, energy chief says:diplomacy",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-11-27T21:51:14.993017+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Climate Talks Imploded, but the 'Age of Electricity' Rolls On, Energy Chief Says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "f56458fb-7b92-4ce0-b77f-61ce3ecd380c",
+            "title": "Could New Zealand head back to the polls? The new",
+            "keywords": [
+                "back",
+                "block",
+                "centrist",
+                "greav",
+                "head",
+                "hold",
+                "lara",
+                "new",
+                "parti",
+                "poll"
+            ],
+            "entity_signature": "NZ:block:could new zealand head back to the polls? the new centrist party on the:election",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-28T03:43:56.998582+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Could New Zealand head back to the polls? The new centrist party on the block holds the power| Lara Greaves"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "a87edb0a-9a48-4d3a-abe3-634056617515",
+            "title": "Adani Group seeks government nod to invest in",
+            "keywords": [
+                "adani",
+                "airlin",
+                "govern",
+                "group",
+                "invest",
+                "nod",
+                "seek"
+            ],
+            "entity_signature": "adani group:government nod:india regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-28T03:43:56.998582+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Adani Group seeks government nod to invest in airlines"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "abf8c6b3-3236-4a4c-a8e1-13992869386b",
+            "title": "Bombay High Court allows Tata Sons meet, says",
+            "keywords": [
+                "allow",
+                "bombay",
+                "court",
+                "final",
+                "high",
+                "meet",
+                "order",
+                "outcom",
+                "son",
+                "subject"
+            ],
+            "entity_signature": ", says outcome subject:bombay high court:bombay high court allows tata sons",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-28T03:43:56.998582+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Bombay High Court allows Tata Sons meet, says outcome subject to final orders"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "134f0bb4-aef9-48d8-a372-3314619ebe5a",
+            "title": "War in the Middle East: Surge of violence in",
+            "keywords": [
+                "bank",
+                "east",
+                "middl",
+                "occupi",
+                "surg",
+                "violenc",
+                "war",
+                "west"
+            ],
+            "entity_signature": "IL:PS:conflict:economy:geopolitics",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-28T12:44:16.686042+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "War in the Middle East: Surge of violence in occupied West Bank"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "7698bf15-4bb7-469f-9799-1db2ed8610a1",
+            "title": "Ukraine's Deep Strikes Grow in Scale and Scope",
+            "keywords": [
+                "across",
+                "beyond",
+                "deep",
+                "grow",
+                "russia",
+                "scal",
+                "scop",
+                "strik",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:Donald:Donald Trump:conflict",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-28T12:44:16.686042+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "516ca9e5-e3b2-4441-9190-a5893dfe5449",
+            "title": "Afghanistan school blast kills 7 students",
+            "keywords": [
+                "afghanistan",
+                "blast",
+                "injur",
+                "kill",
+                "school",
+                "student"
+            ],
+            "entity_signature": "AF:7 students, injures up:af:afghanistan",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Afghanistan school blast kills 7 students, injures up to 99"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "0da5289a-c166-419d-88a6-6454f22040eb",
+            "title": "United Fidelity Bank shut in biggest US bank",
+            "keywords": [
+                "asset",
+                "bank",
+                "biggest",
+                "buy",
+                "citizen",
+                "failur",
+                "fidel",
+                "first",
+                "shut",
+                "unit"
+            ],
+            "entity_signature": "US:assets:buys:citizens",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "dfd95ea6-f083-40e9-8264-2ab2e2492d64",
+            "title": "'Victory for democracy': Taiwan's ruling party",
+            "keywords": [
+                "best",
+                "decad",
+                "democraci",
+                "parti",
+                "result",
+                "rul",
+                "secur",
+                "taiwan",
+                "victori"
+            ],
+            "entity_signature": "TW:governance:party secures best result:rights",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Victory for democracy': Taiwan's ruling party secures best result in a decade"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e59c0d4b-7d23-4cbd-b200-580aa4eebbed",
+            "title": "Google told to cease building Belgian datacentre",
+            "keywords": [
+                "belgian",
+                "build",
+                "ceas",
+                "datacentr",
+                "googl",
+                "lack",
+                "permit",
+                "plann"
+            ],
+            "entity_signature": "BE:US:be:belgian datacentre:belgium",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google told to cease building Belgian datacentre over lack of planning permit"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "3821fdf5-02f4-4a41-b1e0-16800c12a878",
+            "title": "Ukraine restricts reporting on impact of Russian",
+            "keywords": [
+                "impact",
+                "report",
+                "restrict",
+                "russian",
+                "strik",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:ru:russia:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukraine restricts reporting on impact of Russian strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "19219dba-3b76-4090-9b49-d7dfbeb7e4af",
+            "title": "EPA says initial tests show no toxic lead",
+            "keywords": [
+                "contamina",
+                "detona",
+                "epa",
+                "follow",
+                "initial",
+                "iowa",
+                "lead",
+                "show",
+                "test",
+                "toxic"
+            ],
+            "entity_signature": "US:collective_faction:epa:epa says initial",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EPA says initial tests show no toxic lead contamination in Iowa following detonation"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "1af267e5-2c93-47fc-875a-a1a81d73aa39",
+            "title": "Sakana AI's CEO says its homegrown models are",
+            "keywords": [
+                "ai",
+                "ceo",
+                "homegrown",
+                "japan",
+                "model",
+                "nate",
+                "sakana",
+                "secur"
+            ],
+            "entity_signature": "JP:japan:japan sovereign authorities:jp",
+            "category": "Tech",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sakana AI's CEO says its homegrown models are about more than Japan's national security"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "9f127cb1-d9ef-41b5-8a4a-e6356418069a",
+            "title": "An explosion at a school in eastern Afghanistan",
+            "keywords": [
+                "afghanistan",
+                "eastern",
+                "explosion",
+                "kill",
+                "school",
+                "wound"
+            ],
+            "entity_signature": "AF:10, wounds 110:af:afghanistan",
+            "category": "National",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "An explosion at a school in eastern Afghanistan kills 10, wounds 110"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "c31455b4-029f-4732-b04b-b5724cb00ecc",
+            "title": "Samsung is testing a feature that changes the",
+            "keywords": [
+                "alreadi",
+                "angl",
+                "chang",
+                "featur",
+                "photo",
+                "samsung",
+                "taken",
+                "test"
+            ],
+            "entity_signature": "feature that changes the angle of photos you've already taken:north america regional stakeholders:samsung",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Samsung is testing a feature that changes the angle of photos you've already taken"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "976c2e23-416d-48cc-8dd4-35c27b8e7d8d",
+            "title": "Pakistani intruder arrested along LoC in J-K's",
+            "keywords": [
+                "along",
+                "arrest",
+                "intruder",
+                "loc",
+                "pakistani",
+                "poonch"
+            ],
+            "entity_signature": "PK:along loc:arrested:civilians & impacted communities",
+            "category": "National",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Pakistani intruder arrested along LoC in J-K's Poonch"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "723d1c78-e956-4087-83be-2d20eb606c8b",
+            "title": "Backing Delimitation doesn't mean tie-up with",
+            "keywords": [
+                "back",
+                "bjp",
+                "delimita",
+                "dmk",
+                "doesn",
+                "kanimozhi",
+                "mean",
+                "tie"
+            ],
+            "entity_signature": "backing:delimitation doesn't mean tie-up:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Backing Delimitation doesn't mean tie-up with BJP, says DMK's Kanimozhi"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "16fb26c9-3cb8-460a-b77d-c316e75baad4",
+            "title": "'EC captured, now Delimitation Commission': Rahul",
+            "keywords": [
+                "bill",
+                "captur",
+                "cec",
+                "commission",
+                "delimita",
+                "gandhi",
+                "gyanesh",
+                "kumar",
+                "now",
+                "propos"
+            ],
+            "entity_signature": "collective_faction:commission:ec",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'EC captured, now Delimitation Commission': Rahul Gandhi targets Gyanesh Kumar as bill proposes CEC role"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "400a2c2b-e0c0-4b3c-a272-fc4154369cba",
+            "title": "'Is this not betrayal': Prakash Raj urges DMK",
+            "keywords": [
+                "betrayal",
+                "chief",
+                "delimita",
+                "dmk",
+                "prakash",
+                "raj",
+                "rethink",
+                "stalin",
+                "stanc"
+            ],
+            "entity_signature": "dmk chief stalin:india regional stakeholders:prakash raj",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-28T20:45:37.548573+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Is this not betrayal': Prakash Raj urges DMK chief Stalin to rethink delimitation stance"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "9fcf00fa-d747-4c87-a7fe-3b789029f00b",
+            "title": "Israel's Netanyahu proposes rival Eisenkot serve",
+            "keywords": [
+                "eisenkot",
+                "first",
+                "israel",
+                "netanyahu",
+                "premiership",
+                "propos",
+                "rival",
+                "rotat",
+                "serv"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "1b285f8e-452c-43d1-ac99-f3411adca379",
+            "title": "'They just kept killing': Ex-president's murder",
+            "keywords": [
+                "drug",
+                "just",
+                "kept",
+                "kill",
+                "memori",
+                "murder",
+                "open",
+                "president",
+                "trial",
+                "violent"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:conflict:election",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "2ac4ec0f-b5d9-4e7c-bd33-d3c850ca9266",
+            "title": "Iran war live: Tanker on fire in Hormuz as",
+            "keywords": [
+                "continu",
+                "fight",
+                "fir",
+                "hormuz",
+                "iran",
+                "tanker",
+                "war",
+                "yemen"
+            ],
+            "entity_signature": "IR:conflict:fire:geopolitics",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "cb9399de-8e74-48ae-9138-c321993a005c",
+            "title": "Iran warns Iraq against becoming Trump's",
+            "keywords": [
+                "amid",
+                "becom",
+                "border",
+                "crackdown",
+                "instru",
+                "iran",
+                "iraq",
+                "trump"
+            ],
+            "entity_signature": "IR:Donald:Donald Trump:election:ir",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran warns Iraq against becoming Trump's 'instrument' amid border crackdown"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "6706db0a-971a-4ac4-8f88-6f108a9a5c59",
+            "title": "Surging prices, stagnant wages hit household",
+            "keywords": [
+                "budget",
+                "hit",
+                "household",
+                "pric",
+                "stagnant",
+                "surg",
+                "wag"
+            ],
+            "entity_signature": "economics:economy:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-11-29T01:53:06.103664+00:00",
+            "last_seen": "2026-11-29T01:53:06.103664+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Surging prices, stagnant wages hit household budget"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
         {
             "arc_id": "d9a388cf-db33-476b-8622-61bc79e2b246",
             "title": "Rubio Warned Officials About Nvidia Chief's",
@@ -159,283 +1504,6 @@
             ]
         },
         {
-            "arc_id": "de204a54-d579-4791-b30c-69b15f6f99bf",
-            "title": "Israeli strikes kill at least three, including",
-            "keywords": [
-                "gaza",
-                "includ",
-                "israeli",
-                "kill",
-                "least",
-                "strik",
-                "three",
-                "unrwa",
-                "worker"
-            ],
-            "entity_signature": "IL:PS:diplomacy:geopolitics:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-23T18:36:49.785998+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 8,
-            "chapter_titles": [
-                "Israeli strikes kill at least three, including UNRWA worker, in Gaza",
-                "Hamas security chief killed in Israeli air strike on Gaza City",
-                "Israeli air strike kills Hamas internal security chief in Gaza",
-                "Israeli strikes on Gaza kill senior Hamas security official and six other people, medics say",
-                "Israeli air strike kills senior Hamas security official in Gaza",
-                "Israeli strike kills senior Hamas security official and family in Gaza City",
-                "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-                "Hamas chief's last surviving son escapes Israeli strike in Gaza"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Middle East",
-                "France 24",
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "9f48edaa-d080-4c37-8266-aa1ba32a3f12",
-            "title": "Two Italians killed in attack on Kuwait site",
-            "keywords": [
-                "attack",
-                "deni",
-                "involve",
-                "iran",
-                "italian",
-                "kill",
-                "kuwait",
-                "sit",
-                "two"
-            ],
-            "entity_signature": "IR:IT:attack:conflict:ir",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-26T20:23:09.497579+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 5,
-            "chapter_titles": [
-                "Two Italians killed in attack on Kuwait site, Iran denies involvement",
-                "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-                "Iran denies role in drone attack that killed Italians in Kuwait",
-                "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-                "Italians killed in Kuwait: Why is Iran denying responsibility?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Middle East",
-                "New York Times",
-                "Reuters",
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "166d0530-100d-4e21-b33a-874b3edfd190",
-            "title": "Israel kills two MSF staff in targeted strike on",
-            "keywords": [
-                "clinic",
-                "gaza",
-                "israel",
-                "kill",
-                "msf",
-                "strik",
-                "target",
-                "two"
-            ],
-            "entity_signature": "IL:PS:conflict:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-28T03:43:56.998582+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 5,
-            "chapter_titles": [
-                "Israel kills two MSF staff in targeted strike on Gaza clinic",
-                "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-                "Israeli strike kills two Doctors Without Borders staff in Gaza",
-                "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-                "Israeli strike on Gaza kills two medics from Doctors Without Borders"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "9efb0f9d-4ff1-4f49-8bf6-ced4c9891568",
-            "title": "Nvidia Halts Sales to Southeast Asia as U.S",
-            "keywords": [
-                "asia",
-                "china",
-                "halt",
-                "nvidia",
-                "restric",
-                "sal",
-                "southeast",
-                "tighten"
-            ],
-            "entity_signature": "ASEAN:CN:US:asean:asean sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-26T20:23:09.497579+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-                "Nvidia hits pause on chip shipments to Southeast Asia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times",
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "86336530-5852-45db-be59-7b3528b88da5",
-            "title": "Death-sentenced Sheikh Hasina's planned return",
-            "keywords": [
-                "bangladesh",
-                "bind",
-                "death",
-                "edg",
-                "hasina",
-                "india",
-                "plann",
-                "put",
-                "return",
-                "sentenc"
-            ],
-            "entity_signature": "BD:IN:bangladesh:bd:death-",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-11-27T03:03:59.410946+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-                "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "af4c0cce-45f6-4ae3-ae24-868c7deb5ed7",
-            "title": "Argentina's bid to stop Falklands oil drilling",
-            "keywords": [
-                "argentina",
-                "bid",
-                "drill",
-                "falkland",
-                "oil",
-                "reject",
-                "stop"
-            ],
-            "entity_signature": "AR:IL:UK:ar:argentina",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-11-28T12:44:16.686042+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Argentina's bid to stop Falklands oil drilling rejected",
-                "Argentina fails to block UK-led oil drilling off Falkland Islands"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "a1fedb72-62dd-4471-81cc-c95a7be5c71d",
-            "title": "Abroad, Spain's Leader Is a Left-Wing Hero. Will",
-            "keywords": [
-                "abroad",
-                "hero",
-                "hom",
-                "leader",
-                "left",
-                "los",
-                "power",
-                "spain",
-                "wing"
-            ],
-            "entity_signature": "ES:Donald:Donald Trump:abroad, spain's leader is a left-wing hero. will he:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-28T12:44:16.686042+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Abroad, Spain's Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
-                "Spain's Election Could Oust Sánchez, a Left-Wing Hero Abroad"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "d6471122-f842-41c8-9657-057576c1f188",
-            "title": "Ruling party makes gains in Taiwan local",
-            "keywords": [
-                "china",
-                "elec",
-                "gain",
-                "local",
-                "mak",
-                "parti",
-                "rul",
-                "taiwan",
-                "watch"
-            ],
-            "entity_signature": "CN:TW:china:cn:governance",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Ruling party makes gains in Taiwan local elections watched by China",
-                "Threat from China looms large over Taiwan's local elections"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters",
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "ec447d73-24c9-4c07-93cb-e342c736b90a",
             "title": "Dozens killed in Myanmar military strikes on",
             "keywords": [
@@ -465,499 +1533,6 @@
             "sources_involved": [
                 "BBC News",
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "ddd8dfa8-be28-471f-b9fb-19b50c1770e9",
-            "title": "Swiss tourist killed and British and Americans",
-            "keywords": [
-                "american",
-                "british",
-                "cameroon",
-                "elephant",
-                "injur",
-                "kill",
-                "swiss",
-                "tourist"
-            ],
-            "entity_signature": "CH:UK:US:and british and americans injured:ch",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-25T18:45:34.294581+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Swiss tourist killed and British and Americans injured by elephants in Cameroon"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e3a536f8-37bb-4962-ae02-a3596c2e052c",
-            "title": "Sri Lankan asylum seeker killed himself after",
-            "keywords": [
-                "asylum",
-                "eswatini",
-                "kill",
-                "lankan",
-                "seeker",
-                "sent",
-                "sri"
-            ],
-            "entity_signature": "UK:asylum seeker:civilians & impacted communities:civilians & impacted communities (asylum seeker)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-25T18:45:34.294581+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "0f4c1a22-f98d-4ff1-ad8d-609dfd2b0ecf",
-            "title": "At least 31 killed as fuel tanker crash ignites",
-            "keywords": [
-                "cairo",
-                "crash",
-                "fir",
-                "fuel",
-                "highway",
-                "ignit",
-                "kill",
-                "larg",
-                "least",
-                "tanker"
-            ],
-            "entity_signature": "EG:as fuel tanker crash ignites large fire:at least 31:economy",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-26T02:02:33.891526+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "366e0e0d-8379-4a33-adde-46c38c0813f3",
-            "title": "Thirty-one killed in massive fire as fuel tanker",
-            "keywords": [
-                "cairo",
-                "crash",
-                "fir",
-                "fuel",
-                "highway",
-                "kill",
-                "massiv",
-                "one",
-                "tanker",
-                "thirti"
-            ],
-            "entity_signature": "EG:eg:egypt:killed",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-26T11:18:26.665015+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "ae68e718-784f-42f9-8757-94c95c0e6627",
-            "title": "New Zealand's ruling coalition falls short of",
-            "keywords": [
-                "coali",
-                "fall",
-                "major",
-                "new",
-                "one",
-                "parliamentari",
-                "rul",
-                "seat",
-                "short",
-                "zealand"
-            ],
-            "entity_signature": "NZ:coalition falls short of parliamentary majority:governance:new zealand",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-27T03:03:59.410946+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Zealand's ruling coalition falls short of parliamentary majority by one seat"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "a1d16c76-d40f-4ac4-8e08-8181c5830bec",
-            "title": "New Zealand election: final results show ruling",
-            "keywords": [
-                "coali",
-                "elec",
-                "final",
-                "govern",
-                "minor",
-                "need",
-                "new",
-                "parti",
-                "result",
-                "rul"
-            ],
-            "entity_signature": "NZ:coalition needs minor party:election:final results show",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-27T03:03:59.410946+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Zealand election: final results show ruling coalition needs minor party to govern"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e0adbdd2-df55-445a-925c-8d587a728780",
-            "title": "Zelensky criticises 'strange' Trump-Putin",
-            "keywords": [
-                "criticis",
-                "friendship",
-                "interview",
-                "putin",
-                "strang",
-                "trump",
-                "zelenski"
-            ],
-            "entity_signature": "RU:UA:US:Donald:Donald Trump",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-27T12:56:59.746047+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "a77f965a-1a04-401a-9320-ed56892c1a69",
-            "title": "Inside Saudi Arabia, Houthi attacks test",
-            "keywords": [
-                "arabia",
-                "attack",
-                "houthi",
-                "imag",
-                "insid",
-                "kingdom",
-                "saudi",
-                "secur",
-                "test"
-            ],
-            "entity_signature": "SA:attacks:collective_faction:houthi",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-27T12:56:59.746047+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "28bc841f-5a65-4859-87ef-10f30235d056",
-            "title": "Egyptian authorities arrest motorist over tanker",
-            "keywords": [
-                "arrest",
-                "authoriti",
-                "crash",
-                "egyptian",
-                "kill",
-                "motorist",
-                "tanker"
-            ],
-            "entity_signature": "EG:arrest:economy:eg",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-27T12:56:59.746047+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Egyptian authorities arrest motorist over tanker crash that killed 31"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "2e386637-fc76-40e1-96e0-dfc52806d405",
-            "title": "Weary of war but with no sign of backing down",
-            "keywords": [
-                "another",
-                "back",
-                "fac",
-                "kyiv",
-                "punish",
-                "sign",
-                "war",
-                "weari",
-                "winter"
-            ],
-            "entity_signature": "UA:conflict:geopolitics:of backing down, kyiv faces another punishing winter",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Weary of war but with no sign of backing down, Kyiv faces another punishing winter"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "787c321e-9dc9-404e-bd68-64d7ca8ac9cc",
-            "title": "Climate Talks Imploded, but the 'Age of",
-            "keywords": [
-                "age",
-                "chief",
-                "climat",
-                "electric",
-                "energi",
-                "implod",
-                "roll",
-                "talk"
-            ],
-            "entity_signature": "climate:climate talks imploded, but the 'age of electricity' rolls on, energy chief says:diplomacy",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Climate Talks Imploded, but the 'Age of Electricity' Rolls On, Energy Chief Says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "f56458fb-7b92-4ce0-b77f-61ce3ecd380c",
-            "title": "Could New Zealand head back to the polls? The new",
-            "keywords": [
-                "back",
-                "block",
-                "centrist",
-                "greav",
-                "head",
-                "hold",
-                "lara",
-                "new",
-                "parti",
-                "poll"
-            ],
-            "entity_signature": "NZ:block:could new zealand head back to the polls? the new centrist party on the:election",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-28T03:43:56.998582+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Could New Zealand head back to the polls? The new centrist party on the block holds the power| Lara Greaves"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "a87edb0a-9a48-4d3a-abe3-634056617515",
-            "title": "Adani Group seeks government nod to invest in",
-            "keywords": [
-                "adani",
-                "airlin",
-                "govern",
-                "group",
-                "invest",
-                "nod",
-                "seek"
-            ],
-            "entity_signature": "adani group:government nod:india regional stakeholders",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-28T03:43:56.998582+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Adani Group seeks government nod to invest in airlines"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "abf8c6b3-3236-4a4c-a8e1-13992869386b",
-            "title": "Bombay High Court allows Tata Sons meet, says",
-            "keywords": [
-                "allow",
-                "bombay",
-                "court",
-                "final",
-                "high",
-                "meet",
-                "order",
-                "outcom",
-                "son",
-                "subject"
-            ],
-            "entity_signature": ", says outcome subject:bombay high court:bombay high court allows tata sons",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-28T03:43:56.998582+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Bombay High Court allows Tata Sons meet, says outcome subject to final orders"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "134f0bb4-aef9-48d8-a372-3314619ebe5a",
-            "title": "War in the Middle East: Surge of violence in",
-            "keywords": [
-                "bank",
-                "east",
-                "middl",
-                "occupi",
-                "surg",
-                "violenc",
-                "war",
-                "west"
-            ],
-            "entity_signature": "IL:PS:conflict:economy:geopolitics",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-28T12:44:16.686042+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "War in the Middle East: Surge of violence in occupied West Bank"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "7698bf15-4bb7-469f-9799-1db2ed8610a1",
-            "title": "Ukraine's Deep Strikes Grow in Scale and Scope",
-            "keywords": [
-                "across",
-                "beyond",
-                "deep",
-                "grow",
-                "russia",
-                "scal",
-                "scop",
-                "strik",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:Donald:Donald Trump:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-28T12:44:16.686042+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -1019,97 +1594,6 @@
             ]
         },
         {
-            "arc_id": "516ca9e5-e3b2-4441-9190-a5893dfe5449",
-            "title": "Afghanistan school blast kills 7 students",
-            "keywords": [
-                "afghanistan",
-                "blast",
-                "injur",
-                "kill",
-                "school",
-                "student"
-            ],
-            "entity_signature": "AF:7 students, injures up:af:afghanistan",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Afghanistan school blast kills 7 students, injures up to 99"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "0da5289a-c166-419d-88a6-6454f22040eb",
-            "title": "United Fidelity Bank shut in biggest US bank",
-            "keywords": [
-                "asset",
-                "bank",
-                "biggest",
-                "buy",
-                "citizen",
-                "failur",
-                "fidel",
-                "first",
-                "shut",
-                "unit"
-            ],
-            "entity_signature": "US:assets:buys:citizens",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "dfd95ea6-f083-40e9-8264-2ab2e2492d64",
-            "title": "'Victory for democracy': Taiwan's ruling party",
-            "keywords": [
-                "best",
-                "decad",
-                "democraci",
-                "parti",
-                "result",
-                "rul",
-                "secur",
-                "taiwan",
-                "victori"
-            ],
-            "entity_signature": "TW:governance:party secures best result:rights",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Victory for democracy': Taiwan's ruling party secures best result in a decade"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "15e9158b-bf6a-41a3-9fca-e512442d8011",
             "title": "United Fidelity Bank seized in biggest US bank",
             "keywords": [
@@ -1168,64 +1652,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "e59c0d4b-7d23-4cbd-b200-580aa4eebbed",
-            "title": "Google told to cease building Belgian datacentre",
-            "keywords": [
-                "belgian",
-                "build",
-                "ceas",
-                "datacentr",
-                "googl",
-                "lack",
-                "permit",
-                "plann"
-            ],
-            "entity_signature": "BE:US:be:belgian datacentre:belgium",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Google told to cease building Belgian datacentre over lack of planning permit"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "3821fdf5-02f4-4a41-b1e0-16800c12a878",
-            "title": "Ukraine restricts reporting on impact of Russian",
-            "keywords": [
-                "impact",
-                "report",
-                "restrict",
-                "russian",
-                "strik",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:ru:russia:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukraine restricts reporting on impact of Russian strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
             ]
         },
         {
@@ -1318,184 +1744,6 @@
             ]
         },
         {
-            "arc_id": "19219dba-3b76-4090-9b49-d7dfbeb7e4af",
-            "title": "EPA says initial tests show no toxic lead",
-            "keywords": [
-                "contamina",
-                "detona",
-                "epa",
-                "follow",
-                "initial",
-                "iowa",
-                "lead",
-                "show",
-                "test",
-                "toxic"
-            ],
-            "entity_signature": "US:collective_faction:epa:epa says initial",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "EPA says initial tests show no toxic lead contamination in Iowa following detonation"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "1af267e5-2c93-47fc-875a-a1a81d73aa39",
-            "title": "Sakana AI's CEO says its homegrown models are",
-            "keywords": [
-                "ai",
-                "ceo",
-                "homegrown",
-                "japan",
-                "model",
-                "nate",
-                "sakana",
-                "secur"
-            ],
-            "entity_signature": "JP:japan:japan sovereign authorities:jp",
-            "category": "Tech",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sakana AI's CEO says its homegrown models are about more than Japan's national security"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "9f127cb1-d9ef-41b5-8a4a-e6356418069a",
-            "title": "An explosion at a school in eastern Afghanistan",
-            "keywords": [
-                "afghanistan",
-                "eastern",
-                "explosion",
-                "kill",
-                "school",
-                "wound"
-            ],
-            "entity_signature": "AF:10, wounds 110:af:afghanistan",
-            "category": "National",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "An explosion at a school in eastern Afghanistan kills 10, wounds 110"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "c31455b4-029f-4732-b04b-b5724cb00ecc",
-            "title": "Samsung is testing a feature that changes the",
-            "keywords": [
-                "alreadi",
-                "angl",
-                "chang",
-                "featur",
-                "photo",
-                "samsung",
-                "taken",
-                "test"
-            ],
-            "entity_signature": "feature that changes the angle of photos you've already taken:north america regional stakeholders:samsung",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Samsung is testing a feature that changes the angle of photos you've already taken"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "976c2e23-416d-48cc-8dd4-35c27b8e7d8d",
-            "title": "Pakistani intruder arrested along LoC in J-K's",
-            "keywords": [
-                "along",
-                "arrest",
-                "intruder",
-                "loc",
-                "pakistani",
-                "poonch"
-            ],
-            "entity_signature": "PK:along loc:arrested:civilians & impacted communities",
-            "category": "National",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Pakistani intruder arrested along LoC in J-K's Poonch"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "723d1c78-e956-4087-83be-2d20eb606c8b",
-            "title": "Backing Delimitation doesn't mean tie-up with",
-            "keywords": [
-                "back",
-                "bjp",
-                "delimita",
-                "dmk",
-                "doesn",
-                "kanimozhi",
-                "mean",
-                "tie"
-            ],
-            "entity_signature": "backing:delimitation doesn't mean tie-up:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Backing Delimitation doesn't mean tie-up with BJP, says DMK's Kanimozhi"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
             "arc_id": "c7681e9e-a213-46bc-8560-82d794add1c5",
             "title": "Pungrain case: ED probes role of senior Punjab",
             "keywords": [
@@ -1525,38 +1773,6 @@
             ]
         },
         {
-            "arc_id": "16fb26c9-3cb8-460a-b77d-c316e75baad4",
-            "title": "'EC captured, now Delimitation Commission': Rahul",
-            "keywords": [
-                "bill",
-                "captur",
-                "cec",
-                "commission",
-                "delimita",
-                "gandhi",
-                "gyanesh",
-                "kumar",
-                "now",
-                "propos"
-            ],
-            "entity_signature": "collective_faction:commission:ec",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'EC captured, now Delimitation Commission': Rahul Gandhi targets Gyanesh Kumar as bill proposes CEC role"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
             "arc_id": "62f6952d-63e2-438e-bcf9-f610c07d4a23",
             "title": "Former village official sentenced to jail for",
             "keywords": [
@@ -1583,37 +1799,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "400a2c2b-e0c0-4b3c-a272-fc4154369cba",
-            "title": "'Is this not betrayal': Prakash Raj urges DMK",
-            "keywords": [
-                "betrayal",
-                "chief",
-                "delimita",
-                "dmk",
-                "prakash",
-                "raj",
-                "rethink",
-                "stalin",
-                "stanc"
-            ],
-            "entity_signature": "dmk chief stalin:india regional stakeholders:prakash raj",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-28T20:45:37.548573+00:00",
-            "last_seen": "2026-11-28T20:45:37.548573+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Is this not betrayal': Prakash Raj urges DMK chief Stalin to rethink delimitation stance"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
             ]
         },
         {
@@ -2996,193 +3181,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "7060fab5-3da9-4e8e-9a0f-bc935ef0db8d",
-            "title": "Venezuela to repeal law that bans opposition",
-            "keywords": [
-                "ban",
-                "figur",
-                "law",
-                "offic",
-                "opposi",
-                "repeal",
-                "venezuela"
-            ],
-            "entity_signature": "VE:bans:legislation:opposition figures",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Venezuela to repeal law that bans opposition figures from office"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "4c1d01c8-132f-4a72-b66c-ccc714f1ec72",
-            "title": "Putin unveils new Russian nuclear-powered",
-            "keywords": [
-                "hypersonic",
-                "new",
-                "nuclear",
-                "power",
-                "putin",
-                "russian",
-                "submarin",
-                "unveil",
-                "weapon"
-            ],
-            "entity_signature": "RU:Putin:Vladimir:geopolitics:kremlin",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "3dfec755-453c-4aac-bc5b-a175aed7abcf",
-            "title": "You might lose your Oura health data if you're",
-            "keywords": [
-                "android",
-                "data",
-                "health",
-                "los",
-                "might",
-                "old",
-                "oura",
-                "phon",
-                "still",
-                "using"
-            ],
-            "entity_signature": "lose:north america regional stakeholders:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "You might lose your Oura health data if you're still using an old Android phone"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "c573b1f8-c80c-46c5-9941-004903caba48",
-            "title": "India, EU condemn terrorism, underscore need for",
-            "keywords": [
-                "condemn",
-                "india",
-                "key",
-                "last",
-                "meet",
-                "need",
-                "peac",
-                "terrorism",
-                "ukrain",
-                "underscor"
-            ],
-            "entity_signature": "EU:IN:UA:diplomacy:eu",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "India, EU condemn terrorism, underscore need for lasting peace in Ukraine in key meeting"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "f25e5431-6e51-4506-acbb-88dd262b21f1",
-            "title": "Cultural values of language remain irreplaceable",
-            "keywords": [
-                "ai",
-                "arabic",
-                "cultural",
-                "era",
-                "irreplaceabl",
-                "languag",
-                "meet",
-                "remain",
-                "valu"
-            ],
-            "entity_signature": "arabic:india regional stakeholders:meet",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cultural values of language remain irreplaceable in AI era: Arabic meet"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "89bdfe6f-e219-4737-8fcd-5f357b573d72",
-            "title": "Delimitation Bill proposes formation of",
-            "keywords": [
-                "among",
-                "bill",
-                "cec",
-                "commission",
-                "delimita",
-                "forma",
-                "judg",
-                "member",
-                "nominee",
-                "propos"
-            ],
-            "entity_signature": "commission:delimitation bill proposes formation of commission, sc judge, cec nominee among members:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-11-27T21:51:14.993017+00:00",
-            "last_seen": "2026-11-27T21:51:14.993017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Delimitation Bill proposes formation of commission, SC judge, CEC nominee among members"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
             ]
         }
     ],
