@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06T06:03:51.830648+00:00",
+    "last_updated": "2026-12-06T15:52:53.414414+00:00",
     "arcs": [
         {
             "arc_id": "d9a388cf-db33-476b-8622-61bc79e2b246",
@@ -19,7 +19,7 @@
                 "Asia-Pacific"
             ],
             "first_seen": "2026-11-08T18:57:44.079755+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
             "chapter_count": 63,
             "chapter_titles": [
                 "Rubio Warned Officials About Nvidia Chief's Entanglement With Chinese Spy",
@@ -122,7 +122,7 @@
                 "North America"
             ],
             "first_seen": "2026-11-30T10:18:03.891236+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
             "chapter_count": 11,
             "chapter_titles": [
                 "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -150,6 +150,46 @@
             ]
         },
         {
+            "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
+            "title": "No Sign of Unity Deal in Israel as",
+            "keywords": [
+                "deal",
+                "eisenkot",
+                "end",
+                "israel",
+                "netanyahu",
+                "sign",
+                "talk",
+                "uniti"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:diplomacy:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-11-29T18:32:16.132359+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 8,
+            "chapter_titles": [
+                "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+                "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+                "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+                "Middle East live: Negotiations with PM Netanyahu are at an 'impasse', says Eisenkot",
+                "Israel's Eisenkot Poised to Form New Government Without Netanyahu",
+                "Eisenkot nears deal to replace Netanyahu as Bennett's coalition bid backfires",
+                "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+                "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East",
+                "France 24",
+                "NPR News",
+                "New York Times"
+            ]
+        },
+        {
             "arc_id": "781ed461-c59c-42d2-a76f-5490aaf93101",
             "title": "Russian nuclear research centre reports serious",
             "keywords": [
@@ -168,7 +208,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
             "chapter_count": 5,
             "chapter_titles": [
                 "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
@@ -184,6 +224,1623 @@
                 "BBC News",
                 "Reuters",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "6ef4e84c-7a68-4593-b243-098b89d33683",
+            "title": "Israeli military kills chief of Hamas' armed wing",
+            "keywords": [
+                "arm",
+                "chief",
+                "gaza",
+                "hama",
+                "israeli",
+                "kill",
+                "militari",
+                "strik",
+                "wing"
+            ],
+            "entity_signature": "IL:PS:chief of hamas' armed wing:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+                "Hamas confirms Israeli strike killed military chief in Gaza",
+                "Hamas military chief killed in overnight Gaza strike",
+                "Israeli strike kills Hamas military chief in Gaza",
+                "Israel kills Hamas military chief Nafiz Sobaih in Gaza strike, third commander slain since Sinwar"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "BBC Middle East",
+                "Hindustan Times",
+                "NPR News",
+                "Reuters",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "0c71ae3d-db6d-4851-b3ec-374e305d215b",
+            "title": "U.N. says it believes Israel may have committed",
+            "keywords": [
+                "believ",
+                "committ",
+                "crim",
+                "human",
+                "israel",
+                "lebanon",
+                "may"
+            ],
+            "entity_signature": "IL:LB:conflict:geopolitics:il",
+            "category": "National",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-01T14:36:34.158644+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+                "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "773c4b40-24d1-4452-b393-c81cc04098d9",
+            "title": "Riots linked to Papua independence movement kill",
+            "keywords": [
+                "independenc",
+                "indonesia",
+                "kill",
+                "least",
+                "link",
+                "move",
+                "papua",
+                "riot"
+            ],
+            "entity_signature": "ID:id:indonesia:indonesia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+                "Riots linked to Papua independence movement in Indonesia kill at least 64"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "aaf238d8-d58b-4fe5-a15d-479e401a6bc3",
+            "title": "Insurgents in Pakistan Attack Vast Mining",
+            "keywords": [
+                "attack",
+                "authoriti",
+                "hostag",
+                "insurgent",
+                "min",
+                "pakistan",
+                "project",
+                "say",
+                "tak",
+                "vast"
+            ],
+            "entity_signature": "PK:attack:civilians & impacted communities:civilians & impacted communities (hostages)",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-05T00:40:45.814372+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+                "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "2f92248a-1b1c-491b-8b11-b3aec31127eb",
+            "title": "Three foreigners among eight killed in militant",
+            "keywords": [
+                "among",
+                "attack",
+                "eight",
+                "foreigner",
+                "kill",
+                "militant",
+                "min",
+                "pakistan",
+                "three"
+            ],
+            "entity_signature": "PK:civilians & impacted communities:civilians & impacted communities (hostage):conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Three foreigners among eight killed in militant attack on Pakistan mine",
+                "What we know about attack on Pakistan mine"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Asia",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "751ec042-5d1a-43a6-b773-f43bf09ad612",
+            "title": "US official: China tested a new kind of space",
+            "keywords": [
+                "china",
+                "els",
+                "kind",
+                "new",
+                "nobodi",
+                "official",
+                "spac",
+                "test",
+                "weapon"
+            ],
+            "entity_signature": "CN:US:china:cn:collective_faction",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "US official: China tested a new kind of space weapon nobody else has",
+                "China Tested a Space-Based Weapon, U.S. Official Says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Ars Technica",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "30a0005c-202e-44a8-b70e-e3eba9f1b1b1",
+            "title": "Russia unlikely to weigh deal to end Ukraine war",
+            "keywords": [
+                "chief",
+                "cia",
+                "deal",
+                "end",
+                "russia",
+                "spr",
+                "ukrain",
+                "unlikeli",
+                "war",
+                "weigh"
+            ],
+            "entity_signature": "RU:UA:cia:conflict:deal",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+                "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Reuters",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "eb8269ce-012a-413a-a4f2-7099d1ec5d41",
+            "title": "Meloni meets Le Pen : the rise of far-right",
+            "keywords": [
+                "europ",
+                "far",
+                "meet",
+                "meloni",
+                "parti",
+                "pen",
+                "right",
+                "ris"
+            ],
+            "entity_signature": "CH:EU:FR:Giorgia:Giorgia Meloni",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Meloni meets Le Pen : the rise of far-right parties in Europe",
+                "France's Le Pen to meet Meloni in Rome with eye on new European alliances"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "88519519-ca80-4130-90c1-f030daa25615",
+            "title": "Hezbollah vows to protest Lebanon govt",
+            "keywords": [
+                "flar",
+                "govt",
+                "hezbollah",
+                "indefiniteli",
+                "lebanon",
+                "protest",
+                "violenc"
+            ],
+            "entity_signature": "LB:collective_faction:hezbollah:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+                "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "ce94bbf2-c26a-4d69-9a4e-4b2658c6a452",
+            "title": "UAE exits Sudan alliance as it hopes UK will lift",
+            "keywords": [
+                "allianc",
+                "candidat",
+                "exit",
+                "general",
+                "hop",
+                "lift",
+                "secretari",
+                "sudan",
+                "uae",
+                "veto"
+            ],
+            "entity_signature": "UK:collective_faction:diplomacy:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-03T15:38:53.272506+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "b17bbbb8-1c7f-4108-95ff-1a0400cf48b7",
+            "title": "Arrest of wildlife reserve head sparks debate",
+            "keywords": [
+                "arrest",
+                "conserva",
+                "debat",
+                "head",
+                "kenya",
+                "reserv",
+                "spark",
+                "wildlif"
+            ],
+            "entity_signature": "KE:arrest:justice:ke",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9b147cdd-a48d-407f-a390-2a4544a02925",
+            "title": "Starlink says it has cleared security",
+            "keywords": [
+                "clear",
+                "india",
+                "launch",
+                "require",
+                "secur",
+                "starlink"
+            ],
+            "entity_signature": "IN:in:india:india sovereign authorities",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Starlink says it has cleared security requirements for India launch"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "23aea569-4ec5-4baa-ab9f-b19e84e2d05a",
+            "title": "Australian grocery giant Woolworths misled",
+            "keywords": [
+                "australian",
+                "court",
+                "customer",
+                "discount",
+                "fak",
+                "giant",
+                "groceri",
+                "misl",
+                "rul",
+                "woolworth"
+            ],
+            "entity_signature": "AU:au:australia:australian grocery giant woolworths misled customers with fake discounts, court",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "1053f166-743c-4b51-b754-35428a343fe1",
+            "title": "Naval chief was killed during Saudi exercise",
+            "keywords": [
+                "attack",
+                "chief",
+                "claim",
+                "exercis",
+                "houthi",
+                "kill",
+                "naval",
+                "saudi",
+                "syria"
+            ],
+            "entity_signature": "SA:SY:as houthis:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "474e9f62-d9ef-4412-8ce5-254559921c8d",
+            "title": "Canadian moron enrages LA Fire Department, gets",
+            "keywords": [
+                "canadian",
+                "depart",
+                "enrag",
+                "fir",
+                "get",
+                "ice",
+                "media",
+                "moron",
+                "nabb",
+                "social"
+            ],
+            "entity_signature": "CA:ca:canada:canadian moron enrages la",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T00:40:45.814372+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Ars Technica"
+            ]
+        },
+        {
+            "arc_id": "b7c230c2-9801-4bcd-9163-64003819c515",
+            "title": "Highway tunnel fire in China kills 26, state",
+            "keywords": [
+                "china",
+                "fir",
+                "highway",
+                "kill",
+                "media",
+                "stat",
+                "tunnel"
+            ],
+            "entity_signature": "CN:china:china kills 26, state media reports:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T08:48:36.865153+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Highway tunnel fire in China kills 26, state media reports"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "08a6f130-2861-490d-b821-359b3aea3786",
+            "title": "She spent millions on her ex-husband and his",
+            "keywords": [
+                "brutalli",
+                "famili",
+                "husband",
+                "kill",
+                "million",
+                "spent"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:her:killed",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T08:48:36.865153+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "She spent millions on her ex-husband and his family - then they brutally killed her"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "61e562e7-0f87-45be-88dd-b9ad885ee765",
+            "title": "RBI goes for steep rate hike as inflation bites",
+            "keywords": [
+                "bit",
+                "goe",
+                "hik",
+                "infla",
+                "rat",
+                "rbi",
+                "steep"
+            ],
+            "entity_signature": "as inflation bites:economics:economy",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-05T08:48:36.865153+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "RBI goes for steep rate hike as inflation bites"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "c238efcb-d128-400f-b16f-74c891fc3a18",
+            "title": "Twenty-six killed in China after truck catches",
+            "keywords": [
+                "catch",
+                "china",
+                "expressway",
+                "fir",
+                "kill",
+                "six",
+                "truck",
+                "tunnel",
+                "twenti"
+            ],
+            "entity_signature": "CN:china:cn:killed",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Twenty-six killed in China after truck catches fire in expressway tunnel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "932f0da7-0229-4b20-912a-31cae27e1007",
+            "title": "China's electric vehicle price war is coming to",
+            "keywords": [
+                "boss",
+                "britain",
+                "china",
+                "com",
+                "electric",
+                "geeli",
+                "pric",
+                "vehicl",
+                "war"
+            ],
+            "entity_signature": "CN:UK:china:china sovereign authorities:china's electric vehicle price war is coming to britain, geely boss says",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China's electric vehicle price war is coming to Britain, Geely boss says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c1217df9-55c9-4bb6-9fc2-bb970e81efb5",
+            "title": "Girl, 11, dies after incident on small boat",
+            "keywords": [
+                "boat",
+                "channel",
+                "cross",
+                "die",
+                "girl",
+                "incident",
+                "small",
+                "try"
+            ],
+            "entity_signature": "TR:dies:girl, 11,:judicial & investigative bodies",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Girl, 11, dies after incident on small boat trying to cross Channel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5f2907bd-daf7-4853-9d3b-3868ddf6cc6e",
+            "title": "Russian drones target people gathering round",
+            "keywords": [
+                "christma",
+                "dron",
+                "gather",
+                "peopl",
+                "round",
+                "russian",
+                "target",
+                "tree",
+                "zaporizhzhia"
+            ],
+            "entity_signature": "RU:UA:children:civilians & impacted communities:civilians & impacted communities (children)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ef859152-8db6-4e88-b9ca-60217137e50a",
+            "title": "Global Conflicts Are Merging, Making Them Harder",
+            "keywords": [
+                "chief",
+                "conflict",
+                "end",
+                "global",
+                "harder",
+                "mak",
+                "merg",
+                "spy"
+            ],
+            "entity_signature": "IR:RU:UK:diplomacy:global conflicts are merging, making them harder to end, u.k. spy chief says",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "29a4c9bc-d1f8-40ff-a772-778a88084b77",
+            "title": "Why Gambia's Unique Marble Voting System Faces an",
+            "keywords": [
+                "fac",
+                "futur",
+                "gambia",
+                "marbl",
+                "system",
+                "uncertain",
+                "uniqu",
+                "vot"
+            ],
+            "entity_signature": "election:faces:north america regional stakeholders",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Why Gambia's Unique Marble Voting System Faces an Uncertain Future"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "e0129427-eecb-49ce-b634-d365205aa41b",
+            "title": "Beautiful, ugly, happy, sad: Takashi Murakami's",
+            "keywords": [
+                "beautiful",
+                "biggest",
+                "ever",
+                "exhibi",
+                "happi",
+                "murakami",
+                "open",
+                "sad",
+                "sydney",
+                "takashi"
+            ],
+            "entity_signature": "JP:japan:jp:opens",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beautiful, ugly, happy, sad: Takashi Murakami's biggest exhibition ever opens in Sydney"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ed711ffe-beea-459a-aae4-841af4a03aa1",
+            "title": "Greece tax site temporarily taken offline over",
+            "keywords": [
+                "attack",
+                "cyber",
+                "greec",
+                "offlin",
+                "sit",
+                "taken",
+                "tax",
+                "temporarili"
+            ],
+            "entity_signature": "GR:attack:conflict:gr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Greece tax site temporarily taken offline over cyber-attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "be10728f-c075-4db5-87db-d2246d270cef",
+            "title": "Brooklyn art space faces backlash after hosting",
+            "keywords": [
+                "art",
+                "backlash",
+                "brooklyn",
+                "fac",
+                "holiday",
+                "host",
+                "palantir",
+                "parti",
+                "spac"
+            ],
+            "entity_signature": "backlash:brooklyn art space:civilians & impacted communities",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Brooklyn art space faces backlash after hosting Palantir holiday party"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "83747b6c-18f4-4ec5-a7b5-de9c99046a03",
+            "title": "YouTube says it's cutting off 'fully AI' tracks",
+            "keywords": [
+                "ai",
+                "cutt",
+                "fulli",
+                "payout",
+                "subscrip",
+                "track",
+                "youtub"
+            ],
+            "entity_signature": "cutting:north america regional stakeholders:off 'fully ai' tracks",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "YouTube says it's cutting off 'fully AI' tracks from subscription payouts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "20a135a8-e2da-4de6-95b7-ac395f208fe1",
+            "title": "Yo, one of the most pointless apps ever, is back",
+            "keywords": [
+                "app",
+                "back",
+                "ever",
+                "one",
+                "pointless"
+            ],
+            "entity_signature": "back:north america regional stakeholders:sovereign_stakeholder",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Yo, one of the most pointless apps ever, is back"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "fee56229-4fda-4622-88b5-ffb07768e785",
+            "title": "Fortnite launches its 'next era' with a new way",
+            "keywords": [
+                "era",
+                "fortnit",
+                "launch",
+                "new",
+                "play",
+                "way"
+            ],
+            "entity_signature": "fortnite:its 'next era:launches",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Fortnite launches its 'next era' with a new way to play"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "6b834f02-09ec-4fb8-b05d-74f2182c6636",
+            "title": "My Father's Rusting Rifle and India's Lost Love",
+            "keywords": [
+                "father",
+                "gun",
+                "india",
+                "lost",
+                "lov",
+                "rifl",
+                "rust"
+            ],
+            "entity_signature": "IN:in:india:india sovereign authorities",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "My Father's Rusting Rifle and India's Lost Love for Guns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "e657c208-9e99-40e2-b544-e276f9a76601",
+            "title": "'Tata sons feud shouldn't play out in public'",
+            "keywords": [
+                "commun",
+                "corporat",
+                "feud",
+                "interven",
+                "leader",
+                "nirmala",
+                "parsi",
+                "play",
+                "public",
+                "seek"
+            ],
+            "entity_signature": "india regional stakeholders:nirmala sitharaman:parsi community, corporate leaders' intervention",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-06T06:03:51.496156+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Tata sons feud shouldn't play out in public': Nirmala Sitharaman seeks Parsi community, corporate leaders' intervention"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "4ce71910-9083-4590-a37c-417ee8b91d4a",
+            "title": "Iran launches long-delayed motorcycle licensing",
+            "keywords": [
+                "delay",
+                "iran",
+                "launch",
+                "licens",
+                "long",
+                "motorcycl",
+                "schem",
+                "women"
+            ],
+            "entity_signature": "IR:ir:iran:launches",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran launches long-delayed motorcycle licensing scheme for women"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "9c32eb46-976f-466e-bd7f-fc7ac9bb8ad4",
+            "title": "Business secretary warns against laws to slow AI",
+            "keywords": [
+                "ai",
+                "busi",
+                "develop",
+                "law",
+                "secretari",
+                "slow"
+            ],
+            "entity_signature": "UK:business secretary:laws:syntactic_subject",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Business secretary warns against laws to slow AI development"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "e108dd6f-50f7-423b-bc1f-b8c684954309",
+            "title": "Death toll from attacks in central Nigeria rises",
+            "keywords": [
+                "attack",
+                "central",
+                "death",
+                "local",
+                "nigeria",
+                "official",
+                "ris",
+                "toll"
+            ],
+            "entity_signature": "NG:attacks:central nigeria rises:collective_faction",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Death toll from attacks in central Nigeria rises to 80, local official says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "b1162134-0472-4d06-86a4-e86fbf2e590a",
+            "title": "Huge car bomb was used in Pakistan gold mine",
+            "keywords": [
+                "attack",
+                "bomb",
+                "car",
+                "gold",
+                "hug",
+                "min",
+                "minister",
+                "pakistan",
+                "regional",
+                "used"
+            ],
+            "entity_signature": "PK:bomb:conflict:huge car",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Huge car bomb was used in Pakistan gold mine attack, regional minister says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "1c6ab553-c97c-42c0-9625-d583f6ea583a",
+            "title": "One year on from Bondi Beach shooting, Australia",
+            "keywords": [
+                "australia",
+                "beach",
+                "bondi",
+                "one",
+                "remember",
+                "shoot"
+            ],
+            "entity_signature": "AU:, australia remembers:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "One year on from Bondi Beach shooting, Australia remembers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "3ff42c92-8d2f-46c5-bdf7-9b160a47c038",
+            "title": "China's upgraded DF-17 missiles could reduce US",
+            "keywords": [
+                "ash",
+                "bas",
+                "china",
+                "japan",
+                "missil",
+                "reduc",
+                "report",
+                "upgrad"
+            ],
+            "entity_signature": "CN:JP:US:china:china sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China's upgraded DF-17 missiles could reduce US bases in Japan 'to ashes', report says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "3ade73b1-e1f8-47ff-aad4-bd08193816ef",
+            "title": "French teens demand right to vote at 16 over lack",
+            "keywords": [
+                "demand",
+                "french",
+                "fund",
+                "lack",
+                "right",
+                "school",
+                "teen",
+                "vot"
+            ],
+            "entity_signature": "FR:demand:election:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "French teens demand right to vote at 16 over lack of school funding"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "4564abf6-b8a3-4833-88ef-ca32cf096846",
+            "title": "China unveils 'drone terminator' machine shotgun",
+            "keywords": [
+                "air",
+                "china",
+                "dron",
+                "eve",
+                "machin",
+                "shotgun",
+                "show",
+                "terminator",
+                "unveil",
+                "zhuhai"
+            ],
+            "entity_signature": "CN:china:cn:drone terminator' machine shotgun",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China unveils 'drone terminator' machine shotgun on eve of Zhuhai air show"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "6748c4a0-799a-4cc4-8cea-354605cdf25f",
+            "title": "China has little to lose and much to gain if it",
+            "keywords": [
+                "china",
+                "connect",
+                "gain",
+                "kim",
+                "littl",
+                "los",
+                "much",
+                "trump"
+            ],
+            "entity_signature": "CN:KP:Donald:Donald Trump:and much",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China has little to lose and much to gain if it connects Kim and Trump"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "834a09eb-4b33-40a5-b47b-2d778f6aba76",
+            "title": "Madrid's Palacio del Capricho opens to public for",
+            "keywords": [
+                "capricho",
+                "del",
+                "first",
+                "madrid",
+                "open",
+                "palacio",
+                "public",
+                "rescu",
+                "ruin"
+            ],
+            "entity_signature": "ES:es:madrid's palacio del capricho:opens",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0ca5d00f-9013-4fda-afda-b8364eb19080",
+            "title": "Europe has 'no intention' of blockading Russia's",
+            "keywords": [
+                "blockad",
+                "europ",
+                "exclav",
+                "french",
+                "inten",
+                "kaliningrad",
+                "russia"
+            ],
+            "entity_signature": "EU:FR:RU:eu:europe has 'no intention' of blockading russia's kaliningrad exclave, french fm says",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "64be03eb-33ad-4abf-8ff7-2a29f828b836",
+            "title": "'Stab in the back': Sellers close shops on Etsy",
+            "keywords": [
+                "ai",
+                "back",
+                "christma",
+                "clos",
+                "etsi",
+                "key",
+                "new",
+                "period",
+                "polici",
+                "seller"
+            ],
+            "entity_signature": "back:europe regional stakeholders:governance",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Stab in the back': Sellers close shops on Etsy in key Christmas period over new AI policy"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0db2f382-4617-46de-870f-0ae23828928a",
+            "title": "France to halve number of tourist visas to",
+            "keywords": [
+                "franc",
+                "halv",
+                "number",
+                "official",
+                "russian",
+                "tourist",
+                "visa"
+            ],
+            "entity_signature": "FR:RU:UA:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "France to halve number of tourist visas to Russians says officials"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "52fed86b-1319-4005-8f4c-4066e0c99514",
+            "title": "Australians honour Bondi victims one year since",
+            "keywords": [
+                "australian",
+                "bondi",
+                "honour",
+                "mass",
+                "one",
+                "shoot",
+                "sinc",
+                "victim"
+            ],
+            "entity_signature": "AU:au:australia:australia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Australians honour Bondi victims one year since mass shooting"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "88da83c3-6f50-41cb-8b2d-f01dcd5acf70",
+            "title": "Iran says war with US remains volatile as leaders",
+            "keywords": [
+                "attend",
+                "doha",
+                "forum",
+                "iran",
+                "leader",
+                "remain",
+                "volatil",
+                "war"
+            ],
+            "entity_signature": "IR:US:conflict:diplomat:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran says war with US remains volatile as leaders attend Doha Forum"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "8b9448ba-4f3b-4fd4-bd80-67644f50b7ae",
+            "title": "UK protesters demand more AI oversight",
+            "keywords": [
+                "ai",
+                "demand",
+                "oversight",
+                "protester"
+            ],
+            "entity_signature": "UK:civic activists / protesters:civic activists / protesters (protesters):collective_faction",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK protesters demand more AI oversight"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "ab98bf4d-beac-4398-b46c-513dff7e3653",
+            "title": "A.I. Toys Remain Easy to Buy Despite Efforts to",
+            "keywords": [
+                "buy",
+                "children",
+                "despit",
+                "easi",
+                "effort",
+                "keep",
+                "remain",
+                "toy"
+            ],
+            "entity_signature": "a.i. toys remain easy:buy:children",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "78391ac9-a115-437f-99dd-fc2d7b74745d",
+            "title": "Senate Democratic leader Chuck Schumer says he",
+            "keywords": [
+                "chuck",
+                "democratic",
+                "leader",
+                "reelec",
+                "schumer",
+                "seek",
+                "senat"
+            ],
+            "entity_signature": "collective_faction:congress:legislation",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "332903bc-ecb0-46ca-9c7b-fc9ababfc2fa",
+            "title": "Wall Street's Biggest Stock Markets Introduce",
+            "keywords": [
+                "biggest",
+                "clock",
+                "introduc",
+                "market",
+                "round",
+                "stock",
+                "street",
+                "trad",
+                "wall"
+            ],
+            "entity_signature": "economics:economy:introduce",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "33b552cf-59d2-470b-ae93-d7775abbcc1f",
+            "title": "Traffic curbs, diversions announced around",
+            "keywords": [
+                "around",
+                "curb",
+                "december",
+                "diversion",
+                "global",
+                "summit",
+                "telangana",
+                "traffic",
+                "venu"
+            ],
+            "entity_signature": "announced:around telangana global summit venue:diplomacy",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Traffic curbs, diversions announced around Telangana Global Summit venue from December 7 to 9"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "d5deaf1c-b6c4-4273-aed8-78e5bad303ca",
+            "title": "Sonam Wangchuk calls Ladakh's 72% turnout a 'vote",
+            "keywords": [
+                "bjp",
+                "bodi",
+                "call",
+                "crucial",
+                "ladakh",
+                "local",
+                "los",
+                "poll",
+                "protest",
+                "sonam"
+            ],
+            "entity_signature": "crucial local body polls:diplomacy:election",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-06T15:52:52.989606+00:00",
+            "last_seen": "2026-12-06T15:52:52.989606+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sonam Wangchuk calls Ladakh's 72% turnout a 'vote of protest' as BJP loses crucial local body polls"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
             ]
         },
         {
@@ -323,68 +1980,6 @@
             ]
         },
         {
-            "arc_id": "0c71ae3d-db6d-4851-b3ec-374e305d215b",
-            "title": "U.N. says it believes Israel may have committed",
-            "keywords": [
-                "believ",
-                "committ",
-                "crim",
-                "human",
-                "israel",
-                "lebanon",
-                "may"
-            ],
-            "entity_signature": "IL:LB:conflict:geopolitics:il",
-            "category": "National",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-01T14:36:34.158644+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-                "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East",
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "773c4b40-24d1-4452-b393-c81cc04098d9",
-            "title": "Riots linked to Papua independence movement kill",
-            "keywords": [
-                "independenc",
-                "indonesia",
-                "kill",
-                "least",
-                "link",
-                "move",
-                "papua",
-                "riot"
-            ],
-            "entity_signature": "ID:id:indonesia:indonesia sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-                "Riots linked to Papua independence movement in Indonesia kill at least 64"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "91b24fbd-e6db-4d03-b1fe-467e547e4a40",
             "title": "Kremlin Seizes on Implausible 'Transcript' to",
             "keywords": [
@@ -413,105 +2008,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "France 24",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "aaf238d8-d58b-4fe5-a15d-479e401a6bc3",
-            "title": "Insurgents in Pakistan Attack Vast Mining",
-            "keywords": [
-                "attack",
-                "authoriti",
-                "hostag",
-                "insurgent",
-                "min",
-                "pakistan",
-                "project",
-                "say",
-                "tak",
-                "vast"
-            ],
-            "entity_signature": "PK:attack:civilians & impacted communities:civilians & impacted communities (hostages)",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T00:40:45.814372+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-                "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "2f92248a-1b1c-491b-8b11-b3aec31127eb",
-            "title": "Three foreigners among eight killed in militant",
-            "keywords": [
-                "among",
-                "attack",
-                "eight",
-                "foreigner",
-                "kill",
-                "militant",
-                "min",
-                "pakistan",
-                "three"
-            ],
-            "entity_signature": "PK:civilians & impacted communities:civilians & impacted communities (hostage):conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Three foreigners among eight killed in militant attack on Pakistan mine",
-                "What we know about attack on Pakistan mine"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Asia",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "751ec042-5d1a-43a6-b773-f43bf09ad612",
-            "title": "US official: China tested a new kind of space",
-            "keywords": [
-                "china",
-                "els",
-                "kind",
-                "new",
-                "nobodi",
-                "official",
-                "spac",
-                "test",
-                "weapon"
-            ],
-            "entity_signature": "CN:US:china:cn:collective_faction",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "US official: China tested a new kind of space weapon nobody else has",
-                "China Tested a Space-Based Weapon, U.S. Official Says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Ars Technica",
                 "New York Times"
             ]
         },
@@ -547,40 +2043,6 @@
             ]
         },
         {
-            "arc_id": "30a0005c-202e-44a8-b70e-e3eba9f1b1b1",
-            "title": "Russia unlikely to weigh deal to end Ukraine war",
-            "keywords": [
-                "chief",
-                "cia",
-                "deal",
-                "end",
-                "russia",
-                "spr",
-                "ukrain",
-                "unlikeli",
-                "war",
-                "weigh"
-            ],
-            "entity_signature": "RU:UA:cia:conflict:deal",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-06T06:03:51.496156+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-                "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "Reuters",
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "3c59445e-6745-4805-bb25-32d2d74105c6",
             "title": "Surfer killed in shark attack in Australia's New",
             "keywords": [
@@ -610,159 +2072,6 @@
             "sources_involved": [
                 "BBC News",
                 "Reuters"
-            ]
-        },
-        {
-            "arc_id": "ce94bbf2-c26a-4d69-9a4e-4b2658c6a452",
-            "title": "UAE exits Sudan alliance as it hopes UK will lift",
-            "keywords": [
-                "allianc",
-                "candidat",
-                "exit",
-                "general",
-                "hop",
-                "lift",
-                "secretari",
-                "sudan",
-                "uae",
-                "veto"
-            ],
-            "entity_signature": "UK:collective_faction:diplomacy:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "b17bbbb8-1c7f-4108-95ff-1a0400cf48b7",
-            "title": "Arrest of wildlife reserve head sparks debate",
-            "keywords": [
-                "arrest",
-                "conserva",
-                "debat",
-                "head",
-                "kenya",
-                "reserv",
-                "spark",
-                "wildlif"
-            ],
-            "entity_signature": "KE:arrest:justice:ke",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "9b147cdd-a48d-407f-a390-2a4544a02925",
-            "title": "Starlink says it has cleared security",
-            "keywords": [
-                "clear",
-                "india",
-                "launch",
-                "require",
-                "secur",
-                "starlink"
-            ],
-            "entity_signature": "IN:in:india:india sovereign authorities",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Starlink says it has cleared security requirements for India launch"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "23aea569-4ec5-4baa-ab9f-b19e84e2d05a",
-            "title": "Australian grocery giant Woolworths misled",
-            "keywords": [
-                "australian",
-                "court",
-                "customer",
-                "discount",
-                "fak",
-                "giant",
-                "groceri",
-                "misl",
-                "rul",
-                "woolworth"
-            ],
-            "entity_signature": "AU:au:australia:australian grocery giant woolworths misled customers with fake discounts, court",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "1053f166-743c-4b51-b754-35428a343fe1",
-            "title": "Naval chief was killed during Saudi exercise",
-            "keywords": [
-                "attack",
-                "chief",
-                "claim",
-                "exercis",
-                "houthi",
-                "kill",
-                "naval",
-                "saudi",
-                "syria"
-            ],
-            "entity_signature": "SA:SY:as houthis:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
             ]
         },
         {
@@ -824,247 +2133,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "HT Business"
-            ]
-        },
-        {
-            "arc_id": "474e9f62-d9ef-4412-8ce5-254559921c8d",
-            "title": "Canadian moron enrages LA Fire Department, gets",
-            "keywords": [
-                "canadian",
-                "depart",
-                "enrag",
-                "fir",
-                "get",
-                "ice",
-                "media",
-                "moron",
-                "nabb",
-                "social"
-            ],
-            "entity_signature": "CA:ca:canada:canadian moron enrages la",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T00:40:45.814372+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "b7c230c2-9801-4bcd-9163-64003819c515",
-            "title": "Highway tunnel fire in China kills 26, state",
-            "keywords": [
-                "china",
-                "fir",
-                "highway",
-                "kill",
-                "media",
-                "stat",
-                "tunnel"
-            ],
-            "entity_signature": "CN:china:china kills 26, state media reports:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Highway tunnel fire in China kills 26, state media reports"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "08a6f130-2861-490d-b821-359b3aea3786",
-            "title": "She spent millions on her ex-husband and his",
-            "keywords": [
-                "brutalli",
-                "famili",
-                "husband",
-                "kill",
-                "million",
-                "spent"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:her:killed",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "She spent millions on her ex-husband and his family - then they brutally killed her"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "61e562e7-0f87-45be-88dd-b9ad885ee765",
-            "title": "RBI goes for steep rate hike as inflation bites",
-            "keywords": [
-                "bit",
-                "goe",
-                "hik",
-                "infla",
-                "rat",
-                "rbi",
-                "steep"
-            ],
-            "entity_signature": "as inflation bites:economics:economy",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "RBI goes for steep rate hike as inflation bites"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "c238efcb-d128-400f-b16f-74c891fc3a18",
-            "title": "Twenty-six killed in China after truck catches",
-            "keywords": [
-                "catch",
-                "china",
-                "expressway",
-                "fir",
-                "kill",
-                "six",
-                "truck",
-                "tunnel",
-                "twenti"
-            ],
-            "entity_signature": "CN:china:cn:killed",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Twenty-six killed in China after truck catches fire in expressway tunnel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "932f0da7-0229-4b20-912a-31cae27e1007",
-            "title": "China's electric vehicle price war is coming to",
-            "keywords": [
-                "boss",
-                "britain",
-                "china",
-                "com",
-                "electric",
-                "geeli",
-                "pric",
-                "vehicl",
-                "war"
-            ],
-            "entity_signature": "CN:UK:china:china sovereign authorities:china's electric vehicle price war is coming to britain, geely boss says",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China's electric vehicle price war is coming to Britain, Geely boss says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c1217df9-55c9-4bb6-9fc2-bb970e81efb5",
-            "title": "Girl, 11, dies after incident on small boat",
-            "keywords": [
-                "boat",
-                "channel",
-                "cross",
-                "die",
-                "girl",
-                "incident",
-                "small",
-                "try"
-            ],
-            "entity_signature": "TR:dies:girl, 11,:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Girl, 11, dies after incident on small boat trying to cross Channel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "5f2907bd-daf7-4853-9d3b-3868ddf6cc6e",
-            "title": "Russian drones target people gathering round",
-            "keywords": [
-                "christma",
-                "dron",
-                "gather",
-                "peopl",
-                "round",
-                "russian",
-                "target",
-                "tree",
-                "zaporizhzhia"
-            ],
-            "entity_signature": "RU:UA:children:civilians & impacted communities:civilians & impacted communities (children)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -1161,66 +2229,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "ef859152-8db6-4e88-b9ca-60217137e50a",
-            "title": "Global Conflicts Are Merging, Making Them Harder",
-            "keywords": [
-                "chief",
-                "conflict",
-                "end",
-                "global",
-                "harder",
-                "mak",
-                "merg",
-                "spy"
-            ],
-            "entity_signature": "IR:RU:UK:diplomacy:global conflicts are merging, making them harder to end, u.k. spy chief says",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "29a4c9bc-d1f8-40ff-a772-778a88084b77",
-            "title": "Why Gambia's Unique Marble Voting System Faces an",
-            "keywords": [
-                "fac",
-                "futur",
-                "gambia",
-                "marbl",
-                "system",
-                "uncertain",
-                "uniqu",
-                "vot"
-            ],
-            "entity_signature": "election:faces:north america regional stakeholders",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Why Gambia's Unique Marble Voting System Faces an Uncertain Future"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -1339,155 +2347,6 @@
             ]
         },
         {
-            "arc_id": "e0129427-eecb-49ce-b634-d365205aa41b",
-            "title": "Beautiful, ugly, happy, sad: Takashi Murakami's",
-            "keywords": [
-                "beautiful",
-                "biggest",
-                "ever",
-                "exhibi",
-                "happi",
-                "murakami",
-                "open",
-                "sad",
-                "sydney",
-                "takashi"
-            ],
-            "entity_signature": "JP:japan:jp:opens",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beautiful, ugly, happy, sad: Takashi Murakami's biggest exhibition ever opens in Sydney"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "ed711ffe-beea-459a-aae4-841af4a03aa1",
-            "title": "Greece tax site temporarily taken offline over",
-            "keywords": [
-                "attack",
-                "cyber",
-                "greec",
-                "offlin",
-                "sit",
-                "taken",
-                "tax",
-                "temporarili"
-            ],
-            "entity_signature": "GR:attack:conflict:gr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Greece tax site temporarily taken offline over cyber-attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "be10728f-c075-4db5-87db-d2246d270cef",
-            "title": "Brooklyn art space faces backlash after hosting",
-            "keywords": [
-                "art",
-                "backlash",
-                "brooklyn",
-                "fac",
-                "holiday",
-                "host",
-                "palantir",
-                "parti",
-                "spac"
-            ],
-            "entity_signature": "backlash:brooklyn art space:civilians & impacted communities",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Brooklyn art space faces backlash after hosting Palantir holiday party"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "83747b6c-18f4-4ec5-a7b5-de9c99046a03",
-            "title": "YouTube says it's cutting off 'fully AI' tracks",
-            "keywords": [
-                "ai",
-                "cutt",
-                "fulli",
-                "payout",
-                "subscrip",
-                "track",
-                "youtub"
-            ],
-            "entity_signature": "cutting:north america regional stakeholders:off 'fully ai' tracks",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "YouTube says it's cutting off 'fully AI' tracks from subscription payouts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "20a135a8-e2da-4de6-95b7-ac395f208fe1",
-            "title": "Yo, one of the most pointless apps ever, is back",
-            "keywords": [
-                "app",
-                "back",
-                "ever",
-                "one",
-                "pointless"
-            ],
-            "entity_signature": "back:north america regional stakeholders:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Yo, one of the most pointless apps ever, is back"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
             "arc_id": "f188db1e-8f75-485b-8d90-50881d6b85d2",
             "title": "'I am certainly not a hero.' Luigi Mangione pens",
             "keywords": [
@@ -1516,34 +2375,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "NPR News"
-            ]
-        },
-        {
-            "arc_id": "fee56229-4fda-4622-88b5-ffb07768e785",
-            "title": "Fortnite launches its 'next era' with a new way",
-            "keywords": [
-                "era",
-                "fortnit",
-                "launch",
-                "new",
-                "play",
-                "way"
-            ],
-            "entity_signature": "fortnite:its 'next era:launches",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Fortnite launches its 'next era' with a new way to play"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
             ]
         },
         {
@@ -1606,35 +2437,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "6b834f02-09ec-4fb8-b05d-74f2182c6636",
-            "title": "My Father's Rusting Rifle and India's Lost Love",
-            "keywords": [
-                "father",
-                "gun",
-                "india",
-                "lost",
-                "lov",
-                "rifl",
-                "rust"
-            ],
-            "entity_signature": "IN:in:india:india sovereign authorities",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-06T06:03:51.496156+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "My Father's Rusting Rifle and India's Lost Love for Guns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -1756,38 +2558,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "e657c208-9e99-40e2-b544-e276f9a76601",
-            "title": "'Tata sons feud shouldn't play out in public'",
-            "keywords": [
-                "commun",
-                "corporat",
-                "feud",
-                "interven",
-                "leader",
-                "nirmala",
-                "parsi",
-                "play",
-                "public",
-                "seek"
-            ],
-            "entity_signature": "india regional stakeholders:nirmala sitharaman:parsi community, corporate leaders' intervention",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-06T06:03:51.496156+00:00",
-            "last_seen": "2026-12-06T06:03:51.496156+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Tata sons feud shouldn't play out in public': Nirmala Sitharaman seeks Parsi community, corporate leaders' intervention"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
             ]
         },
         {
@@ -2409,779 +3179,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "8c1e0403-5117-42c0-91e8-4194f6f29d65",
-            "title": "Chennai Mayor launches projects for children",
-            "keywords": [
-                "chennai",
-                "children",
-                "launch",
-                "mayor",
-                "project"
-            ],
-            "entity_signature": "chennai mayor:children:civilians & impacted communities",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-05T23:52:11.782692+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Chennai Mayor launches projects for children"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "b0138ce5-cdb5-442e-8cb7-8c56696825c6",
-            "title": "Russia strikes shopping centre as wave of deadly",
-            "keywords": [
-                "attack",
-                "caus",
-                "centr",
-                "chao",
-                "deadli",
-                "kyiv",
-                "russia",
-                "shopp",
-                "strik",
-                "wav"
-            ],
-            "entity_signature": "RU:UA:ru:russia:shopping centre as wave of deadly attacks causes chaos",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-                "Russia strikes shopping centre in third day in a row of attacks on Kyiv"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Europe",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "0c298d3f-1269-4bf1-9703-db976ed03bb9",
-            "title": "Chained monkeys filmed picking coconuts prompts",
-            "keywords": [
-                "ban",
-                "call",
-                "cann",
-                "chain",
-                "coconut",
-                "film",
-                "milk",
-                "monkey",
-                "pick",
-                "prompt"
-            ],
-            "entity_signature": "TH:ban:chained monkeys filmed picking coconuts prompts calls for thai canned milk:legislation",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-04T17:44:30.062510+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "0c36a869-54a9-490c-b9e0-6dfc6a3f9bca",
-            "title": "In new SEC filing, Nvidia faults its own bosses",
-            "keywords": [
-                "boss",
-                "continu",
-                "fault",
-                "fil",
-                "huang",
-                "new",
-                "nvidia",
-                "prob",
-                "sec"
-            ],
-            "entity_signature": "Huang:Jensen:, nvidia faults its own bosses as huang probe continues:filing:in new sec",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "459cfed1-cce7-4345-9665-ba83d755c4ab",
-            "title": "US rejects petition seeking recall of 2.2 million",
-            "keywords": [
-                "accelera",
-                "million",
-                "peti",
-                "recall",
-                "reject",
-                "seek",
-                "tesla",
-                "vehicl"
-            ],
-            "entity_signature": "US:petition seeking recall of 2.2 million tesla vehicles:rejects:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "bbe57dcc-0654-4161-8ef5-84c384213104",
-            "title": "Mangione asks US judge for no more than 25-year",
-            "keywords": [
-                "ask",
-                "ceo",
-                "judg",
-                "kill",
-                "mangion",
-                "sentenc"
-            ],
-            "entity_signature": "US:asks us judge:ceo killing:collective_faction",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mangione asks US judge for no more than 25-year sentence for CEO killing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "c6215682-5ba7-429d-8900-78efd38da2a1",
-            "title": "At least 30 killed in attacks in Nigeria's",
-            "keywords": [
-                "attack",
-                "group",
-                "kill",
-                "least",
-                "nigeria",
-                "plateau",
-                "stat",
-                "youth"
-            ],
-            "entity_signature": "NG:at least 30:attacks:killed",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "At least 30 killed in attacks in Nigeria's Plateau state, youth group says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "a1326927-2cc1-45eb-bbdf-2858b946f3ed",
-            "title": "Hong Kong police arrest 2 over flat rental scam",
-            "keywords": [
-                "arrest",
-                "chines",
-                "flat",
-                "hong",
-                "kong",
-                "mainland",
-                "polic",
-                "rental",
-                "scam",
-                "student"
-            ],
-            "entity_signature": "CN:US:2:arrest:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hong Kong police arrest 2 over flat rental scam targeting mainland Chinese students"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "5f5ba414-7879-44d8-81c9-3078ef317ba1",
-            "title": "Gambians vote for president, incumbent Barrow",
-            "keywords": [
-                "3rd",
-                "barrow",
-                "gambian",
-                "incumbent",
-                "president",
-                "seek",
-                "term",
-                "vot"
-            ],
-            "entity_signature": "3rd term:asia-pacific regional stakeholders:election",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Gambians vote for president, incumbent Barrow seeks 3rd term"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "a4b27293-5ffc-4be8-b970-cab5888d800f",
-            "title": "China's interest in trimaran warships deepens as",
-            "keywords": [
-                "china",
-                "deepen",
-                "interest",
-                "new",
-                "satellit",
-                "spot",
-                "trimaran",
-                "vessel",
-                "warship"
-            ],
-            "entity_signature": "CN:as satellite spots new vessel:china:china's interest in trimaran warships",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China's interest in trimaran warships deepens as satellite spots new vessel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "3ffbb5df-2f3e-4f75-9f4c-afd99d0baab5",
-            "title": "Polls close in The Gambia as Adama Barrow seeks",
-            "keywords": [
-                "adama",
-                "barrow",
-                "clos",
-                "gambia",
-                "poll",
-                "seek",
-                "term",
-                "third"
-            ],
-            "entity_signature": "middle east regional stakeholders:polls close in the gambia as adama barrow:seeks",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Polls close in The Gambia as Adama Barrow seeks third term"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "cf3fef90-6d29-4788-83f6-f1e3340bb490",
-            "title": "Armed men kill at least 30 in village attacks in",
-            "keywords": [
-                "arm",
-                "attack",
-                "central",
-                "kill",
-                "least",
-                "men",
-                "nigeria",
-                "villag"
-            ],
-            "entity_signature": "NG:armed men:kill:least 30",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Armed men kill at least 30 in village attacks in central Nigeria"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "2a03c987-ba47-465a-8655-9b39b8a1486f",
-            "title": "ICE officers shoot and critically injure Texas man",
-            "keywords": [
-                "criticalli",
-                "ice",
-                "injur",
-                "man",
-                "officer",
-                "shoot",
-                "texa"
-            ],
-            "entity_signature": "and critically injure texas man:ice officers:middle east regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "ICE officers shoot and critically injure Texas man"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "903ad42f-3ec7-4998-949b-8c8fb856c98c",
-            "title": "Iran can't hit US soil, but it can bomb US bases",
-            "keywords": [
-                "araghchi",
-                "bas",
-                "bomb",
-                "doha",
-                "forum",
-                "hit",
-                "iran",
-                "soil"
-            ],
-            "entity_signature": "IR:US:Abbas:Mahmoud:bomb",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran can't hit US soil, but it can bomb US bases: Araghchi at Doha Forum"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "5524420b-3a62-43ff-8921-9eebf1ee4efe",
-            "title": "A Zimbabwean writer won a prestigious literary",
-            "keywords": [
-                "ai",
-                "allega",
-                "award",
-                "cam",
-                "literari",
-                "prestigiou",
-                "won",
-                "writer",
-                "zimbabwean"
-            ],
-            "entity_signature": "north america regional stakeholders:prestigious literary award, then came the ai allegations:syntactic_subject",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A Zimbabwean writer won a prestigious literary award, then came the AI allegations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "f16768ce-9bcd-4151-83c1-55390792a8d4",
-            "title": "Pakistani official says 5 killed in Balochistan",
-            "keywords": [
-                "attack",
-                "balochistan",
-                "camp",
-                "held",
-                "hostag",
-                "kill",
-                "mani",
-                "min",
-                "official",
-                "pakistani"
-            ],
-            "entity_signature": "PK:balochistan mine camp attack and many held hostage:civilians & impacted communities:civilians & impacted communities (hostage)",
-            "category": "National",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "63ca1dd8-165c-44ca-916e-a4485258eb35",
-            "title": "Restoration of J&K Statehood under consideration",
-            "keywords": [
-                "considera",
-                "minister",
-                "restora",
-                "statehood",
-                "union"
-            ],
-            "entity_signature": "india regional stakeholders:parliament:regulatory & state authorities",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Restoration of J&K Statehood under consideration, says Union Minister"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "c681ab0f-81a1-4f8e-a87f-a00814908a00",
-            "title": "Bangladesh emerging as new epicentre of",
-            "keywords": [
-                "bangladesh",
-                "bengal",
-                "emerg",
-                "epicentr",
-                "new",
-                "terrorism",
-                "west"
-            ],
-            "entity_signature": "BD:bangladesh:bangladesh emerging as new epicentre of terrorism, says west bengal cm:bangladesh sovereign authorities",
-            "category": "National",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Bangladesh emerging as new epicentre of terrorism, says West Bengal CM"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "522e013a-af32-4e5e-b43d-71d538850821",
-            "title": "No discussion on joining Congress, focus is on",
-            "keywords": [
-                "agrarian",
-                "congress",
-                "discussion",
-                "distress",
-                "focu",
-                "join",
-                "march",
-                "pawar",
-                "rohit",
-                "tractor"
-            ],
-            "entity_signature": "agrarian distress:collective_faction:congress",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-05T17:46:36.571530+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No discussion on joining Congress, focus is on tractor march over agrarian distress: Rohit Pawar"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "4fd804fb-1958-453b-ab9c-1cf658571d9a",
-            "title": "Rodrigo Duterte's ICC trial to begin with former",
-            "keywords": [
-                "begin",
-                "charg",
-                "crim",
-                "dutert",
-                "fac",
-                "former",
-                "human",
-                "icc",
-                "philippin",
-                "president"
-            ],
-            "entity_signature": "PH:conflict:court:crimes",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-11-29T09:54:15.615965+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 7,
-            "chapter_titles": [
-                "Rodrigo Duterte's ICC trial to begin with former Philippine president facing crimes against humanity charges",
-                "Rodrigo Duterte trial begins over killings during Philippine 'war on drugs'",
-                "Can Duterte's 'drug war' trial restore faith in international justice?",
-                "Rodrigo Duterte trial begins at ICC over killings during Philippine 'war on drugs'",
-                "Rodrigo Duterte pleads not guilty at ICC trial – video",
-                "The Guardian view on Rodrigo Duterte's trial: a test for the international criminal court as victims seek justice | Editorial",
-                "The ex-president on trial for his deadly 'war on drugs'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
-            "title": "No Sign of Unity Deal in Israel as",
-            "keywords": [
-                "deal",
-                "eisenkot",
-                "end",
-                "israel",
-                "netanyahu",
-                "sign",
-                "talk",
-                "uniti"
-            ],
-            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:diplomacy:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 7,
-            "chapter_titles": [
-                "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-                "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-                "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-                "Middle East live: Negotiations with PM Netanyahu are at an 'impasse', says Eisenkot",
-                "Israel's Eisenkot Poised to Form New Government Without Netanyahu",
-                "Eisenkot nears deal to replace Netanyahu as Bennett's coalition bid backfires",
-                "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East",
-                "France 24",
-                "NPR News",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "f572a661-391f-4cb0-acfc-a8a7841bdde0",
-            "title": "Our reporters look back the war in Gaza",
-            "keywords": [
-                "back",
-                "gaza",
-                "look",
-                "reporter",
-                "war"
-            ],
-            "entity_signature": "IL:PS:back:conflict:geopolitics",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Our reporters look back the war in Gaza",
-                "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-                "Palestinian dies of medical neglect in Israeli prison, rights groups say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Al Jazeera",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "70b8a63a-aa70-4fc1-9c6a-202a412fea68",
-            "title": "Riyadh city centre hit for the first time in",
-            "keywords": [
-                "centr",
-                "citi",
-                "first",
-                "hit",
-                "houthi",
-                "riyadh",
-                "strik",
-                "suspect"
-            ],
-            "entity_signature": "IR:SA:collective_faction:conflict:houthi",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Riyadh city centre hit for the first time in suspected Houthi strike",
-                "Houthi rebels strike central Riyadh for first time in years-long war"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "984c5734-da1a-4d2a-812d-22c240dba8d5",
-            "title": "French police arrest climate academic Andreas Malm",
-            "keywords": [
-                "academic",
-                "andrea",
-                "arrest",
-                "climat",
-                "french",
-                "malm",
-                "polic"
-            ],
-            "entity_signature": "FR:PS:SE:arrest:climate",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-04T17:44:30.062510+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "French police arrest climate academic Andreas Malm",
-                "Swedish climate academic Andreas Malm expelled from France after arrest"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "b5e01e38-1a8a-4811-8c63-36bd45dd805b",
-            "title": "China proposes 'emotions kill switch' for robot",
-            "keywords": [
-                "china",
-                "companion",
-                "emo",
-                "kill",
-                "propos",
-                "robot",
-                "switch"
-            ],
-            "entity_signature": "CN:china:china proposes 'emotions:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-05T08:48:36.865153+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China proposes 'emotions kill switch' for robot companions"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         }
     ],
