@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07T15:58:28.786707+00:00",
+    "last_updated": "2026-12-08T04:55:27.769682+00:00",
     "arcs": [
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
@@ -20,7 +20,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
             "chapter_count": 14,
             "chapter_titles": [
                 "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
@@ -67,7 +67,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
             "chapter_count": 5,
             "chapter_titles": [
                 "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
@@ -83,6 +83,1479 @@
                 "BBC News",
                 "Reuters",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "a293bb29-48b6-4984-a03d-8f99272f0845",
+            "title": "Is friendly fire to blame for the US F-16 crash",
+            "keywords": [
+                "blam",
+                "crash",
+                "fir",
+                "friendli",
+                "hormuz",
+                "strait"
+            ],
+            "entity_signature": "IR:US:blame:economy:fighter",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-05T17:46:36.571530+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+                "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+                "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+                "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+                "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Ars Technica",
+                "BBC Middle East",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "4af773de-2735-4a88-84d4-c02242c353dc",
+            "title": "Zelensky warns UK that Russia 'hates you'",
+            "keywords": [
+                "hat",
+                "russia",
+                "zelenski"
+            ],
+            "entity_signature": "RU:UA:UK:Volodymyr:Volodymyr Zelenskyy",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Zelensky warns UK that Russia 'hates you'",
+                "Zelenskyy is right – Russia hates the UK | Zoe Williams",
+                "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+                "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe",
+                "France 24",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "88c0dbc3-c6b3-49ad-82ed-6abdaefafb88",
+            "title": "UK social media ban for under-16s to start on 26",
+            "keywords": [
+                "16s",
+                "ban",
+                "may",
+                "media",
+                "social",
+                "start"
+            ],
+            "entity_signature": "UK:ban:facebook:legislation",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "UK social media ban for under-16s to start on 26 May",
+                "What we know about UK's under-16s social media ban",
+                "UK sets May 2027 start date for sweeping social media ban on under-16s",
+                "UK to enforce under-16 social media ban from May 2027"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7999999999999999,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "2b4991f2-dc04-4cb9-a861-0cc5274436a3",
+            "title": "Search for missing MH370 plane resumes, families",
+            "keywords": [
+                "famili",
+                "hopeful",
+                "mh370",
+                "miss",
+                "plan",
+                "remain",
+                "resum",
+                "say",
+                "search"
+            ],
+            "entity_signature": "MY:, families say, as they 'remain hopeful:civilians & impacted communities:civilians & impacted communities (families)",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-07T04:01:27.638280+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+                "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "13676aab-62b2-4773-8bf7-5ae0c037c6a1",
+            "title": "Hezbollah retreats from airport road on 6th night",
+            "keywords": [
+                "6th",
+                "airport",
+                "beirut",
+                "hezbollah",
+                "night",
+                "protest",
+                "retreat",
+                "road"
+            ],
+            "entity_signature": "LB:airport road:collective_faction:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-07T04:01:27.638280+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Hezbollah retreats from airport road on 6th night of Beirut protests",
+                "Lebanon: Hezbollah supporters block Beirut airport road"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "88b48e95-d140-4106-827d-e7e88beb9465",
+            "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for",
+            "keywords": [
+                "deal",
+                "million",
+                "plan",
+                "seek",
+                "tower",
+                "trad",
+                "trump",
+                "unveil",
+                "vietnam"
+            ],
+            "entity_signature": "US:VN:Donald:Donald Trump:diplomacy",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+                "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city's tallest skyscraper"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "New York Times",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9ba75d11-dd25-4c5f-9215-23be38c39d7d",
+            "title": "Mideast live: Israel's Eisenkot seeks to",
+            "keywords": [
+                "announc",
+                "coali",
+                "consolidat",
+                "eisenkot",
+                "govt",
+                "israel",
+                "mideast",
+                "minor",
+                "seek"
+            ],
+            "entity_signature": "IL:consolidate coalition:election:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Mideast live: Israel's Eisenkot seeks to consolidate coalition after announcing minority govt",
+                "Israel's Eisenkot seeks to consolidate coalition after announcing minority govt"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "eca08238-e1f3-4f77-9b95-b3329254327f",
+            "title": "Australia police arrest accountant accused of",
+            "keywords": [
+                "accountant",
+                "accus",
+                "arrest",
+                "australia",
+                "china",
+                "polic",
+                "spy"
+            ],
+            "entity_signature": "AU:CN:accountant accused of spying:arrest:au",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Australia police arrest accountant accused of spying for China",
+                "Australian police arrest citizen accused of spying for China"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "ce94bbf2-c26a-4d69-9a4e-4b2658c6a452",
+            "title": "UAE exits Sudan alliance as it hopes UK will lift",
+            "keywords": [
+                "allianc",
+                "candidat",
+                "exit",
+                "general",
+                "hop",
+                "lift",
+                "secretari",
+                "sudan",
+                "uae",
+                "veto"
+            ],
+            "entity_signature": "UK:collective_faction:diplomacy:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-03T15:38:53.272506+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "b17bbbb8-1c7f-4108-95ff-1a0400cf48b7",
+            "title": "Arrest of wildlife reserve head sparks debate",
+            "keywords": [
+                "arrest",
+                "conserva",
+                "debat",
+                "head",
+                "kenya",
+                "reserv",
+                "spark",
+                "wildlif"
+            ],
+            "entity_signature": "KE:arrest:justice:ke",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-04T08:52:35.903570+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e0129427-eecb-49ce-b634-d365205aa41b",
+            "title": "Beautiful, ugly, happy, sad: Takashi Murakami's",
+            "keywords": [
+                "beautiful",
+                "biggest",
+                "ever",
+                "exhibi",
+                "happi",
+                "murakami",
+                "open",
+                "sad",
+                "sydney",
+                "takashi"
+            ],
+            "entity_signature": "JP:japan:jp:opens",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beautiful, ugly, happy, sad: Takashi Murakami's biggest exhibition ever opens in Sydney"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ed711ffe-beea-459a-aae4-841af4a03aa1",
+            "title": "Greece tax site temporarily taken offline over",
+            "keywords": [
+                "attack",
+                "cyber",
+                "greec",
+                "offlin",
+                "sit",
+                "taken",
+                "tax",
+                "temporarili"
+            ],
+            "entity_signature": "GR:attack:conflict:gr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-05T23:52:11.782692+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Greece tax site temporarily taken offline over cyber-attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "1f0e4b76-2335-40ab-b44b-f5d395358496",
+            "title": "Death threats, disinformation and denial: the",
+            "keywords": [
+                "attack",
+                "death",
+                "denial",
+                "disinforma",
+                "educa",
+                "global",
+                "sex",
+                "threat"
+            ],
+            "entity_signature": "NL:attack:conflict:global",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Death threats, disinformation and denial: the global attack on sex education"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "d91f297d-b6c0-4220-a2f9-659456e4f4c5",
+            "title": "What do Australian teenagers think of the social",
+            "keywords": [
+                "australian",
+                "ban",
+                "media",
+                "one",
+                "social",
+                "teenager",
+                "think"
+            ],
+            "entity_signature": "AU:au:australia:australia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "What do Australian teenagers think of the social media ban one year on?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "bb281f9f-bb4f-40bb-aa0a-59a9a01f7890",
+            "title": "India's Quota for Women in Parliament to Test",
+            "keywords": [
+                "histori",
+                "india",
+                "inequal",
+                "parlia",
+                "quota",
+                "test",
+                "women"
+            ],
+            "entity_signature": "IN:collective_faction:history of inequality:in",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "India's Quota for Women in Parliament to Test History of Inequality"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "8ff9d061-a9fc-403f-a38e-1260851ab5bd",
+            "title": "Germany's 'White Tiger' online predator sentenced",
+            "keywords": [
+                "germani",
+                "nin",
+                "onlin",
+                "predator",
+                "sentenc",
+                "tiger",
+                "whit"
+            ],
+            "entity_signature": "DE:de:germany:germany's 'white tiger' online predator",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Germany's 'White Tiger' online predator sentenced to over nine years"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "03432f79-ac82-4061-9533-43f1a9a9682d",
+            "title": "New stained-glass windows unveiled in Notre-Dame",
+            "keywords": [
+                "cathedral",
+                "dam",
+                "glass",
+                "new",
+                "notr",
+                "stain",
+                "unveil",
+                "window"
+            ],
+            "entity_signature": "europe regional stakeholders:new stained-glass windows:notre-dame cathedral",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New stained-glass windows unveiled in Notre-Dame Cathedral"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "bac025c0-1849-4619-9613-175b1fe65eed",
+            "title": "Iran says women can ride motorcycles - but only",
+            "keywords": [
+                "hijab",
+                "iran",
+                "motorcycl",
+                "rid",
+                "wear",
+                "women"
+            ],
+            "entity_signature": "IR:ir:iran:iran says women can ride motorcycles - but only if they wear a hijab",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran says women can ride motorcycles - but only if they wear a hijab"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "bd408a6a-95df-4e50-b811-93f30617379b",
+            "title": "A24, the Studio Behind 'You Can See Everything,'",
+            "keywords": [
+                "a24",
+                "behind",
+                "everyth",
+                "million",
+                "rais",
+                "see",
+                "studio"
+            ],
+            "entity_signature": "$400 million:a24, the studio behind 'you can see everything,:north america regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-07T15:58:28.545724+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A24, the Studio Behind 'You Can See Everything,' Raises $400 Million"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "50fe5940-d56e-470f-94a5-35349ffc970f",
+            "title": "Pentagon readies Ukraine aid halt, European troop",
+            "keywords": [
+                "aid",
+                "budget",
+                "congress",
+                "deal",
+                "drawdown",
+                "european",
+                "halt",
+                "memo",
+                "pentagon",
+                "readi"
+            ],
+            "entity_signature": "EU:UA:congress:diplomacy:eu",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "e8c28138-e2fe-4621-9b03-24c3ea0d6f6e",
+            "title": "Girl awarded George Cross for heroism during",
+            "keywords": [
+                "attack",
+                "award",
+                "cross",
+                "georg",
+                "girl",
+                "heroism",
+                "southport"
+            ],
+            "entity_signature": "UK:attack:conflict:girl awarded george cross for heroism during southport",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Girl awarded George Cross for heroism during Southport attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "c534d900-423a-405f-9246-28b92ca96237",
+            "title": "Duolingo's Year in Review Is Here, but the Fun",
+            "keywords": [
+                "duolingo",
+                "fun",
+                "lost",
+                "review",
+                "transla"
+            ],
+            "entity_signature": "ES:duolingo's year in review is here, but the fun:es:lost",
+            "category": "Tech",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Duolingo's Year in Review Is Here, but the Fun Was Lost in Translation"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "CNET"
+            ]
+        },
+        {
+            "arc_id": "4aae4b17-c156-4476-b89e-8a83acf3c0ad",
+            "title": "Australian Arrested on Suspicion of Collecting",
+            "keywords": [
+                "arrest",
+                "australian",
+                "china",
+                "collect",
+                "informa",
+                "suspicion"
+            ],
+            "entity_signature": "AU:CN:activists:arrested:au",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Australian Arrested on Suspicion of Collecting Information for China"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "01f37316-ccb4-477f-95e3-e3ca5a3a99de",
+            "title": "'Please don't get angry': South Korea's banks",
+            "keywords": [
+                "angri",
+                "bank",
+                "calendar",
+                "demand",
+                "don",
+                "free",
+                "get",
+                "keep",
+                "korea",
+                "pleas"
+            ],
+            "entity_signature": "KR:demand:free calendars:kr",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Please don't get angry': South Korea's banks struggle to keep up with demand for free calendars"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "fdd0a5cd-1532-4e04-b326-786244f61e16",
+            "title": "Police reveal identity of air force",
+            "keywords": [
+                "air",
+                "drug",
+                "fled",
+                "forc",
+                "ident",
+                "kingpin",
+                "malaysia",
+                "polic",
+                "reveal",
+                "smuggl"
+            ],
+            "entity_signature": "MY:air force:collective_faction:health",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Police reveal identity of air force drug-smuggling kingpin who fled Malaysia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "c565f8eb-7faf-4933-9c05-36c0af51fe31",
+            "title": "Trump threatens troop, Ukraine cuts if US",
+            "keywords": [
+                "cut",
+                "govern",
+                "shut",
+                "threaten",
+                "troop",
+                "trump",
+                "ukrain"
+            ],
+            "entity_signature": "EU:UA:US:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump threatens troop, Ukraine cuts if US government shuts down"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "eabcb66b-7401-4eda-8596-37494394f041",
+            "title": "Deported academic Andreas Malm says French",
+            "keywords": [
+                "academic",
+                "andrea",
+                "deport",
+                "fabrica",
+                "french",
+                "malm",
+                "polic",
+                "slander"
+            ],
+            "entity_signature": "FR:PS:SE:collective_faction:deported academic andreas malm says french police's claims against him are 'slander and fabrication",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Deported academic Andreas Malm says French police's claims against him are 'slander and fabrication'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "f0136da3-1d4e-4630-8097-6f4f4d75b855",
+            "title": "Wes Streeting says Burnham must attend G20",
+            "keywords": [
+                "attend",
+                "burnham",
+                "despit",
+                "exclud",
+                "g20",
+                "must",
+                "street",
+                "trump",
+                "wes",
+                "zelenskyi"
+            ],
+            "entity_signature": "UA:Donald:Donald Trump:conflict:g20",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0f71a0fd-a190-4f89-9069-10239a2cedb3",
+            "title": "Belgian woman who killed her husband escapes",
+            "keywords": [
+                "belgian",
+                "cloth",
+                "daughter",
+                "escap",
+                "husband",
+                "kill",
+                "prison",
+                "swapp",
+                "woman"
+            ],
+            "entity_signature": "BE:be:belgian woman who:belgium",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Belgian woman who killed her husband escapes prison by swapping clothes with daughter"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "88fab86c-8f7f-492b-9ff7-467df97c8fd7",
+            "title": "Notre Dame in Paris unveils controversial new",
+            "keywords": [
+                "controversial",
+                "dam",
+                "glass",
+                "new",
+                "notr",
+                "pari",
+                "stain",
+                "unveil",
+                "window"
+            ],
+            "entity_signature": "FR:controversial new stained-glass windows:fr:france",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Notre Dame in Paris unveils controversial new stained-glass windows"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "7d5aa698-1fd0-4b67-a9b7-eafb74d61a39",
+            "title": "The Guardian view on Le Pen's meeting with",
+            "keywords": [
+                "another",
+                "brussel",
+                "call",
+                "meet",
+                "meloni",
+                "pen",
+                "view",
+                "wak"
+            ],
+            "entity_signature": "BE:IT:Giorgia:Giorgia Meloni:be",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The Guardian view on Le Pen's meeting with Meloni: another wake-up call for Brussels | Editorial"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "8619f425-1cc6-4539-9ea1-85d65eb080b1",
+            "title": "New York subway teens face murder over Chinese",
+            "keywords": [
+                "chines",
+                "death",
+                "fac",
+                "immigrant",
+                "murder",
+                "new",
+                "subway",
+                "teen",
+                "york"
+            ],
+            "entity_signature": "CN:china:cn:face",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New York subway teens face murder over Chinese immigrant death"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "4321b8cf-94e1-4786-bfcd-4335690407be",
+            "title": "Brazilian scientists discover world's largest",
+            "keywords": [
+                "brazilian",
+                "discover",
+                "forest",
+                "largest",
+                "marin",
+                "scientist",
+                "tropical",
+                "world"
+            ],
+            "entity_signature": "BR:br:brazil:brazilian scientists",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Brazilian scientists discover world's largest tropical marine forest"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "72f8f981-35d1-497e-a3d1-3db9bf6dd96d",
+            "title": "'Open political confrontation between Hezbollah",
+            "keywords": [
+                "confronta",
+                "govern",
+                "hezbollah",
+                "lebanes",
+                "open",
+                "political"
+            ],
+            "entity_signature": "LB:collective_faction:confrontation between hezbollah:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Open political confrontation between Hezbollah and the Lebanese government'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "36dd6391-1d09-43ca-9ba2-3a3767a26689",
+            "title": "Nvidia shares fall further as Huang's affair",
+            "keywords": [
+                "affair",
+                "delay",
+                "fall",
+                "fil",
+                "financial",
+                "huang",
+                "nvidia",
+                "shar"
+            ],
+            "entity_signature": "Huang:Jensen:filing:leader:north america regional stakeholders",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Nvidia shares fall further as Huang's affair delays financial filing"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC US"
+            ]
+        },
+        {
+            "arc_id": "f30b5ae9-ad23-4c38-b5c3-e86c5e4a9c2e",
+            "title": "Federal court blocks Trump administration's",
+            "keywords": [
+                "administra",
+                "block",
+                "court",
+                "federal",
+                "fil",
+                "post",
+                "trump",
+                "unredact",
+                "usaid"
+            ],
+            "entity_signature": "Donald:Donald Trump:blocks:court:federal court",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Federal court blocks Trump administration's posting of unredacted 'USAID files'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "a6112b7d-7dde-47f0-ad06-e288140a6bbc",
+            "title": "Funding Cuts Force Housing Watchdog to End 150",
+            "keywords": [
+                "cut",
+                "end",
+                "forc",
+                "fraud",
+                "fund",
+                "hous",
+                "investiga",
+                "watchdog"
+            ],
+            "entity_signature": "collective_faction:cuts:force housing watchdog",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "7ba8e540-dcc4-4297-943c-479075c17a4b",
+            "title": "Confirmed: Acer and Best Buy's $1,300 gaming",
+            "keywords": [
+                "acer",
+                "best",
+                "buy",
+                "confirm",
+                "gam",
+                "good",
+                "handheld",
+                "pric",
+                "tru"
+            ],
+            "entity_signature": "acer and best:buy:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Confirmed: Acer and Best Buy's $1,300 gaming handheld price was too good to be true"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "ac71ffc7-f7b8-4791-8213-910354524c78",
+            "title": "Allstate CEO says widespread tech outage was",
+            "keywords": [
+                "allstat",
+                "ceo",
+                "don",
+                "intentionalli",
+                "necessari",
+                "outag",
+                "tech",
+                "widespread"
+            ],
+            "entity_signature": "allstate ceo says widespread tech outage was 'necessary' and done 'intentionally:north america regional stakeholders:sovereign_stakeholder",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Allstate CEO says widespread tech outage was 'necessary' and done 'intentionally'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "26e822d5-aa65-4e12-be69-03a01e084721",
+            "title": "Elizabeth Warren Is Back and Ready to Take On",
+            "keywords": [
+                "america",
+                "back",
+                "corporat",
+                "elizabeth",
+                "readi",
+                "tak",
+                "trump",
+                "warren"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:and ready:back",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "d898fe77-7c9e-443e-b79e-8df17afc4eed",
+            "title": "Meet the quantum diamond microscope — it could",
+            "keywords": [
+                "brain",
+                "diamond",
+                "insid",
+                "meet",
+                "microscop",
+                "peer",
+                "quantum",
+                "soon"
+            ],
+            "entity_signature": "meet:north america regional stakeholders:quantum diamond microscope",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Meet the quantum diamond microscope — it could soon peer inside your brain"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "bdc70f7c-2a7c-40f7-9d66-270e0e0f9288",
+            "title": "Sensex opens flat, Nifty 50 sees decline as",
+            "keywords": [
+                "await",
+                "decision",
+                "declin",
+                "fed",
+                "flat",
+                "key",
+                "market",
+                "nifti",
+                "open",
+                "see"
+            ],
+            "entity_signature": "US:economics:federal reserve:flat, nifty 50 sees decline as markets await key fed decision",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sensex opens flat, Nifty 50 sees decline as markets await key Fed decision"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "f288e9cb-72ef-4baf-a641-f50cdda3bb93",
+            "title": "'RJD did not stand by us': Bihar Congress chief",
+            "keywords": [
+                "allianc",
+                "bihar",
+                "chief",
+                "congress",
+                "dead",
+                "decad",
+                "end",
+                "nearli",
+                "old",
+                "rjd"
+            ],
+            "entity_signature": "bihar congress:collective_faction:congress",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'RJD did not stand by us': Bihar Congress chief says nearly 3-decade-old alliance at 'dead end'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "534637cb-aff0-47ba-bfc3-00758df985f3",
+            "title": "Kerala HC appoints amicus curiae in plea by",
+            "keywords": [
+                "amicu",
+                "appoint",
+                "conversion",
+                "curia",
+                "eight",
+                "famili",
+                "kerala",
+                "plea",
+                "religiou",
+                "seek"
+            ],
+            "entity_signature": "india regional stakeholders:kerala hc appoints amicus curiae in plea by family of eight:legislation",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Kerala HC appoints amicus curiae in plea by family of eight seeking religious conversion"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "fd4884dc-401e-4172-883b-4452c5be96a2",
+            "title": "Visual artist Monica Dhaka's photo series",
+            "keywords": [
+                "acid",
+                "around",
+                "artist",
+                "attack",
+                "conversa",
+                "dhaka",
+                "monica",
+                "photo",
+                "refram",
+                "seri"
+            ],
+            "entity_signature": "BD:attacks:bangladesh:bangladesh sovereign authorities",
+            "category": "National",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Visual artist Monica Dhaka's photo series reframes the conversation around acid attacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "70e8b08e-f2e7-4b5b-a6d8-e998189f33f1",
+            "title": "Suspended AAP MP Kang seeks LS speaker's",
+            "keywords": [
+                "aap",
+                "bill",
+                "cit",
+                "delimita",
+                "interven",
+                "kang",
+                "seek",
+                "speaker",
+                "suspend",
+                "threat"
+            ],
+            "entity_signature": "india regional stakeholders:legislation:ls speaker's intervention citing threats",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Suspended AAP MP Kang seeks LS speaker's intervention citing threats after voting for delimitation bill"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "ddbcbde9-ae60-4a34-95d0-66d317436a2f",
+            "title": "Minors used to run fake mParivahan cyber fraud",
+            "keywords": [
+                "arrest",
+                "cyber",
+                "fak",
+                "fraud",
+                "minor",
+                "mparivahan",
+                "network",
+                "run",
+                "three",
+                "used"
+            ],
+            "entity_signature": "arrested:india regional stakeholders:justice",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Minors used to run fake mParivahan cyber fraud network; three arrested"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "505000f4-aeae-452a-861d-a0ffd64e5870",
+            "title": "Karnataka Cyber Command unearths SIM card racket",
+            "keywords": [
+                "arrest",
+                "card",
+                "command",
+                "cyber",
+                "eight",
+                "karnataka",
+                "racket",
+                "shivamogga",
+                "sim",
+                "tumakuru"
+            ],
+            "entity_signature": "arrest:eight:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-08T04:55:27.417095+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Karnataka Cyber Command unearths SIM card racket in Tumakuru and Shivamogga, arrest eight"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
             ]
         },
         {
@@ -122,38 +1595,6 @@
             ]
         },
         {
-            "arc_id": "a293bb29-48b6-4984-a03d-8f99272f0845",
-            "title": "Is friendly fire to blame for the US F-16 crash",
-            "keywords": [
-                "blam",
-                "crash",
-                "fir",
-                "friendli",
-                "hormuz",
-                "strait"
-            ],
-            "entity_signature": "IR:US:blame:economy:fighter",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-                "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
-                "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
-                "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Middle East",
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "539b89af-6444-417d-80d6-b1625a1842f3",
             "title": "Hezbollah supporters block Beirut roads and clash",
             "keywords": [
@@ -184,159 +1625,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "2b4991f2-dc04-4cb9-a861-0cc5274436a3",
-            "title": "Search for missing MH370 plane resumes, families",
-            "keywords": [
-                "famili",
-                "hopeful",
-                "mh370",
-                "miss",
-                "plan",
-                "remain",
-                "resum",
-                "say",
-                "search"
-            ],
-            "entity_signature": "MY:, families say, as they 'remain hopeful:civilians & impacted communities:civilians & impacted communities (families)",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-                "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "13676aab-62b2-4773-8bf7-5ae0c037c6a1",
-            "title": "Hezbollah retreats from airport road on 6th night",
-            "keywords": [
-                "6th",
-                "airport",
-                "beirut",
-                "hezbollah",
-                "night",
-                "protest",
-                "retreat",
-                "road"
-            ],
-            "entity_signature": "LB:airport road:collective_faction:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Hezbollah retreats from airport road on 6th night of Beirut protests",
-                "Lebanon: Hezbollah supporters block Beirut airport road"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "4af773de-2735-4a88-84d4-c02242c353dc",
-            "title": "Zelensky warns UK that Russia 'hates you'",
-            "keywords": [
-                "hat",
-                "russia",
-                "zelenski"
-            ],
-            "entity_signature": "RU:UA:UK:Volodymyr:Volodymyr Zelenskyy",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Zelensky warns UK that Russia 'hates you'",
-                "Zelenskyy is right – Russia hates the UK | Zoe Williams"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "ce94bbf2-c26a-4d69-9a4e-4b2658c6a452",
-            "title": "UAE exits Sudan alliance as it hopes UK will lift",
-            "keywords": [
-                "allianc",
-                "candidat",
-                "exit",
-                "general",
-                "hop",
-                "lift",
-                "secretari",
-                "sudan",
-                "uae",
-                "veto"
-            ],
-            "entity_signature": "UK:collective_faction:diplomacy:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "b17bbbb8-1c7f-4108-95ff-1a0400cf48b7",
-            "title": "Arrest of wildlife reserve head sparks debate",
-            "keywords": [
-                "arrest",
-                "conserva",
-                "debat",
-                "head",
-                "kenya",
-                "reserv",
-                "spark",
-                "wildlif"
-            ],
-            "entity_signature": "KE:arrest:justice:ke",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -428,68 +1716,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e0129427-eecb-49ce-b634-d365205aa41b",
-            "title": "Beautiful, ugly, happy, sad: Takashi Murakami's",
-            "keywords": [
-                "beautiful",
-                "biggest",
-                "ever",
-                "exhibi",
-                "happi",
-                "murakami",
-                "open",
-                "sad",
-                "sydney",
-                "takashi"
-            ],
-            "entity_signature": "JP:japan:jp:opens",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beautiful, ugly, happy, sad: Takashi Murakami's biggest exhibition ever opens in Sydney"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "ed711ffe-beea-459a-aae4-841af4a03aa1",
-            "title": "Greece tax site temporarily taken offline over",
-            "keywords": [
-                "attack",
-                "cyber",
-                "greec",
-                "offlin",
-                "sit",
-                "taken",
-                "tax",
-                "temporarili"
-            ],
-            "entity_signature": "GR:attack:conflict:gr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Greece tax site temporarily taken offline over cyber-attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
             ]
         },
         {
@@ -800,96 +2026,6 @@
             ]
         },
         {
-            "arc_id": "88b48e95-d140-4106-827d-e7e88beb9465",
-            "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for",
-            "keywords": [
-                "deal",
-                "million",
-                "plan",
-                "seek",
-                "tower",
-                "trad",
-                "trump",
-                "unveil",
-                "vietnam"
-            ],
-            "entity_signature": "US:VN:Donald:Donald Trump:diplomacy",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "1f0e4b76-2335-40ab-b44b-f5d395358496",
-            "title": "Death threats, disinformation and denial: the",
-            "keywords": [
-                "attack",
-                "death",
-                "denial",
-                "disinforma",
-                "educa",
-                "global",
-                "sex",
-                "threat"
-            ],
-            "entity_signature": "NL:attack:conflict:global",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Death threats, disinformation and denial: the global attack on sex education"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "d91f297d-b6c0-4220-a2f9-659456e4f4c5",
-            "title": "What do Australian teenagers think of the social",
-            "keywords": [
-                "australian",
-                "ban",
-                "media",
-                "one",
-                "social",
-                "teenager",
-                "think"
-            ],
-            "entity_signature": "AU:au:australia:australia sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "What do Australian teenagers think of the social media ban one year on?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
             "arc_id": "b913bffb-6475-46ee-a9d6-0dd0bf30938d",
             "title": "US suppliers land bigger roles in China's C929",
             "keywords": [
@@ -922,35 +2058,6 @@
             ]
         },
         {
-            "arc_id": "bb281f9f-bb4f-40bb-aa0a-59a9a01f7890",
-            "title": "India's Quota for Women in Parliament to Test",
-            "keywords": [
-                "histori",
-                "india",
-                "inequal",
-                "parlia",
-                "quota",
-                "test",
-                "women"
-            ],
-            "entity_signature": "IN:collective_faction:history of inequality:in",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "India's Quota for Women in Parliament to Test History of Inequality"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "ca44e56f-4294-4e45-9bd3-10cae574797e",
             "title": "Gloom deepens in German car industry as orders",
             "keywords": [
@@ -977,65 +2084,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "8ff9d061-a9fc-403f-a38e-1260851ab5bd",
-            "title": "Germany's 'White Tiger' online predator sentenced",
-            "keywords": [
-                "germani",
-                "nin",
-                "onlin",
-                "predator",
-                "sentenc",
-                "tiger",
-                "whit"
-            ],
-            "entity_signature": "DE:de:germany:germany's 'white tiger' online predator",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Germany's 'White Tiger' online predator sentenced to over nine years"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "03432f79-ac82-4061-9533-43f1a9a9682d",
-            "title": "New stained-glass windows unveiled in Notre-Dame",
-            "keywords": [
-                "cathedral",
-                "dam",
-                "glass",
-                "new",
-                "notr",
-                "stain",
-                "unveil",
-                "window"
-            ],
-            "entity_signature": "europe regional stakeholders:new stained-glass windows:notre-dame cathedral",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New stained-glass windows unveiled in Notre-Dame Cathedral"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
             ]
         },
         {
@@ -1131,37 +2179,6 @@
             ]
         },
         {
-            "arc_id": "9ba75d11-dd25-4c5f-9215-23be38c39d7d",
-            "title": "Mideast live: Israel's Eisenkot seeks to",
-            "keywords": [
-                "announc",
-                "coali",
-                "consolidat",
-                "eisenkot",
-                "govt",
-                "israel",
-                "mideast",
-                "minor",
-                "seek"
-            ],
-            "entity_signature": "IL:consolidate coalition:election:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mideast live: Israel's Eisenkot seeks to consolidate coalition after announcing minority govt"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "5dbabaf9-14be-4df4-817b-c013834f0c62",
             "title": "Full verdict on Man City financial rule breaches",
             "keywords": [
@@ -1190,63 +2207,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "bac025c0-1849-4619-9613-175b1fe65eed",
-            "title": "Iran says women can ride motorcycles - but only",
-            "keywords": [
-                "hijab",
-                "iran",
-                "motorcycl",
-                "rid",
-                "wear",
-                "women"
-            ],
-            "entity_signature": "IR:ir:iran:iran says women can ride motorcycles - but only if they wear a hijab",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran says women can ride motorcycles - but only if they wear a hijab"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "bd408a6a-95df-4e50-b811-93f30617379b",
-            "title": "A24, the Studio Behind 'You Can See Everything,'",
-            "keywords": [
-                "a24",
-                "behind",
-                "everyth",
-                "million",
-                "rais",
-                "see",
-                "studio"
-            ],
-            "entity_signature": "$400 million:a24, the studio behind 'you can see everything,:north america regional stakeholders",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-07T15:58:28.545724+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A24, the Studio Behind 'You Can See Everything,' Raises $400 Million"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
             ]
         },
         {
@@ -2227,935 +3187,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "1053f166-743c-4b51-b754-35428a343fe1",
-            "title": "Naval chief was killed during Saudi exercise",
-            "keywords": [
-                "attack",
-                "chief",
-                "claim",
-                "exercis",
-                "houthi",
-                "kill",
-                "naval",
-                "saudi",
-                "syria"
-            ],
-            "entity_signature": "SA:SY:as houthis:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "474e9f62-d9ef-4412-8ce5-254559921c8d",
-            "title": "Canadian moron enrages LA Fire Department, gets",
-            "keywords": [
-                "canadian",
-                "depart",
-                "enrag",
-                "fir",
-                "get",
-                "ice",
-                "media",
-                "moron",
-                "nabb",
-                "social"
-            ],
-            "entity_signature": "CA:ca:canada:canadian moron enrages la",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T00:40:45.814372+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "08a6f130-2861-490d-b821-359b3aea3786",
-            "title": "She spent millions on her ex-husband and his",
-            "keywords": [
-                "brutalli",
-                "famili",
-                "husband",
-                "kill",
-                "million",
-                "spent"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:her:killed",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "She spent millions on her ex-husband and his family - then they brutally killed her"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "c1217df9-55c9-4bb6-9fc2-bb970e81efb5",
-            "title": "Girl, 11, dies after incident on small boat",
-            "keywords": [
-                "boat",
-                "channel",
-                "cross",
-                "die",
-                "girl",
-                "incident",
-                "small",
-                "try"
-            ],
-            "entity_signature": "TR:dies:girl, 11,:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T17:46:36.571530+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Girl, 11, dies after incident on small boat trying to cross Channel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "6b834f02-09ec-4fb8-b05d-74f2182c6636",
-            "title": "My Father's Rusting Rifle and India's Lost Love",
-            "keywords": [
-                "father",
-                "gun",
-                "india",
-                "lost",
-                "lov",
-                "rifl",
-                "rust"
-            ],
-            "entity_signature": "IN:in:india:india sovereign authorities",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-06T06:03:51.496156+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "My Father's Rusting Rifle and India's Lost Love for Guns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "88da83c3-6f50-41cb-8b2d-f01dcd5acf70",
-            "title": "Iran says war with US remains volatile as leaders",
-            "keywords": [
-                "attend",
-                "doha",
-                "forum",
-                "iran",
-                "leader",
-                "remain",
-                "volatil",
-                "war"
-            ],
-            "entity_signature": "IR:US:conflict:diplomat:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-06T15:52:52.989606+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran says war with US remains volatile as leaders attend Doha Forum"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "ab98bf4d-beac-4398-b46c-513dff7e3653",
-            "title": "A.I. Toys Remain Easy to Buy Despite Efforts to",
-            "keywords": [
-                "buy",
-                "children",
-                "despit",
-                "easi",
-                "effort",
-                "keep",
-                "remain",
-                "toy"
-            ],
-            "entity_signature": "a.i. toys remain easy:buy:children",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T15:52:52.989606+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "332903bc-ecb0-46ca-9c7b-fc9ababfc2fa",
-            "title": "Wall Street's Biggest Stock Markets Introduce",
-            "keywords": [
-                "biggest",
-                "clock",
-                "introduc",
-                "market",
-                "round",
-                "stock",
-                "street",
-                "trad",
-                "wall"
-            ],
-            "entity_signature": "economics:economy:introduce",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T15:52:52.989606+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Wall Street's Biggest Stock Markets Introduce Round-the-Clock Trading"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "602ed2de-2d20-4e56-852f-423242ebda37",
-            "title": "Apple could build an App Store for AI agents",
-            "keywords": [
-                "agent",
-                "ai",
-                "app",
-                "appl",
-                "build",
-                "stor"
-            ],
-            "entity_signature": "app store:apple:apple could",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Apple could build an App Store for AI agents"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "4d3b09be-2bd0-45e4-905c-facf758bcf71",
-            "title": "The uncredited father of the CD has died",
-            "keywords": [
-                "died",
-                "father",
-                "uncredit"
-            ],
-            "entity_signature": "died:north america regional stakeholders:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The uncredited father of the CD has died"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "35ca9afb-ea82-42a1-bf04-d7f870670300",
-            "title": "Gambia's President, Adama Barrow, Wins Third Term",
-            "keywords": [
-                "adama",
-                "barrow",
-                "despit",
-                "gambia",
-                "pledg",
-                "president",
-                "term",
-                "third",
-                "win"
-            ],
-            "entity_signature": "gambia's president, adama barrow,:north america regional stakeholders:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Gambia's President, Adama Barrow, Wins Third Term Despite Pledge"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "8a11a5a4-23e6-42cf-8c7e-e8f0a28bb357",
-            "title": "Pangram CEO says we should 'not pretend' its AI",
-            "keywords": [
-                "ai",
-                "ceo",
-                "detector",
-                "infallibl",
-                "pangram",
-                "pretend"
-            ],
-            "entity_signature": "north america regional stakeholders:pangram ceo says we should 'not pretend' its ai detector is 'infallible:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "a8e010b5-b4c5-4eb2-ba77-fbf3c9951f6e",
-            "title": "Done obsessing over Spotify Wrapped? Meet the",
-            "keywords": [
-                "copycat",
-                "don",
-                "meet",
-                "obsess",
-                "spotifi",
-                "wrapp"
-            ],
-            "entity_signature": "copycats:done obsessing over spotify wrapped?:meet",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Done obsessing over Spotify Wrapped? Meet the copycats"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "5ca514cc-730f-4bd2-babd-fafcdda78de9",
-            "title": "Ukraine cut troop losses by a quarter while",
-            "keywords": [
-                "back",
-                "commander",
-                "cut",
-                "hold",
-                "loss",
-                "quarter",
-                "russia",
-                "troop",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:collective_faction:commander:cut",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukraine cut troop losses by a quarter while holding back Russia, commander says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "40d41200-0cc0-42c5-929b-cd22f9c7b2ce",
-            "title": "Standard Chartered resumes Hong Kong mobile",
-            "keywords": [
-                "bank",
-                "charter",
-                "hong",
-                "kong",
-                "mobil",
-                "precautionari",
-                "resum",
-                "standard",
-                "suspension"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:hong kong mobile banking:resumes",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Standard Chartered resumes Hong Kong mobile banking after precautionary suspension"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "75664370-60f2-4bc1-8f32-1326e3b7c747",
-            "title": "Deep-sea search resumes for Malaysia Airlines",
-            "keywords": [
-                "airlin",
-                "deep",
-                "flight",
-                "malaysia",
-                "mh370",
-                "resum",
-                "sea",
-                "search"
-            ],
-            "entity_signature": "MY:deep-sea search:malaysia:malaysia airlines flight mh370",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Deep-sea search resumes for Malaysia Airlines flight MH370"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "f217823b-e2f7-4369-afc9-c02165b1eac6",
-            "title": "US admits F-16 shot down by 'friendly fire'",
-            "keywords": [
-                "admit",
-                "fir",
-                "friendli",
-                "shot"
-            ],
-            "entity_signature": "US:down:geopolitics:military",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US admits F-16 shot down by 'friendly fire'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "7ee15570-9a15-4c45-b63a-fef6fc320e6a",
-            "title": "Search for missing Malaysia Airlines Flight MH370",
-            "keywords": [
-                "airlin",
-                "flight",
-                "malaysia",
-                "mh370",
-                "miss",
-                "resum",
-                "search"
-            ],
-            "entity_signature": "MY:malaysia:malaysia sovereign authorities:ministry",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Search for missing Malaysia Airlines Flight MH370 resumes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "87513ce5-e095-417d-86c5-b88784fcb245",
-            "title": "Mahua Moitra questions voting on Delimitation by",
-            "keywords": [
-                "contrast",
-                "delimita",
-                "disqualifica",
-                "fac",
-                "mahua",
-                "moitra",
-                "mps",
-                "ques",
-                "sir",
-                "vot"
-            ],
-            "entity_signature": "disqualification, contrasts it:facing:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mahua Moitra questions voting on Delimitation by MPs facing disqualification, contrasts it with SIR"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "9a039e7d-0dcd-4bd1-b11f-81c320ff705d",
-            "title": "'Semiconductor projects hijacked to BJP-ruled",
-            "keywords": [
-                "babu",
-                "bjp",
-                "fair",
-                "hijack",
-                "ism",
-                "minister",
-                "play",
-                "project",
-                "rul",
-                "seek"
-            ],
-            "entity_signature": "fair play:india regional stakeholders:seeks",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Semiconductor projects hijacked to BJP-ruled States': Telangana Minister Sridhar Babu seeks fair play in ISM 2.0"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "9af628e4-e52a-4adf-97ce-5b521e4980f4",
-            "title": "Six people killed after car crashes into hill",
-            "keywords": [
-                "andhra",
-                "car",
-                "crash",
-                "dam",
-                "hill",
-                "kill",
-                "nagarjunasagar",
-                "near",
-                "peopl",
-                "six"
-            ],
-            "entity_signature": "health:india regional stakeholders:killed",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-07T04:01:27.638280+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Six people killed after car crashes into hill near Nagarjunasagar dam in Andhra"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "aaf238d8-d58b-4fe5-a15d-479e401a6bc3",
-            "title": "Insurgents in Pakistan Attack Vast Mining",
-            "keywords": [
-                "attack",
-                "authoriti",
-                "hostag",
-                "insurgent",
-                "min",
-                "pakistan",
-                "project",
-                "say",
-                "tak",
-                "vast"
-            ],
-            "entity_signature": "PK:attack:civilians & impacted communities:civilians & impacted communities (hostages)",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-05T00:40:45.814372+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-                "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "23aea569-4ec5-4baa-ab9f-b19e84e2d05a",
-            "title": "Australian grocery giant Woolworths misled",
-            "keywords": [
-                "australian",
-                "court",
-                "customer",
-                "discount",
-                "fak",
-                "giant",
-                "groceri",
-                "misl",
-                "rul",
-                "woolworth"
-            ],
-            "entity_signature": "AU:au:australia:australian grocery giant woolworths misled customers with fake discounts, court",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "61e562e7-0f87-45be-88dd-b9ad885ee765",
-            "title": "RBI goes for steep rate hike as inflation bites",
-            "keywords": [
-                "bit",
-                "goe",
-                "hik",
-                "infla",
-                "rat",
-                "rbi",
-                "steep"
-            ],
-            "entity_signature": "as inflation bites:economics:economy",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-05T08:48:36.865153+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "RBI goes for steep rate hike as inflation bites"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "be10728f-c075-4db5-87db-d2246d270cef",
-            "title": "Brooklyn art space faces backlash after hosting",
-            "keywords": [
-                "art",
-                "backlash",
-                "brooklyn",
-                "fac",
-                "holiday",
-                "host",
-                "palantir",
-                "parti",
-                "spac"
-            ],
-            "entity_signature": "backlash:brooklyn art space:civilians & impacted communities",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Brooklyn art space faces backlash after hosting Palantir holiday party"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "9c32eb46-976f-466e-bd7f-fc7ac9bb8ad4",
-            "title": "Business secretary warns against laws to slow AI",
-            "keywords": [
-                "ai",
-                "busi",
-                "develop",
-                "law",
-                "secretari",
-                "slow"
-            ],
-            "entity_signature": "UK:business secretary:laws:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-06T15:52:52.989606+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Business secretary warns against laws to slow AI development"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "32cc5738-884e-4831-b2bb-e44c5e4fc868",
-            "title": "Another American aircraft brought down US F-16",
-            "keywords": [
-                "aircraft",
-                "american",
-                "another",
-                "brought",
-                "hormuz",
-                "jet",
-                "militari",
-                "near",
-                "strait"
-            ],
-            "entity_signature": "US:another american aircraft brought down us f-16 jet near strait of hormuz, us military says:collective_faction:geopolitics",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "ffeb2ade-d9d9-4771-a0db-52162e1136fc",
-            "title": "US NSA weighing restrictions on AI-powered",
-            "keywords": [
-                "ai",
-                "cryptographi",
-                "nsa",
-                "power",
-                "restric",
-                "weigh",
-                "work"
-            ],
-            "entity_signature": "US:nsa:restrictions:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US NSA weighing restrictions on AI-powered cryptography work"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "7e9694ac-cb99-42a4-9470-4b94a6b5c35b",
-            "title": "EU foreign policy chief says Trump's envoy",
-            "keywords": [
-                "chief",
-                "envoy",
-                "foreign",
-                "kushner",
-                "narrativ",
-                "polici",
-                "russia",
-                "tak",
-                "trump"
-            ],
-            "entity_signature": "EU:RU:Donald:Donald Trump:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "0c47671b-8e89-4585-8c7b-dafb8b36f258",
-            "title": "Riyadh's iconic Faisaliah Tower struck by drone",
-            "keywords": [
-                "attack",
-                "dron",
-                "faisaliah",
-                "houthi",
-                "iconic",
-                "riyadh",
-                "struck",
-                "tower"
-            ],
-            "entity_signature": "SA:collective_faction:conflict:drone",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "722c9dc5-8e7b-4cd0-b604-0cacd030cad6",
-            "title": "New Yorkers march to honour immigrant chef killed",
-            "keywords": [
-                "attack",
-                "chef",
-                "honour",
-                "immigrant",
-                "kill",
-                "march",
-                "new",
-                "subway",
-                "yorker"
-            ],
-            "entity_signature": "CN:china:cn:conflict",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-06T22:39:01.783149+00:00",
-            "last_seen": "2026-12-06T22:39:01.783149+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Yorkers march to honour immigrant chef killed in subway attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC News"
             ]
         }
     ],
