@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-09T02:00:05.697628+00:00",
+    "last_updated": "2026-12-09T14:40:01.325959+00:00",
     "arcs": [
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
@@ -20,8 +20,8 @@
                 "Middle East"
             ],
             "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 16,
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 20,
             "chapter_titles": [
                 "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
                 "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
@@ -38,12 +38,17 @@
                 "Israel's Eisenkot Faces Battle in Vote to Unseat Netanyahu",
                 "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
                 "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
-                "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party"
+                "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+                "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+                "Israel's Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
+                "Israeli ultra-Orthodox party backs Eisenkot ahead of vote to approve government",
+                "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
             "sources_involved": [
                 "BBC Middle East",
+                "BBC News",
                 "France 24",
                 "NPR News",
                 "New York Times",
@@ -71,15 +76,16 @@
                 "Europe"
             ],
             "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 6,
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 7,
             "chapter_titles": [
                 "Far-right takes power in German state for first time since second world war as Merz warns of 'profound turning point' – Europe live",
                 "Far-right politician elected as German state premier for first time since 1945",
                 "Germany's Siegmund elected first far-right premier in eastern state since WWII",
                 "A far-right party will lead a German state for the first time since the Nazi era",
                 "Far right takes power in German state for first time since World War Two",
-                "AfD forms Germany's first far-right state govt since World War II"
+                "AfD forms Germany's first far-right state govt since World War II",
+                "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live"
             ],
             "importance_trend": "rising",
             "peak_velocity": 1.0,
@@ -88,6 +94,1348 @@
                 "France 24",
                 "NPR News",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c565f8eb-7faf-4933-9c05-36c0af51fe31",
+            "title": "Trump threatens troop, Ukraine cuts if US",
+            "keywords": [
+                "cut",
+                "govern",
+                "shut",
+                "threaten",
+                "troop",
+                "trump",
+                "ukrain"
+            ],
+            "entity_signature": "EU:UA:US:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Trump threatens troop, Ukraine cuts if US government shuts down",
+                "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+                "European coalition pledges €100 million for Ukraine civil protection",
+                "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe",
+                "France 24",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "13676aab-62b2-4773-8bf7-5ae0c037c6a1",
+            "title": "Hezbollah retreats from airport road on 6th night",
+            "keywords": [
+                "6th",
+                "airport",
+                "beirut",
+                "hezbollah",
+                "night",
+                "protest",
+                "retreat",
+                "road"
+            ],
+            "entity_signature": "LB:airport road:collective_faction:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-07T04:01:27.638280+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Hezbollah retreats from airport road on 6th night of Beirut protests",
+                "Lebanon: Hezbollah supporters block Beirut airport road",
+                "Hezbollah supporters block roads in latest protest",
+                "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "France 24",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "a46d6d69-7653-486e-933f-a373776d8690",
+            "title": "Afghanistan says retaliatory strikes on Pakistan",
+            "keywords": [
+                "afghanistan",
+                "intelligenc",
+                "kill",
+                "pakistan",
+                "retaliatori",
+                "sit",
+                "strik",
+                "wound"
+            ],
+            "entity_signature": "AF:PK:af:afghanistan:afghanistan says retaliatory",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
+                "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+                "Afghanistan launches strikes on Pakistan as conflict intensifies"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "e70add52-f824-4353-b012-b63ede8499bb",
+            "title": "Australian man accused of murdering Thai teenager",
+            "keywords": [
+                "accus",
+                "australian",
+                "begin",
+                "found",
+                "kill",
+                "man",
+                "murder",
+                "suitcas",
+                "teenager",
+                "thai"
+            ],
+            "entity_signature": "AU:TH:au:australia:australia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T16:15:47.798976+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Australian man accused of murdering Thai teenager found in suitcase claims 'she tried to kill me' as trial begins",
+                "Australian man accused of murdering Thai teenager to take stand after chaotic day in court"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "bdc70f7c-2a7c-40f7-9d66-270e0e0f9288",
+            "title": "Sensex opens flat, Nifty 50 sees decline as",
+            "keywords": [
+                "await",
+                "decision",
+                "declin",
+                "fed",
+                "flat",
+                "key",
+                "market",
+                "nifti",
+                "open",
+                "see"
+            ],
+            "entity_signature": "US:economics:federal reserve:flat, nifty 50 sees decline as markets await key fed decision",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-08T04:55:27.417095+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Sensex opens flat, Nifty 50 sees decline as markets await key Fed decision",
+                "Sensex gains 105 points, Nifty closes above 25,950 as investors await US Fed decision"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "36d71ad6-f4f8-4b41-adab-d31adf98a508",
+            "title": "Two Deadly Train Attacks, Two Different Responses",
+            "keywords": [
+                "attack",
+                "beij",
+                "deadli",
+                "different",
+                "respons",
+                "train",
+                "two"
+            ],
+            "entity_signature": "CN:JP:, two different responses:attacks:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-08T16:15:47.798976+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Two Deadly Train Attacks, Two Different Responses From Beijing"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "fffbe64d-97fd-40ec-8392-937949bbd025",
+            "title": "French billionaire slapped in the face as he",
+            "keywords": [
+                "arriv",
+                "billionair",
+                "court",
+                "fac",
+                "french",
+                "slapp"
+            ],
+            "entity_signature": "FR:arrives at court:as he arrives:collective_faction",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-08T16:15:47.798976+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "French billionaire slapped in the face as he arrives at court"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "34b43efd-1c05-42d3-9f1b-24c9543e49d0",
+            "title": "US government loosens block on wind power",
+            "keywords": [
+                "approval",
+                "block",
+                "govern",
+                "loosen",
+                "power",
+                "wind"
+            ],
+            "entity_signature": "US:block:climate:legislation",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US government loosens block on wind power approvals"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Ars Technica"
+            ]
+        },
+        {
+            "arc_id": "5c888e94-de6f-46fd-b263-613a93bbc4ef",
+            "title": "Trump admin can't block Utah gambling laws, US",
+            "keywords": [
+                "admin",
+                "block",
+                "cas",
+                "gambl",
+                "judg",
+                "kalshi",
+                "law",
+                "rul",
+                "trump",
+                "utah"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:block:judge",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Ars Technica"
+            ]
+        },
+        {
+            "arc_id": "3a17d9f6-dde4-4e27-9904-25fbffd357e2",
+            "title": "'A test of the health and of the resilience of",
+            "keywords": [
+                "democraci",
+                "german",
+                "health",
+                "resilienc",
+                "test"
+            ],
+            "entity_signature": "DE:a:conflict:de",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'A test of the health and of the resilience of German democracy'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "24340aa6-a990-46a6-8e42-16bb87d03069",
+            "title": "Satellite images show Russian military",
+            "keywords": [
+                "border",
+                "build",
+                "finnish",
+                "imag",
+                "infrastructur",
+                "militari",
+                "russian",
+                "satellit",
+                "show"
+            ],
+            "entity_signature": "FI:RU:-up:build:climate",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Satellite images show Russian military infrastructure build-up on Finnish border"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "94b94b43-0c63-4110-8db7-d10e1b44c7c3",
+            "title": "Hezbollah calls for nationwide strike as",
+            "keywords": [
+                "aoun",
+                "call",
+                "cas",
+                "explosiv",
+                "hezbollah",
+                "nationwid",
+                "president",
+                "pursu",
+                "strik"
+            ],
+            "entity_signature": "LB:as president aoun vows:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "34abd977-cace-4edb-bb62-429d8c463197",
+            "title": "Anthropic blocks Claude from cybersecurity",
+            "keywords": [
+                "anthropic",
+                "block",
+                "claud",
+                "crack",
+                "cybersecur",
+                "encryp",
+                "research"
+            ],
+            "entity_signature": "anthropic:blocks:claude",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "cb4b2b1c-cbe9-41e9-a58f-1ce1ef9cafc7",
+            "title": "Apple's robot HomeView may launch next year",
+            "keywords": [
+                "appl",
+                "homeview",
+                "launch",
+                "may",
+                "robot"
+            ],
+            "entity_signature": "apple:apple's robot homeview may:launch",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T02:00:05.388442+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Apple's robot HomeView may launch next year"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "ed4c62b7-809c-4256-9fe9-debac75cf199",
+            "title": "Apple challenges 'astonishing, unprecedented' $2",
+            "keywords": [
+                "appl",
+                "astonish",
+                "billion",
+                "cas",
+                "challeng",
+                "fin",
+                "spotifi",
+                "unprecedent"
+            ],
+            "entity_signature": "EU:apple:apple challenges 'astonishing, unprecedented' $2 billion eu:eu",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "56478f15-b6bf-431b-bfcd-9a380b3759a6",
+            "title": "How Russia's Oil Outpost in India Is Sending Fuel",
+            "keywords": [
+                "back",
+                "fuel",
+                "hom",
+                "india",
+                "oil",
+                "outpost",
+                "russia",
+                "send"
+            ],
+            "entity_signature": "IN:RU:back:home:how russia's oil outpost in india is sending fuel",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "How Russia's Oil Outpost in India Is Sending Fuel Back Home"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "c03100e0-0ea0-430a-8fdc-393cb00bd7d6",
+            "title": "Firms interested in Hong Kong's industrial park",
+            "keywords": [
+                "digit",
+                "doubl",
+                "firm",
+                "hit",
+                "hong",
+                "industrial",
+                "interest",
+                "kong",
+                "launch",
+                "near"
+            ],
+            "entity_signature": "CN:china:china sovereign authorities:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Firms interested in Hong Kong's industrial park hit double digits as launch nears"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "704deeb0-1bea-4125-a57b-64b657625aac",
+            "title": "New Zealand's 'vague' plan to cut emissions is",
+            "keywords": [
+                "court",
+                "cut",
+                "emission",
+                "high",
+                "new",
+                "plan",
+                "rul",
+                "unlawful",
+                "vagu",
+                "zealand"
+            ],
+            "entity_signature": "NZ:climate:court:cut",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Zealand's 'vague' plan to cut emissions is unlawful, high court rules"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9a17f77c-b315-4d6e-ac23-bd5239472b04",
+            "title": "'A big sigh of relief': the Thai activists who",
+            "keywords": [
+                "activist",
+                "air",
+                "big",
+                "clean",
+                "eight",
+                "fought",
+                "relief",
+                "sigh",
+                "thai",
+                "won"
+            ],
+            "entity_signature": "TH:activists:civic activists / protesters:civic activists / protesters (activists)",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'A big sigh of relief': the Thai activists who fought for clean air for eight years, and won"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "b7649ecf-1ddc-4375-b9e8-8c1edb9f2688",
+            "title": "TikTok first company to be fined under",
+            "keywords": [
+                "australia",
+                "ban",
+                "compani",
+                "fin",
+                "first",
+                "media",
+                "social",
+                "tiktok"
+            ],
+            "entity_signature": "AU:au:australia:australia's social media ban",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "TikTok first company to be fined under Australia's social media ban"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "0323bcd0-5898-41ee-b4cc-d6db7614d83a",
+            "title": "'No timeline' for return of online shopping at",
+            "keywords": [
+                "attack",
+                "australia",
+                "cyber",
+                "largest",
+                "onlin",
+                "return",
+                "shopp",
+                "supermarket",
+                "timelin"
+            ],
+            "entity_signature": "AU:attack:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "23964084-ab5c-4094-9aca-049f2950953f",
+            "title": "Nurses, rescuers and a librarian: Tracing the",
+            "keywords": [
+                "attack",
+                "dozen",
+                "kill",
+                "librarian",
+                "nurs",
+                "rescuer",
+                "russian",
+                "trac",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:a russian attack:conflict:killed",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "7ea90120-9f92-4af3-ae42-d5af018d276f",
+            "title": "Ukrainian air strike hits Russian port city of",
+            "keywords": [
+                "air",
+                "citi",
+                "governor",
+                "hit",
+                "local",
+                "port",
+                "russian",
+                "strik",
+                "taganrog",
+                "ukrainian"
+            ],
+            "entity_signature": "RU:UA:conflict:hits russian port city of taganrog, local governor says:ru",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukrainian air strike hits Russian port city of Taganrog, local governor says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "314fd682-3d98-49cc-8993-5c1fbbfb7092",
+            "title": "Italy strikes deal with Nasa to build first home",
+            "keywords": [
+                "build",
+                "deal",
+                "first",
+                "hom",
+                "human",
+                "itali",
+                "moon",
+                "nasa",
+                "strik"
+            ],
+            "entity_signature": "IT:US:Giorgia:Giorgia Meloni:deal",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Italy strikes deal with Nasa to build first home for humans on the moon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "803deb2a-0e23-4b86-b29e-1d84222c3c2a",
+            "title": "Collapse of vital Atlantic current is",
+            "keywords": [
+                "atlantic",
+                "climat",
+                "collaps",
+                "current",
+                "existential",
+                "iceland",
+                "minister",
+                "threat",
+                "vital"
+            ],
+            "entity_signature": "EU:climate:collapse of vital atlantic current is 'existential threat', says iceland's climate minister:crisis",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Collapse of vital Atlantic current is 'existential threat', says Iceland's climate minister"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "4f035732-b0fb-442b-81c8-aaaacfc552e2",
+            "title": "Houthis strike iconic Saudi skyscraper, second",
+            "keywords": [
+                "hit",
+                "houthi",
+                "iconic",
+                "less",
+                "saudi",
+                "second",
+                "skyscraper",
+                "strik"
+            ],
+            "entity_signature": "SA:collective_faction:conflict:houthis",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Houthis strike iconic Saudi skyscraper, second hit in less than a week"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "910eddc2-c893-4e10-9e4a-68c6312f1022",
+            "title": "Yemen's Houthis say they launched a series of",
+            "keywords": [
+                "arabia",
+                "attack",
+                "houthi",
+                "launch",
+                "saudi",
+                "say",
+                "seri",
+                "yemen"
+            ],
+            "entity_signature": "SA:collective_faction:houthis:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Yemen's Houthis say they launched a series of attacks on Saudi Arabia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "e1468ccf-f116-4217-92c8-689feeb4ac75",
+            "title": "EU's trade 'kill switch': A deterrent or a step",
+            "keywords": [
+                "deterrent",
+                "kill",
+                "step",
+                "switch",
+                "toward",
+                "trad",
+                "war"
+            ],
+            "entity_signature": "EU:analysts:conflict:economics",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EU's trade 'kill switch': A deterrent or a step towards a trade war?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "8966b2fe-6b08-4d6d-a400-11d7ce240e66",
+            "title": "Google launches Gemini minis, cute assistants",
+            "keywords": [
+                "assistant",
+                "cut",
+                "dot",
+                "gemini",
+                "googl",
+                "help",
+                "launch",
+                "lik",
+                "meant",
+                "mini"
+            ],
+            "entity_signature": "gemini minis, cute assistants like dots and muse meant:google:launches",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "2d403a14-9a95-4b08-9234-21fc07ed2630",
+            "title": "The Far-Right AfD's Win in Germany Rattles Europe",
+            "keywords": [
+                "afd",
+                "europ",
+                "far",
+                "germani",
+                "rattl",
+                "right",
+                "win"
+            ],
+            "entity_signature": "DE:EU:de:eu:european union",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The Far-Right AfD's Win in Germany Rattles Europe"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "e9fda855-3221-446d-a498-66d66d1307df",
+            "title": "SCOTUS to weigh third-country deportation policy",
+            "keywords": [
+                "accus",
+                "ceo",
+                "countri",
+                "deporta",
+                "help",
+                "megaspe",
+                "polici",
+                "scotu",
+                "third",
+                "weigh"
+            ],
+            "entity_signature": "CN:US:china:civilians & impacted communities:civilians & impacted communities (migrants)",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "c53e7561-154b-45c1-b0f4-262ddf16c332",
+            "title": "New York governor says she made 'over 500'",
+            "keywords": [
+                "ai",
+                "governor",
+                "help",
+                "mad",
+                "new",
+                "reform",
+                "york"
+            ],
+            "entity_signature": "new york governor says she made 'over 500' reforms with the help of ai:north america regional stakeholders:sovereign_stakeholder",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New York governor says she made 'over 500' reforms with the help of AI"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "29c54def-b618-49e6-a6fd-9f966fae8be7",
+            "title": "Defense Tech Start-Up Strikes Deal With Army to",
+            "keywords": [
+                "armi",
+                "deal",
+                "defens",
+                "engineer",
+                "militari",
+                "part",
+                "start",
+                "strik",
+                "tech"
+            ],
+            "entity_signature": "army:collective_faction:deal",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "d81f424d-3b12-459b-8ff0-9ba0cb2d2055",
+            "title": "Trump Insists Putin Wants Peace. Europe Isn't",
+            "keywords": [
+                "buy",
+                "europ",
+                "insist",
+                "isn",
+                "peac",
+                "putin",
+                "trump",
+                "want"
+            ],
+            "entity_signature": "EU:RU:UA:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump Insists Putin Wants Peace. Europe Isn't Buying It."
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "b337e24f-aafa-4253-aaed-2e2d5e5b3d71",
+            "title": "Spotify is cutting 5 percent of its global",
+            "keywords": [
+                "cutt",
+                "global",
+                "percent",
+                "spotifi",
+                "workforc"
+            ],
+            "entity_signature": "5 percent of its global workforce:cutting:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Spotify is cutting 5 percent of its global workforce"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "00fbb274-ac8a-4a6e-a8c0-9f38612930f4",
+            "title": "Reflection Robotics' new model aims to one-shot",
+            "keywords": [
+                "aim",
+                "electronic",
+                "manufactur",
+                "model",
+                "new",
+                "one",
+                "reflec",
+                "robotic",
+                "shot"
+            ],
+            "entity_signature": "electronics manufacturing:north america regional stakeholders:reflection robotics' new model aims to one-",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Reflection Robotics' new model aims to one-shot electronics manufacturing"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "41df5340-f8d4-4066-a5e1-21c022d3607e",
+            "title": "These Documents Are Missing From the Epstein Files",
+            "keywords": [
+                "docu",
+                "epstein",
+                "fil",
+                "miss"
+            ],
+            "entity_signature": "Donald:Donald Trump:f.b.i.:fbi:files",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "These Documents Are Missing From the Epstein Files"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "22585ed0-cf74-45c2-8feb-825013e1aa24",
+            "title": "Legal and media coalition urges courts for access",
+            "keywords": [
+                "access",
+                "coali",
+                "court",
+                "denaturalize",
+                "legal",
+                "media",
+                "record"
+            ],
+            "entity_signature": "coalition urges courts:collective_faction:courts",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Legal and media coalition urges courts for access to denaturalization records"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "348350fd-dfce-4e2d-a9f1-5079367df040",
+            "title": "Arunachal CM says delimitation will follow",
+            "keywords": [
+                "arunachal",
+                "consulta",
+                "delimita",
+                "extensiv",
+                "follow",
+                "stakeholder"
+            ],
+            "entity_signature": "arunachal cm says delimitation will follow extensive consultations with stakeholders:general:governance",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Arunachal CM says delimitation will follow extensive consultations with stakeholders"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "d9fa6b42-0940-4e05-98d1-98fe51550460",
+            "title": "Spotify to cut 5% of workforce as part of wider",
+            "keywords": [
+                "cut",
+                "know",
+                "painful",
+                "part",
+                "reorganisa",
+                "spotifi",
+                "wider",
+                "workforc"
+            ],
+            "entity_signature": "5% of workforce as part of wider reorganisation:cut:india regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Spotify to cut 5% of workforce as part of wider reorganisation: 'We know how painful this is'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "f3bcef22-f670-4d63-949d-85e68e00f8c6",
+            "title": "HT Evening News Brief December 9: Vijay govt",
+            "keywords": [
+                "alli",
+                "back",
+                "brief",
+                "day",
+                "december",
+                "draw",
+                "eisenkot",
+                "enter",
+                "even",
+                "govt"
+            ],
+            "entity_signature": "IN:Benjamin:Benjamin Netanyahu:backs:eisenkot",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "HT Evening News Brief December 9: Vijay govt draws ire as tiger search enters Day 5; Netanyahu's ally backs Eisenkot"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "c5c0d473-4ecc-41a2-9542-c57c04dfb74e",
+            "title": "Kerala Congress leader Thomas Unniyadan alleges",
+            "keywords": [
+                "alleg",
+                "congress",
+                "interven",
+                "kerala",
+                "leader",
+                "parti",
+                "seek",
+                "sidelin",
+                "supporter",
+                "thoma"
+            ],
+            "entity_signature": "collective_faction:congress:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Kerala Congress leader Thomas Unniyadan alleges sidelining in party; supporters seek UDF intervention"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "c1077c3c-9e11-4cb2-bb06-74b8e31981e6",
+            "title": "Japan's Nikkei falls 1% as chip-related shares",
+            "keywords": [
+                "chip",
+                "fall",
+                "gam",
+                "japan",
+                "limit",
+                "loss",
+                "maker",
+                "nikkei",
+                "relat",
+                "shar"
+            ],
+            "entity_signature": "JP:japan:japan sovereign authorities:japan's nikkei falls 1% as chip-related shares",
+            "category": "Business",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan's Nikkei falls 1% as chip-related shares slump; game makers limit losses"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "7561f8e2-57bf-4678-8d99-0c68fc071f94",
+            "title": "Aizawl Zoo remains closed indefinitely for",
+            "keywords": [
+                "aizawl",
+                "attack",
+                "bear",
+                "clos",
+                "fatal",
+                "indefiniteli",
+                "remain",
+                "repair",
+                "zoo"
+            ],
+            "entity_signature": "aizawl zoo remains closed indefinitely for repairs after fatal bear:attack:conflict",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-09T14:40:00.967063+00:00",
+            "last_seen": "2026-12-09T14:40:00.967063+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Aizawl Zoo remains closed indefinitely for repairs after fatal bear attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
             ]
         },
         {
@@ -122,40 +1470,6 @@
                 "Ars Technica",
                 "BBC Middle East",
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "c565f8eb-7faf-4933-9c05-36c0af51fe31",
-            "title": "Trump threatens troop, Ukraine cuts if US",
-            "keywords": [
-                "cut",
-                "govern",
-                "shut",
-                "threaten",
-                "troop",
-                "trump",
-                "ukrain"
-            ],
-            "entity_signature": "EU:UA:US:Donald:Donald Trump",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-08T04:55:27.417095+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Trump threatens troop, Ukraine cuts if US government shuts down",
-                "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-                "European coalition pledges €100 million for Ukraine civil protection",
-                "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "France 24",
-                "The Guardian"
             ]
         },
         {
@@ -253,38 +1567,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "a46d6d69-7653-486e-933f-a373776d8690",
-            "title": "Afghanistan says retaliatory strikes on Pakistan",
-            "keywords": [
-                "afghanistan",
-                "intelligenc",
-                "kill",
-                "pakistan",
-                "retaliatori",
-                "sit",
-                "strik",
-                "wound"
-            ],
-            "entity_signature": "AF:PK:af:afghanistan:afghanistan says retaliatory",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-                "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "France 24",
                 "Reuters"
             ]
         },
@@ -438,38 +1720,6 @@
             ]
         },
         {
-            "arc_id": "e70add52-f824-4353-b012-b63ede8499bb",
-            "title": "Australian man accused of murdering Thai teenager",
-            "keywords": [
-                "accus",
-                "australian",
-                "begin",
-                "found",
-                "kill",
-                "man",
-                "murder",
-                "suitcas",
-                "teenager",
-                "thai"
-            ],
-            "entity_signature": "AU:TH:au:australia:australia sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Australian man accused of murdering Thai teenager found in suitcase claims 'she tried to kill me' as trial begins"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "5671e3cb-f12f-4a12-b72d-d0aca7ea6c42",
             "title": "Foreign investors return to India but its economy",
             "keywords": [
@@ -497,35 +1747,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "36d71ad6-f4f8-4b41-adab-d31adf98a508",
-            "title": "Two Deadly Train Attacks, Two Different Responses",
-            "keywords": [
-                "attack",
-                "beij",
-                "deadli",
-                "different",
-                "respons",
-                "train",
-                "two"
-            ],
-            "entity_signature": "CN:JP:, two different responses:attacks:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two Deadly Train Attacks, Two Different Responses From Beijing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -614,34 +1835,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "fffbe64d-97fd-40ec-8392-937949bbd025",
-            "title": "French billionaire slapped in the face as he",
-            "keywords": [
-                "arriv",
-                "billionair",
-                "court",
-                "fac",
-                "french",
-                "slapp"
-            ],
-            "entity_signature": "FR:arrives at court:as he arrives:collective_faction",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "French billionaire slapped in the face as he arrives at court"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
             ]
         },
         {
@@ -762,66 +1955,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "Reuters"
-            ]
-        },
-        {
-            "arc_id": "34b43efd-1c05-42d3-9f1b-24c9543e49d0",
-            "title": "US government loosens block on wind power",
-            "keywords": [
-                "approval",
-                "block",
-                "govern",
-                "loosen",
-                "power",
-                "wind"
-            ],
-            "entity_signature": "US:block:climate:legislation",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US government loosens block on wind power approvals"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "5c888e94-de6f-46fd-b263-613a93bbc4ef",
-            "title": "Trump admin can't block Utah gambling laws, US",
-            "keywords": [
-                "admin",
-                "block",
-                "cas",
-                "gambl",
-                "judg",
-                "kalshi",
-                "law",
-                "rul",
-                "trump",
-                "utah"
-            ],
-            "entity_signature": "US:Donald:Donald Trump:block:judge",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Ars Technica"
             ]
         },
         {
@@ -1003,33 +2136,6 @@
             ]
         },
         {
-            "arc_id": "3a17d9f6-dde4-4e27-9904-25fbffd357e2",
-            "title": "'A test of the health and of the resilience of",
-            "keywords": [
-                "democraci",
-                "german",
-                "health",
-                "resilienc",
-                "test"
-            ],
-            "entity_signature": "DE:a:conflict:de",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'A test of the health and of the resilience of German democracy'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "ffc3d02c-fd5e-4993-b2b7-10ec262160fe",
             "title": "Rome opens ruins of gladiator training school to",
             "keywords": [
@@ -1057,37 +2163,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "24340aa6-a990-46a6-8e42-16bb87d03069",
-            "title": "Satellite images show Russian military",
-            "keywords": [
-                "border",
-                "build",
-                "finnish",
-                "imag",
-                "infrastructur",
-                "militari",
-                "russian",
-                "satellit",
-                "show"
-            ],
-            "entity_signature": "FI:RU:-up:build:climate",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Satellite images show Russian military infrastructure build-up on Finnish border"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
             ]
         },
         {
@@ -1215,37 +2290,6 @@
             ]
         },
         {
-            "arc_id": "94b94b43-0c63-4110-8db7-d10e1b44c7c3",
-            "title": "Hezbollah calls for nationwide strike as",
-            "keywords": [
-                "aoun",
-                "call",
-                "cas",
-                "explosiv",
-                "hezbollah",
-                "nationwid",
-                "president",
-                "pursu",
-                "strik"
-            ],
-            "entity_signature": "LB:as president aoun vows:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "161d4f61-df39-4645-bdc3-a1b877146fa0",
             "title": "Govt refers weapons case to top court as",
             "keywords": [
@@ -1369,35 +2413,6 @@
             ]
         },
         {
-            "arc_id": "34abd977-cace-4edb-bb62-429d8c463197",
-            "title": "Anthropic blocks Claude from cybersecurity",
-            "keywords": [
-                "anthropic",
-                "block",
-                "claud",
-                "crack",
-                "cybersecur",
-                "encryp",
-                "research"
-            ],
-            "entity_signature": "anthropic:blocks:claude",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Anthropic blocks Claude from cybersecurity research that could crack encryption"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
             "arc_id": "165e4e86-c2a1-4267-b23e-3b1aa90ea6ed",
             "title": "It's the first study to gauge what actually",
             "keywords": [
@@ -1485,33 +2500,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "cb4b2b1c-cbe9-41e9-a58f-1ce1ef9cafc7",
-            "title": "Apple's robot HomeView may launch next year",
-            "keywords": [
-                "appl",
-                "homeview",
-                "launch",
-                "may",
-                "robot"
-            ],
-            "entity_signature": "apple:apple's robot homeview may:launch",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-09T02:00:05.388442+00:00",
-            "last_seen": "2026-12-09T02:00:05.388442+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Apple's robot HomeView may launch next year"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
             ]
         },
         {
@@ -2151,38 +3139,6 @@
             ]
         },
         {
-            "arc_id": "bdc70f7c-2a7c-40f7-9d66-270e0e0f9288",
-            "title": "Sensex opens flat, Nifty 50 sees decline as",
-            "keywords": [
-                "await",
-                "decision",
-                "declin",
-                "fed",
-                "flat",
-                "key",
-                "market",
-                "nifti",
-                "open",
-                "see"
-            ],
-            "entity_signature": "US:economics:federal reserve:flat, nifty 50 sees decline as markets await key fed decision",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T04:55:27.417095+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sensex opens flat, Nifty 50 sees decline as markets await key Fed decision"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
             "arc_id": "1637a001-1e08-42bc-8b0b-034538e55b7e",
             "title": "Thousands involved in online drug rape networks",
             "keywords": [
@@ -2211,957 +3167,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "BBC News"
-            ]
-        },
-        {
-            "arc_id": "048b2ac4-490f-49c3-87df-6e60eaaac65f",
-            "title": "Carney's Liberals lose seat over climate crisis",
-            "keywords": [
-                "amid",
-                "byelec",
-                "canadian",
-                "carney",
-                "climat",
-                "crisi",
-                "gain",
-                "liberal",
-                "los",
-                "seat"
-            ],
-            "entity_signature": "CA:ca:canada:carney's liberals",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Carney's Liberals lose seat over climate crisis amid Canadian byelection gains"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "61997642-5bd0-4f8e-a9b1-6599b43b3454",
-            "title": "Wang Fuk Court residents demand refund clarity as",
-            "keywords": [
-                "clar",
-                "court",
-                "demand",
-                "flar",
-                "fuk",
-                "meet",
-                "owner",
-                "refund",
-                "resident",
-                "temper"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:civilians & impacted communities:civilians & impacted communities (residents)",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Wang Fuk Court residents demand refund clarity as tempers flare at owners' meeting"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "811a8fe7-f04d-4cb4-a672-f7749ecd225f",
-            "title": "What to expect when Xi Jinping and Donald Trump",
-            "keywords": [
-                "4th",
-                "donald",
-                "expect",
-                "jinp",
-                "meet",
-                "trump"
-            ],
-            "entity_signature": "CN:US:Donald:Donald Trump:a 4th time",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "c177403e-d728-49b2-b6e0-ae855f1d3890",
-            "title": "France's Macron announces major nuclear energy",
-            "keywords": [
-                "energi",
-                "expansion",
-                "franc",
-                "macron",
-                "major",
-                "nuclear"
-            ],
-            "entity_signature": "FR:Emmanuel:Emmanuel Macron:announces:fr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "France's Macron announces major nuclear energy expansion"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "dd903e39-4228-413b-b414-ef9916e86f2d",
-            "title": "37-year-old man dies after stabbing on Bronx",
-            "keywords": [
-                "bronx",
-                "die",
-                "man",
-                "old",
-                "stabb",
-                "subway"
-            ],
-            "entity_signature": "37-year-old man:dies:middle east regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "37-year-old man dies after stabbing on Bronx subway"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "34fe0cd2-2deb-43aa-9c78-6c851543ea36",
-            "title": "Gunmen kill dozens in coordinated attacks in",
-            "keywords": [
-                "attack",
-                "coordinat",
-                "dozen",
-                "gunmen",
-                "kill",
-                "nigeria"
-            ],
-            "entity_signature": "NG:dozens:gunmen:kill",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Gunmen kill dozens in coordinated attacks in Nigeria"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "43f2a33a-e7e3-45bc-8bb5-ae2cdde7f030",
-            "title": "A 27-year-old died of Ebola. In the chaotic",
-            "keywords": [
-                "aftermath",
-                "chaotic",
-                "died",
-                "ebola",
-                "noth",
-                "old",
-                "right",
-                "seem"
-            ],
-            "entity_signature": "27-year-old:died:north america regional stakeholders",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "32b670af-84d1-4d66-aa62-056b077f856c",
-            "title": "Amazon's testing delivery robots that will carry",
-            "keywords": [
-                "amazon",
-                "carri",
-                "deliveri",
-                "door",
-                "packag",
-                "robot",
-                "test"
-            ],
-            "entity_signature": "amazon:amazon's:delivery robots that will carry packages",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Amazon's testing delivery robots that will carry packages to your door"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "b186dfb2-90ab-4abc-b911-29cbb7bd475b",
-            "title": "Nori launches an AI agent to help families manage",
-            "keywords": [
-                "agent",
-                "ai",
-                "everyday",
-                "famili",
-                "help",
-                "launch",
-                "liv",
-                "manag",
-                "nori"
-            ],
-            "entity_signature": "ai agent:civilians & impacted communities:civilians & impacted communities (families)",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Nori launches an AI agent to help families manage their everyday lives"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "8ac0f9ce-0416-4a84-b6cd-77ab2ed28e6e",
-            "title": "Alexandria Ocasio-Cortez says she will run for",
-            "keywords": [
-                "alexandria",
-                "cortez",
-                "ocasio",
-                "run",
-                "senat"
-            ],
-            "entity_signature": "US:alexandria ocasio-cortez says she will run for u.s. senate:collective_faction:congress",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Alexandria Ocasio-Cortez says she will run for U.S. Senate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "0d5e88b6-d1e8-4421-925b-def79ea24162",
-            "title": "Roblox brings its AI game creation tool Build to",
-            "keywords": [
-                "ai",
-                "bring",
-                "build",
-                "crea",
-                "gam",
-                "roblox",
-                "tool"
-            ],
-            "entity_signature": "US:build:roblox brings its ai game creation tool:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Roblox brings its AI game creation tool Build to the US"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "731637c9-2233-4179-820c-04e05f2a7a7c",
-            "title": "SCOTUS weighs voter registration case. And, Trump",
-            "keywords": [
-                "arch",
-                "cas",
-                "registra",
-                "scotu",
-                "settle",
-                "tiktok",
-                "trump",
-                "use",
-                "voter",
-                "weigh"
-            ],
-            "entity_signature": "Donald:Donald Trump:governance:judicial & investigative bodies:judicial & investigative bodies (supreme court)",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "4c30c987-bf6c-4c67-9fab-4b1c643811dd",
-            "title": "The New York Times sues SpaceXAI for allegedly",
-            "keywords": [
-                "alleg",
-                "copyright",
-                "grok",
-                "new",
-                "spacexai",
-                "sue",
-                "tim",
-                "train",
-                "work",
-                "york"
-            ],
-            "entity_signature": "microsoft:north america regional stakeholders:openai",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "39476696-b0e4-497b-a6d4-b178696c077f",
-            "title": "Rep. Don Beyer says Trump's arch funding upends",
-            "keywords": [
-                "arch",
-                "beyer",
-                "coupl",
-                "don",
-                "fund",
-                "hundr",
-                "precedent",
-                "rep",
-                "trump",
-                "upend"
-            ],
-            "entity_signature": "US:Donald:Donald Trump:leader:rep. don beyer says trump's arch funding upends 'a couple hundred years of precedent",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "4aa33cee-24fe-4403-85e0-4c507ad92c10",
-            "title": "The New York Times Sues SpaceX's A.I. Unit for",
-            "keywords": [
-                "copyright",
-                "infringe",
-                "new",
-                "spacex",
-                "sue",
-                "tim",
-                "unit",
-                "york"
-            ],
-            "entity_signature": "north america regional stakeholders:sovereign_stakeholder:spacex",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "004f6d9e-4017-4d60-9f36-4b37488dc44c",
-            "title": "TeamViewer urges immediate software update after",
-            "keywords": [
-                "allow",
-                "bug",
-                "control",
-                "devic",
-                "hacker",
-                "immediat",
-                "new",
-                "softwar",
-                "tak",
-                "teamviewer"
-            ],
-            "entity_signature": "immediate software update:north america regional stakeholders:syntactic_subject",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "TeamViewer urges immediate software update after new bug allows hackers to take control of users' devices"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "a09f7cc9-1890-4b7d-8d81-9252791fae7d",
-            "title": "No smoke, lights or rooftop movement during",
-            "keywords": [
-                "beat",
-                "light",
-                "mha",
-                "move",
-                "rehearsal",
-                "retreat",
-                "rooftop",
-                "smok"
-            ],
-            "entity_signature": "india regional stakeholders:no smoke, lights or rooftop movement during beating:parliament",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No smoke, lights or rooftop movement during Beating Retreat rehearsals: MHA"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "59c8b4e4-94c4-4bd8-ac06-730364c4c6d7",
-            "title": "Stray-dog attacks: SC seeks explanation from",
-            "keywords": [
-                "attack",
-                "bodi",
-                "civic",
-                "complianc",
-                "dog",
-                "explana",
-                "non",
-                "seek",
-                "stray"
-            ],
-            "entity_signature": "attacks:india regional stakeholders:judges",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Stray-dog attacks: SC seeks explanation from civic bodies over non-compliance"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "b065ad9d-5756-495b-a78d-6656aa73bf7e",
-            "title": "BJP MLC seeks Article 371(J) benefits for",
-            "keywords": [
-                "articl",
-                "benefit",
-                "bjp",
-                "mlc",
-                "seek",
-                "vijayapura"
-            ],
-            "entity_signature": "article 371(j) benefits:bjp mlc:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "BJP MLC seeks Article 371(J) benefits for Vijayapura"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "f4a1bac1-848e-4545-9131-bae82556c2c2",
-            "title": "10 of Gujarat's 15 mangrove species found in one",
-            "keywords": [
-                "estuari",
-                "found",
-                "founda",
-                "gir",
-                "gujarat",
-                "mangrov",
-                "one",
-                "speci",
-                "studi",
-                "valsad"
-            ],
-            "entity_signature": "10 of gujarat's 15 mangrove species found in one valsad estuary, says gir foundation study:india regional stakeholders:science",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "10 of Gujarat's 15 mangrove species found in one Valsad estuary, says Gir Foundation study"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "ba65b719-5eda-4407-9814-72ef79751d9b",
-            "title": "INDIA bloc exploring legal challenge to",
-            "keywords": [
-                "amend",
-                "bill",
-                "bloc",
-                "brien",
-                "challeng",
-                "constitu",
-                "derek",
-                "explor",
-                "india",
-                "legal"
-            ],
-            "entity_signature": "IN:exploring:geopolitics:governance",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "INDIA bloc exploring legal challenge to Constitution Amendment Bill: Derek O'Brien"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "80957986-007b-4167-bcda-327d7c6cc6d3",
-            "title": "₹450 crore in staff dues, website disruption",
-            "keywords": [
-                "cror",
-                "disrup",
-                "due",
-                "escalat",
-                "financial",
-                "spicejet",
-                "websit",
-                "woe"
-            ],
-            "entity_signature": "escalate:india regional stakeholders:spicejet's financial woes",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "₹450 crore in staff dues, website disruption: SpiceJet's financial woes escalate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "b4cabac1-3c4b-4474-a908-a6d4591240a7",
-            "title": "Former NCP(SP) spokesperson Anish Gawande joins",
-            "keywords": [
-                "anish",
-                "cjp",
-                "former",
-                "gawand",
-                "join",
-                "ncp",
-                "project",
-                "spokesperson"
-            ],
-            "entity_signature": "announces:former ncp(sp) spokesperson anish gawande joins cjp,:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Former NCP(SP) spokesperson Anish Gawande joins CJP, announces 'project 850"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "ebee768b-3e47-4851-a7fe-1bc154e3871a",
-            "title": "Russian envoy says India should nudge Europe on",
-            "keywords": [
-                "envoy",
-                "europ",
-                "india",
-                "nudg",
-                "plan",
-                "russian",
-                "secur",
-                "talk",
-                "ukrain"
-            ],
-            "entity_signature": "BE:EU:IN:Modi:Narendra",
-            "category": "National",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-08T16:15:47.798976+00:00",
-            "last_seen": "2026-12-08T16:15:47.798976+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Russian envoy says India should nudge Europe on Ukraine talks and security plan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "781ed461-c59c-42d2-a76f-5490aaf93101",
-            "title": "Russian nuclear research centre reports serious",
-            "keywords": [
-                "centr",
-                "incident",
-                "nuclear",
-                "public",
-                "research",
-                "risk",
-                "russian",
-                "seriou"
-            ],
-            "entity_signature": "RU:geopolitics:ru:russia",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-04T08:52:35.903570+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 5,
-            "chapter_titles": [
-                "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
-                "Five killed in explosion at Russian nuclear centre, officials say",
-                "What we know about deadly accident at nuclear research centre in Sarov",
-                "Five killed in fire at Russian nuclear research centre",
-                "What we know about deadly accident at Russian nuclear centre"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News",
-                "Reuters",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "2b4991f2-dc04-4cb9-a861-0cc5274436a3",
-            "title": "Search for missing MH370 plane resumes, families",
-            "keywords": [
-                "famili",
-                "hopeful",
-                "mh370",
-                "miss",
-                "plan",
-                "remain",
-                "resum",
-                "say",
-                "search"
-            ],
-            "entity_signature": "MY:, families say, as they 'remain hopeful:civilians & impacted communities:civilians & impacted communities (families)",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-                "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "13676aab-62b2-4773-8bf7-5ae0c037c6a1",
-            "title": "Hezbollah retreats from airport road on 6th night",
-            "keywords": [
-                "6th",
-                "airport",
-                "beirut",
-                "hezbollah",
-                "night",
-                "protest",
-                "retreat",
-                "road"
-            ],
-            "entity_signature": "LB:airport road:collective_faction:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-07T04:01:27.638280+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Hezbollah retreats from airport road on 6th night of Beirut protests",
-                "Lebanon: Hezbollah supporters block Beirut airport road"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "9ba75d11-dd25-4c5f-9215-23be38c39d7d",
-            "title": "Mideast live: Israel's Eisenkot seeks to",
-            "keywords": [
-                "announc",
-                "coali",
-                "consolidat",
-                "eisenkot",
-                "govt",
-                "israel",
-                "mideast",
-                "minor",
-                "seek"
-            ],
-            "entity_signature": "IL:consolidate coalition:election:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-07T15:58:28.545724+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Mideast live: Israel's Eisenkot seeks to consolidate coalition after announcing minority govt",
-                "Israel's Eisenkot seeks to consolidate coalition after announcing minority govt"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "ce94bbf2-c26a-4d69-9a4e-4b2658c6a452",
-            "title": "UAE exits Sudan alliance as it hopes UK will lift",
-            "keywords": [
-                "allianc",
-                "candidat",
-                "exit",
-                "general",
-                "hop",
-                "lift",
-                "secretari",
-                "sudan",
-                "uae",
-                "veto"
-            ],
-            "entity_signature": "UK:collective_faction:diplomacy:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-03T15:38:53.272506+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e0129427-eecb-49ce-b634-d365205aa41b",
-            "title": "Beautiful, ugly, happy, sad: Takashi Murakami's",
-            "keywords": [
-                "beautiful",
-                "biggest",
-                "ever",
-                "exhibi",
-                "happi",
-                "murakami",
-                "open",
-                "sad",
-                "sydney",
-                "takashi"
-            ],
-            "entity_signature": "JP:japan:jp:opens",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beautiful, ugly, happy, sad: Takashi Murakami's biggest exhibition ever opens in Sydney"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "ed711ffe-beea-459a-aae4-841af4a03aa1",
-            "title": "Greece tax site temporarily taken offline over",
-            "keywords": [
-                "attack",
-                "cyber",
-                "greec",
-                "offlin",
-                "sit",
-                "taken",
-                "tax",
-                "temporarili"
-            ],
-            "entity_signature": "GR:attack:conflict:gr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-05T23:52:11.782692+00:00",
-            "last_seen": "2026-12-08T04:55:27.417095+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Greece tax site temporarily taken offline over cyber-attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
             ]
         }
     ],
