@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T01:14:18.639165+00:00",
+    "last_updated": "2026-12-14T16:06:21.151843+00:00",
     "arcs": [
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
@@ -20,8 +20,8 @@
                 "Middle East"
             ],
             "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 32,
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 33,
             "chapter_titles": [
                 "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
                 "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
@@ -54,7 +54,8 @@
                 "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
                 "Israelis hold rival rallies for and against Eisenkot",
                 "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-                "Protest against Israel's new government leads to arrests"
+                "Protest against Israel's new government leads to arrests",
+                "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
@@ -65,6 +66,1589 @@
                 "NPR News",
                 "New York Times",
                 "SCMP"
+            ]
+        },
+        {
+            "arc_id": "c3777c33-8f64-4846-ae7a-3f394142304a",
+            "title": "Israel's new foreign minister says relations with",
+            "keywords": [
+                "foreign",
+                "gam",
+                "israel",
+                "minister",
+                "new",
+                "palestinian",
+                "rela",
+                "sum",
+                "zero"
+            ],
+            "entity_signature": "IL:PS:il:israel:israel sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+                "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+                "New Israel FM vows to restore diplomatic relations and address Palestinian suffering"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East",
+                "BBC News",
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "2040a025-3334-4d9b-9703-68ea57e388ea",
+            "title": "Ex-Catalan president renews independence call",
+            "keywords": [
+                "call",
+                "catalan",
+                "exil",
+                "independenc",
+                "president",
+                "renew",
+                "return",
+                "spain"
+            ],
+            "entity_signature": "BE:ES:be:belgium:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Ex-Catalan president renews independence call after returning to Spain from exile",
+                "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "79f7c6cf-a985-4aed-b647-3a8b67f47cde",
+            "title": "Gaza doctors save baby delivered from mother",
+            "keywords": [
+                "air",
+                "babi",
+                "deliver",
+                "doctor",
+                "gaza",
+                "israeli",
+                "kill",
+                "mother",
+                "sav",
+                "strik"
+            ],
+            "entity_signature": "IL:PS:conflict:gaza doctors save baby delivered from mother:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+                "Gaza doctors save baby from womb of mother killed in Israeli airstrike"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "BBC Middle East",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "3d93be65-8ca3-4cee-b11d-cf80cfce3dd5",
+            "title": "Israel's Eisenkot expected to meet Trump in",
+            "keywords": [
+                "eisenkot",
+                "expect",
+                "florida",
+                "israel",
+                "meet",
+                "official",
+                "say",
+                "trump"
+            ],
+            "entity_signature": "IL:Donald:Donald Trump:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+                "Israel's Eisenkot expected to meet Trump in Florida later this month"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "6c3f59db-c981-4ec3-bf06-cf9d4e5bfdd5",
+            "title": "UK's Burnham vows to call out Putin over Ukraine",
+            "keywords": [
+                "burnham",
+                "call",
+                "g20",
+                "putin",
+                "ukrain"
+            ],
+            "entity_signature": "UA:UK:Putin:Vladimir:call out putin",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "UK's Burnham vows to call out Putin over Ukraine at G20",
+                "Burnham says he will call out Putin if he joins G20 via video"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "BBC Europe",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "61e51b59-0549-471c-ab7c-f120ac4e0d85",
+            "title": "Trump to host Xi for dinner at Miami G20 but no",
+            "keywords": [
+                "announce",
+                "dinner",
+                "expect",
+                "g20",
+                "host",
+                "hous",
+                "major",
+                "miami",
+                "trump",
+                "whit"
+            ],
+            "entity_signature": "CN:US:Donald:Donald Trump:china",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
+                "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "f6c68016-028c-4950-9eed-b2b05633ab93",
+            "title": "Israel's new cabinet approves inquiry into 7",
+            "keywords": [
+                "approv",
+                "attack",
+                "cabinet",
+                "inquiri",
+                "israel",
+                "new",
+                "october"
+            ],
+            "entity_signature": "IL:PS:attack:conflict:hamas",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+                "Israel's new government approves inquiry into Oct. 7 attacks security failures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "e559d141-473a-42c0-8132-5f11748d45ec",
+            "title": "China earthquake kills 61 as rescuers search for",
+            "keywords": [
+                "china",
+                "earthquak",
+                "freez",
+                "kill",
+                "rescuer",
+                "search",
+                "survivor",
+                "weather"
+            ],
+            "entity_signature": "CN:61 as rescuers search:china:china earthquake",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+                "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Asia",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "6352619e-3606-41b5-8d2c-ee0a4891dfd5",
+            "title": "Home Office bans all Eritreans from visiting UK",
+            "keywords": [
+                "ban",
+                "eritrean",
+                "hom",
+                "mov",
+                "offic",
+                "unprecedent",
+                "visit"
+            ],
+            "entity_signature": "UK:all eritreans:bans:home office",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-10T22:00:46.194987+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Home Office bans all Eritreans from visiting UK in unprecedented move"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "a84bce9f-bff3-4637-8529-ea353d98579d",
+            "title": "Punch the monkey, who won hearts for bonding with",
+            "keywords": [
+                "bond",
+                "cuddli",
+                "die",
+                "heart",
+                "japan",
+                "monkey",
+                "punch",
+                "toy",
+                "won"
+            ],
+            "entity_signature": "JP:dies:japan:jp",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-11T11:41:12.900853+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "be92d163-3b23-40da-8147-deb5160ca1ee",
+            "title": "Eritrea condemns UK's visa ban after clash over",
+            "keywords": [
+                "ban",
+                "clash",
+                "condemn",
+                "eritrea",
+                "migrant",
+                "return",
+                "visa"
+            ],
+            "entity_signature": "UK:ban:civilians & impacted communities:civilians & impacted communities (migrant)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T05:14:23.281453+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Eritrea condemns UK's visa ban after clash over migrant returns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "4ab7fc19-c77a-4f93-aa1c-f61d33f792f5",
+            "title": "Belgium's prime minister resigns after failed",
+            "keywords": [
+                "belgium",
+                "budget",
+                "fail",
+                "minister",
+                "negotia",
+                "prim",
+                "resign"
+            ],
+            "entity_signature": "BE:be:belgium:belgium's prime minister",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Belgium's prime minister resigns after failed budget negotiations"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.8999999999999999,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "42d55837-514c-4d7f-bd04-7bf6e4ef9801",
+            "title": "'Windmills of shame': what does far-right win",
+            "keywords": [
+                "agenda",
+                "beyond",
+                "far",
+                "germani",
+                "green",
+                "mean",
+                "right",
+                "sham",
+                "win",
+                "windmill"
+            ],
+            "entity_signature": "DE:climate:de:engineers",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Windmills of shame': what does far-right win mean for green agenda in Germany and beyond?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "cc401cf3-ce78-45b3-ae83-b33ac9ab2c55",
+            "title": "A year on from Bondi shooting, a divided",
+            "keywords": [
+                "australia",
+                "bondi",
+                "divid",
+                "hop",
+                "look",
+                "shoot"
+            ],
+            "entity_signature": "AU:, a divided australia looks:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A year on from Bondi shooting, a divided Australia looks for hope"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "a4647dee-4d17-4b55-9803-59cc8769f32f",
+            "title": "Israel to probe October 7 failures",
+            "keywords": [
+                "failur",
+                "israel",
+                "october",
+                "prob"
+            ],
+            "entity_signature": "IL:PS:election:hamas:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel to probe October 7 failures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "1f6015a3-a2b4-40db-be08-0f7d5708e21b",
+            "title": "In 2027, Apple could launch smart glasses and so",
+            "keywords": [
+                "appl",
+                "glass",
+                "iphon",
+                "launch",
+                "mani",
+                "smart"
+            ],
+            "entity_signature": "apple:in 2027, apple could:launch",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "In 2027, Apple could launch smart glasses and so many iPhones"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "3fc49c28-7080-4045-9d5f-f9d0edd63268",
+            "title": "The quiet DC outfit that helped crack open",
+            "keywords": [
+                "crack",
+                "help",
+                "iceberg",
+                "just",
+                "megaspe",
+                "open",
+                "outfit",
+                "quiet",
+                "tip"
+            ],
+            "entity_signature": "megaspeed says it's 'just the tip of the iceberg:north america regional stakeholders:open",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "88e7072c-55b9-4364-8ab6-7ca0b433a468",
+            "title": "Russia likely to step up hybrid warfare against",
+            "keywords": [
+                "arm",
+                "chief",
+                "europ",
+                "forc",
+                "hybrid",
+                "likeli",
+                "russia",
+                "step",
+                "warfar"
+            ],
+            "entity_signature": "EU:RU:UA:armed forces:collective_faction",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "72e4b76c-ce7c-4e6d-9024-4bc1fb5a1f28",
+            "title": "Russia says it will observe Ukraine ceasefire for",
+            "keywords": [
+                "ceasefir",
+                "christma",
+                "december",
+                "observ",
+                "russia",
+                "ukrain",
+                "western"
+            ],
+            "entity_signature": "RU:UA:diplomacy:geopolitics:ru",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "bd63f5c2-ef77-49e5-92c2-5d4fbd957625",
+            "title": "EU sanctions on Russian athletes deepen crisis in",
+            "keywords": [
+                "athlet",
+                "crisi",
+                "deepen",
+                "internate",
+                "russian",
+                "sanc",
+                "sport"
+            ],
+            "entity_signature": "EU:RU:crisis:deepen:eu",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EU sanctions on Russian athletes deepen crisis in international sport"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "4e846a8b-18a6-44a9-bddf-5407312b9360",
+            "title": "Gunmen kill at least 13 people in",
+            "keywords": [
+                "colombia",
+                "controll",
+                "guerrilla",
+                "gunmen",
+                "kill",
+                "least",
+                "peopl",
+                "region"
+            ],
+            "entity_signature": "CO:co:collective_faction:colombia",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c4efc8e9-96de-40a8-ad38-e8bfe88610f3",
+            "title": "Japan sentences remote ringleader of tokuryū",
+            "keywords": [
+                "crim",
+                "death",
+                "gang",
+                "japan",
+                "remot",
+                "ringleader",
+                "sentenc"
+            ],
+            "entity_signature": "JP:court:governance:japan",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan sentences remote ringleader of tokuryū crime gang to death"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1a7f5436-ea84-4ce4-88b5-b0475ce533f0",
+            "title": "Japan's Leader Seeks to Talk Defense With Trump",
+            "keywords": [
+                "defens",
+                "japan",
+                "leader",
+                "seek",
+                "talk",
+                "trump"
+            ],
+            "entity_signature": "JP:Donald:Donald Trump:geopolitics:japan",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan's Leader Seeks to Talk Defense With Trump"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "d64c2fff-df51-4dfb-9428-25cfcfe61f8a",
+            "title": "Scores killed as earthquake strikes mountainous",
+            "keywords": [
+                "chines",
+                "earthquak",
+                "kill",
+                "mountainou",
+                "region",
+                "scor",
+                "strik"
+            ],
+            "entity_signature": "CN:as earthquake strikes mountainous chinese region:china:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Scores killed as earthquake strikes mountainous Chinese region"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "172de343-46ff-43da-aa48-5f421be8968a",
+            "title": "DeepSeek reveals new AI model trained on both",
+            "keywords": [
+                "ai",
+                "chip",
+                "deepseek",
+                "huawei",
+                "model",
+                "new",
+                "nvidia",
+                "reveal",
+                "train"
+            ],
+            "entity_signature": "CN:china:cn:deepseek",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "e678ad8b-bb4c-4c8f-af20-30a39caba156",
+            "title": "Ukraine civilians killed in last 6 months up 76",
+            "keywords": [
+                "cent",
+                "civilian",
+                "kill",
+                "per",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:civilians:civilians & impacted communities:civilians & impacted communities (civilians)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukraine civilians killed in last 6 months up 76 per cent on 2025: UN"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "6060f809-24e7-4827-87c6-8574053a8732",
+            "title": "Bondi surf lifesavers reflect on first",
+            "keywords": [
+                "anniversari",
+                "bondi",
+                "first",
+                "lifesaver",
+                "reflect",
+                "shoot",
+                "surf"
+            ],
+            "entity_signature": "AU:au:australia:australia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Bondi surf lifesavers reflect on first anniversary of shooting"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "0a698e0d-a4cd-4f27-b4c9-45d36ec7e1b3",
+            "title": "2 Pakistan health workers shot dead during polio",
+            "keywords": [
+                "campaign",
+                "dead",
+                "health",
+                "pakistan",
+                "polio",
+                "shot",
+                "vaccina",
+                "worker"
+            ],
+            "entity_signature": "PK:2 pakistan health workers:conflict:dead during polio vaccination campaign",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "2 Pakistan health workers shot dead during polio vaccination campaign"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "1b1f8eb6-03a0-4532-99ec-dbf13629b6cb",
+            "title": "Xi Warns Europe Not to Try to Cut China Out",
+            "keywords": [
+                "china",
+                "cut",
+                "europ",
+                "try"
+            ],
+            "entity_signature": "CN:EU:Jinping:Xi Jinping:china",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Xi Warns Europe Not to Try to Cut China Out"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "f72e8a63-a663-4bb2-b552-528947d9a13b",
+            "title": "EU slaps sanctions on Iranian cyber unit over",
+            "keywords": [
+                "attack",
+                "cyber",
+                "european",
+                "freezer",
+                "iranian",
+                "sanc",
+                "slap",
+                "supermarket",
+                "unit"
+            ],
+            "entity_signature": "EU:FR:IR:attacks:eu",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "dde8ff6f-06f4-4613-a055-7f44156c8448",
+            "title": "Lupin actor Omar Sy fined over dog muzzle row",
+            "keywords": [
+                "actor",
+                "dog",
+                "fin",
+                "french",
+                "lupin",
+                "muzzl",
+                "omar",
+                "rail",
+                "row",
+                "worker"
+            ],
+            "entity_signature": "FR:court:dog muzzle row:fined",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Lupin actor Omar Sy fined over dog muzzle row with French rail worker"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5b404730-7fd6-4498-8a4a-72d69d93e4ed",
+            "title": "UK accuses Russia of cyberattack on British",
+            "keywords": [
+                "accus",
+                "allega",
+                "british",
+                "cyberattack",
+                "energi",
+                "groundless",
+                "kremlin",
+                "russia",
+                "sector"
+            ],
+            "entity_signature": "RU:UA:UK:kremlin:ru",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "83b5be01-db5c-4158-9c6a-74b0edef148c",
+            "title": "Several killed as five-storey building collapses",
+            "keywords": [
+                "build",
+                "collaps",
+                "congo",
+                "fiv",
+                "kill",
+                "several",
+                "storey"
+            ],
+            "entity_signature": "as five-storey building collapses:killed:middle east regional stakeholders",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Several killed as five-storey building collapses in DR Congo"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "8aa2ae2c-8ef2-4964-b135-6a193aefd1b0",
+            "title": "Houthi drone intercepted near Riyadh civilian",
+            "keywords": [
+                "civilian",
+                "coali",
+                "dron",
+                "houthi",
+                "intercept",
+                "led",
+                "near",
+                "riyadh",
+                "saudi",
+                "sit"
+            ],
+            "entity_signature": "IR:SA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "7c8b0345-9e65-4344-adad-0e1ebbd9a0e2",
+            "title": "Trump to host new Israeli PM in Florida next week",
+            "keywords": [
+                "florida",
+                "host",
+                "israeli",
+                "new",
+                "trump"
+            ],
+            "entity_signature": "IL:Donald:Donald Trump:geopolitics:host",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump to host new Israeli PM in Florida next week"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "216e06a0-f43c-4fcf-a52c-13eae529be14",
+            "title": "Russia agrees additional holiday pause in",
+            "keywords": [
+                "additional",
+                "agre",
+                "holiday",
+                "hostiliti",
+                "paus",
+                "russia",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:US:additional holiday pause:agrees",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Russia agrees additional holiday pause in hostilities against Ukraine"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "93a903bd-a710-4481-9a38-926c452c38b7",
+            "title": "France's Greens back Mélenchon: Can they reshape",
+            "keywords": [
+                "back",
+                "franc",
+                "green",
+                "presidential",
+                "rac",
+                "reshap"
+            ],
+            "entity_signature": "FR:analysts:back:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "France's Greens back Mélenchon: Can they reshape the 2027 presidential race?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "97d99848-ba09-4ae4-993a-921d7cabcfad",
+            "title": "After Milwaukee: Why censoring violent manifestos",
+            "keywords": [
+                "attack",
+                "censor",
+                "copycat",
+                "manifesto",
+                "milwaukee",
+                "stop",
+                "violent"
+            ],
+            "entity_signature": "attacks:middle east regional stakeholders:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "After Milwaukee: Why censoring violent manifestos can stop copycat attacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "727991aa-a8de-4529-b332-d27507cacc10",
+            "title": "The PlayStation 5 and PS5 Pro are back in stock",
+            "keywords": [
+                "back",
+                "playsta",
+                "pro",
+                "ps5",
+                "sold",
+                "stock"
+            ],
+            "entity_signature": "amazon:north america regional stakeholders:out",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "1cfba597-7ec1-4d6a-ac79-f61cb1c2edc4",
+            "title": "Earthquake in Northwest China Kills at Least 62",
+            "keywords": [
+                "china",
+                "earthquak",
+                "kill",
+                "least",
+                "northwest"
+            ],
+            "entity_signature": "CN:china:china sovereign authorities:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Earthquake in Northwest China Kills at Least 62"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "d12ac9d3-fe0a-4c8f-8030-835f96e6547d",
+            "title": "The Deepening Challenges Facing A.I. Data Center",
+            "keywords": [
+                "center",
+                "challeng",
+                "compani",
+                "data",
+                "deepen",
+                "fac"
+            ],
+            "entity_signature": "challenges facing a.i. data center companies:deepening:north america regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The Deepening Challenges Facing A.I. Data Center Companies"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "18676959-0249-4f95-a76a-33a86dac79eb",
+            "title": "Stack Overflow's boss insists it isn't dying",
+            "keywords": [
+                "boss",
+                "dying",
+                "insist",
+                "isn",
+                "overflow",
+                "stack"
+            ],
+            "entity_signature": "dying:north america regional stakeholders:sovereign_stakeholder",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Stack Overflow's boss insists it isn't dying"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "e9c56bee-963d-458f-ad68-a55508c541f4",
+            "title": "What to Expect From Trump and Xi's Next Meeting",
+            "keywords": [
+                "expect",
+                "meet",
+                "trump"
+            ],
+            "entity_signature": "Donald:Donald Trump:leader:meeting:north america regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "What to Expect From Trump and Xi's Next Meeting"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "e9cc132a-2e08-4982-9d39-42ef3da3d958",
+            "title": "Xbox lifts bans triggered by profane GTA VI",
+            "keywords": [
+                "achieve",
+                "ban",
+                "gta",
+                "lift",
+                "profan",
+                "trigger",
+                "xbox"
+            ],
+            "entity_signature": "bans:microsoft:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Xbox lifts bans triggered by profane GTA VI achievement"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "ff687d05-22e0-456b-8444-888d41c58bec",
+            "title": "BP Strikes $3.6 Billion Deal to Sell Its Last",
+            "keywords": [
+                "billion",
+                "busi",
+                "deal",
+                "north",
+                "sea",
+                "sell",
+                "strik"
+            ],
+            "entity_signature": "UK:$3.6 billion deal:bp:diplomacy",
+            "category": "Business",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "91c893e2-bc27-4e2c-8282-c6a79ba1c935",
+            "title": "World Bank chief Ajay Banga says MDB reforms on",
+            "keywords": [
+                "ajay",
+                "banga",
+                "bank",
+                "chief",
+                "mdb",
+                "reform",
+                "track",
+                "world"
+            ],
+            "entity_signature": "Ajay:Ajay Banga:diplomacy:g20:governance",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "World Bank chief Ajay Banga says MDB reforms on track"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "087d22f1-3557-4233-8575-14ec14809b1d",
+            "title": "Apple's Tim Cook thanks PM Modi after meeting",
+            "keywords": [
+                "accomplish",
+                "appl",
+                "cook",
+                "forward",
+                "look",
+                "meet",
+                "modi",
+                "thank",
+                "tim",
+                "together"
+            ],
+            "entity_signature": "IN:Cook:Modi:, says 'looking forward:apple",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Apple's Tim Cook thanks PM Modi after meeting, says 'looking forward to all we can accomplish together'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "d6c48c46-792f-4923-85ad-e7e4837b9daa",
+            "title": "Tummala urges NITI Aayog to advice Centre on",
+            "keywords": [
+                "aayog",
+                "advic",
+                "centr",
+                "farm",
+                "guarantee",
+                "link",
+                "niti",
+                "schem",
+                "tummala",
+                "wag"
+            ],
+            "entity_signature": "india regional stakeholders:niti aayog:syntactic_subject",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Tummala urges NITI Aayog to advice Centre on linking farming to wage guarantee scheme"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "ebea2b3d-7fa1-4cbe-9336-f9ae4f1726d1",
+            "title": "Air India unveils India's first A350-1000, to",
+            "keywords": [
+                "a350",
+                "air",
+                "delhi",
+                "deploy",
+                "first",
+                "francisco",
+                "india",
+                "rout",
+                "san",
+                "unveil"
+            ],
+            "entity_signature": "IN:air india:in:india",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Air India unveils India's first A350-1000, to deploy it on Delhi-San Francisco route"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "60f2fc59-30fb-4bcf-9790-389b984c2912",
+            "title": "No new Nipah cases in Telangana as all 56 samples",
+            "keywords": [
+                "cas",
+                "negativ",
+                "new",
+                "nipah",
+                "sampl",
+                "telangana",
+                "test"
+            ],
+            "entity_signature": "india regional stakeholders:negative:no new nipah cases in telangana as all 56 samples",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "No new Nipah cases in Telangana as all 56 samples test negative"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "7c485ede-352e-4690-9eac-ee3e4eedb79d",
+            "title": "'Deeply worrisome': MEA condemns vessel attack in",
+            "keywords": [
+                "attack",
+                "condemn",
+                "deepli",
+                "hormuz",
+                "indian",
+                "mea",
+                "miss",
+                "vessel",
+                "worrisom"
+            ],
+            "entity_signature": "IN:attack:conflict:hormuz as 2 indians go missing",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Deeply worrisome': MEA condemns vessel attack in Hormuz as 2 Indians go missing"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "416a24a5-7507-4240-89e2-e265904e2095",
+            "title": "Retired doctor rescued after months in captivity",
+            "keywords": [
+                "arrest",
+                "captiv",
+                "cas",
+                "cror",
+                "doctor",
+                "extor",
+                "rescu",
+                "retir",
+                "two"
+            ],
+            "entity_signature": "arrested:india regional stakeholders:retired doctor rescued after months in captivity, two",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Retired doctor rescued after months in captivity, two arrested in ₹9 crore extortion case"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "261efc73-0bf9-4d07-87cf-f1800525d884",
+            "title": "Chandigarh traffic advisory: Border roads may",
+            "keywords": [
+                "advisori",
+                "amid",
+                "border",
+                "chandigarh",
+                "dec",
+                "fac",
+                "kisan",
+                "may",
+                "morcha",
+                "protest"
+            ],
+            "entity_signature": "border roads may:face:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-14T16:06:20.735138+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Chandigarh traffic advisory: Border roads may face restrictions on Dec 15 amid Kisan Morcha protest"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
             ]
         },
         {
@@ -106,107 +1690,6 @@
             ]
         },
         {
-            "arc_id": "c3777c33-8f64-4846-ae7a-3f394142304a",
-            "title": "Israel's new foreign minister says relations with",
-            "keywords": [
-                "foreign",
-                "gam",
-                "israel",
-                "minister",
-                "new",
-                "palestinian",
-                "rela",
-                "sum",
-                "zero"
-            ],
-            "entity_signature": "IL:PS:il:israel:israel sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
-                "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-                "New Israel FM vows to restore diplomatic relations and address Palestinian suffering"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC News",
-                "France 24",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "2040a025-3334-4d9b-9703-68ea57e388ea",
-            "title": "Ex-Catalan president renews independence call",
-            "keywords": [
-                "call",
-                "catalan",
-                "exil",
-                "independenc",
-                "president",
-                "renew",
-                "return",
-                "spain"
-            ],
-            "entity_signature": "BE:ES:be:belgium:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Ex-Catalan president renews independence call after returning to Spain from exile",
-                "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "79f7c6cf-a985-4aed-b647-3a8b67f47cde",
-            "title": "Gaza doctors save baby delivered from mother",
-            "keywords": [
-                "air",
-                "babi",
-                "deliver",
-                "doctor",
-                "gaza",
-                "israeli",
-                "kill",
-                "mother",
-                "sav",
-                "strik"
-            ],
-            "entity_signature": "IL:PS:conflict:gaza doctors save baby delivered from mother:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-                "Gaza doctors save baby from womb of mother killed in Israeli airstrike"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "BBC Middle East",
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "013de793-3aff-45b3-8b05-321f95f9d223",
             "title": "Tiger that escaped Indian zoo safely recaptured",
             "keywords": [
@@ -238,67 +1721,6 @@
             ]
         },
         {
-            "arc_id": "3d93be65-8ca3-4cee-b11d-cf80cfce3dd5",
-            "title": "Israel's Eisenkot expected to meet Trump in",
-            "keywords": [
-                "eisenkot",
-                "expect",
-                "florida",
-                "israel",
-                "meet",
-                "official",
-                "say",
-                "trump"
-            ],
-            "entity_signature": "IL:Donald:Donald Trump:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-                "Israel's Eisenkot expected to meet Trump in Florida later this month"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "France 24",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "6352619e-3606-41b5-8d2c-ee0a4891dfd5",
-            "title": "Home Office bans all Eritreans from visiting UK",
-            "keywords": [
-                "ban",
-                "eritrean",
-                "hom",
-                "mov",
-                "offic",
-                "unprecedent",
-                "visit"
-            ],
-            "entity_signature": "UK:all eritreans:bans:home office",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-10T22:00:46.194987+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Home Office bans all Eritreans from visiting UK in unprecedented move"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "516bf2ea-07e9-4b8b-b930-c6bcfc1ec239",
             "title": "Weaponisation of hunger in Sudan war is 'affront",
             "keywords": [
@@ -323,37 +1745,6 @@
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "a84bce9f-bff3-4637-8529-ea353d98579d",
-            "title": "Punch the monkey, who won hearts for bonding with",
-            "keywords": [
-                "bond",
-                "cuddli",
-                "die",
-                "heart",
-                "japan",
-                "monkey",
-                "punch",
-                "toy",
-                "won"
-            ],
-            "entity_signature": "JP:dies:japan:jp",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
             "sources_involved": [
                 "The Guardian"
             ]
@@ -391,65 +1782,6 @@
             ]
         },
         {
-            "arc_id": "be92d163-3b23-40da-8147-deb5160ca1ee",
-            "title": "Eritrea condemns UK's visa ban after clash over",
-            "keywords": [
-                "ban",
-                "clash",
-                "condemn",
-                "eritrea",
-                "migrant",
-                "return",
-                "visa"
-            ],
-            "entity_signature": "UK:ban:civilians & impacted communities:civilians & impacted communities (migrant)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Eritrea condemns UK's visa ban after clash over migrant returns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "4ab7fc19-c77a-4f93-aa1c-f61d33f792f5",
-            "title": "Belgium's prime minister resigns after failed",
-            "keywords": [
-                "belgium",
-                "budget",
-                "fail",
-                "minister",
-                "negotia",
-                "prim",
-                "resign"
-            ],
-            "entity_signature": "BE:be:belgium:belgium's prime minister",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Belgium's prime minister resigns after failed budget negotiations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.8999999999999999,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
             "arc_id": "b77e9e4c-5271-4651-9670-71fd4cead556",
             "title": "A woman who killed her husband escaped jail by",
             "keywords": [
@@ -477,38 +1809,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "42d55837-514c-4d7f-bd04-7bf6e4ef9801",
-            "title": "'Windmills of shame': what does far-right win",
-            "keywords": [
-                "agenda",
-                "beyond",
-                "far",
-                "germani",
-                "green",
-                "mean",
-                "right",
-                "sham",
-                "win",
-                "windmill"
-            ],
-            "entity_signature": "DE:climate:de:engineers",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Windmills of shame': what does far-right win mean for green agenda in Germany and beyond?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -632,33 +1932,6 @@
             ]
         },
         {
-            "arc_id": "6c3f59db-c981-4ec3-bf06-cf9d4e5bfdd5",
-            "title": "UK's Burnham vows to call out Putin over Ukraine",
-            "keywords": [
-                "burnham",
-                "call",
-                "g20",
-                "putin",
-                "ukrain"
-            ],
-            "entity_signature": "UA:UK:Putin:Vladimir:call out putin",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK's Burnham vows to call out Putin over Ukraine at G20"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.7,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
             "arc_id": "b5c1a9f0-ffab-4c1c-86f9-50de6625460d",
             "title": "What a £100m rocket part gathering dust in",
             "keywords": [
@@ -717,34 +1990,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "cc401cf3-ce78-45b3-ae83-b33ac9ab2c55",
-            "title": "A year on from Bondi shooting, a divided",
-            "keywords": [
-                "australia",
-                "bondi",
-                "divid",
-                "hop",
-                "look",
-                "shoot"
-            ],
-            "entity_signature": "AU:, a divided australia looks:au:australia",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A year on from Bondi shooting, a divided Australia looks for hope"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Asia"
             ]
         },
         {
@@ -931,32 +2176,6 @@
             ]
         },
         {
-            "arc_id": "a4647dee-4d17-4b55-9803-59cc8769f32f",
-            "title": "Israel to probe October 7 failures",
-            "keywords": [
-                "failur",
-                "israel",
-                "october",
-                "prob"
-            ],
-            "entity_signature": "IL:PS:election:hamas:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel to probe October 7 failures"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "51e3d937-3d50-42ad-bc9a-68d1d28fd587",
             "title": "Australia remembers Bondi Beach mass shooting a",
             "keywords": [
@@ -1012,34 +2231,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "1f6015a3-a2b4-40db-be08-0f7d5708e21b",
-            "title": "In 2027, Apple could launch smart glasses and so",
-            "keywords": [
-                "appl",
-                "glass",
-                "iphon",
-                "launch",
-                "mani",
-                "smart"
-            ],
-            "entity_signature": "apple:in 2027, apple could:launch",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "In 2027, Apple could launch smart glasses and so many iPhones"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -1100,37 +2291,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "NPR News"
-            ]
-        },
-        {
-            "arc_id": "3fc49c28-7080-4045-9d5f-f9d0edd63268",
-            "title": "The quiet DC outfit that helped crack open",
-            "keywords": [
-                "crack",
-                "help",
-                "iceberg",
-                "just",
-                "megaspe",
-                "open",
-                "outfit",
-                "quiet",
-                "tip"
-            ],
-            "entity_signature": "megaspeed says it's 'just the tip of the iceberg:north america regional stakeholders:open",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-14T01:14:18.236214+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -1890,1230 +3050,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "1dc2554a-9029-49cd-938f-95965d9fbb15",
-            "title": "Houthis claim new strikes in Saudi Arabia",
-            "keywords": [
-                "arabia",
-                "attack",
-                "claim",
-                "deadli",
-                "follow",
-                "houthi",
-                "new",
-                "saudi",
-                "strik",
-                "yemen"
-            ],
-            "entity_signature": "SA:collective_faction:conflict:houthis",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "eed1eff7-5e8f-4d68-9596-ddcde978bcd6",
-            "title": "Trump says Putin to join G20 via video; Zelenskyy",
-            "keywords": [
-                "exclusion",
-                "g20",
-                "join",
-                "putin",
-                "slam",
-                "trump",
-                "ukrain",
-                "via",
-                "zelenskyi"
-            ],
-            "entity_signature": "RU:UA:Donald:Donald Trump:g20",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "17c60779-c6fc-4a08-8fe6-69627b4eb671",
-            "title": "US Senator displays bomb casing decorated for",
-            "keywords": [
-                "bomb",
-                "cas",
-                "christma",
-                "decorat",
-                "display",
-                "senator"
-            ],
-            "entity_signature": "US:bomb:casing decorated:conflict",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US Senator displays bomb casing decorated for Christmas"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "f75fd29b-056c-494d-be24-9d1b008a0411",
-            "title": "Brooklyn's Pioneer Works says it's 'deeply sorry'",
-            "keywords": [
-                "brooklyn",
-                "deepli",
-                "host",
-                "palantir",
-                "parti",
-                "pioneer",
-                "sorri",
-                "work"
-            ],
-            "entity_signature": "brooklyn's pioneer works says it's 'deeply sorry' for:diplomacy:hosting",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Brooklyn's Pioneer Works says it's 'deeply sorry' for hosting Palantir party"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "d62e87d6-ebc2-46e6-9edd-5e283e6fabab",
-            "title": "Milwaukee mosque leaders praise sacrifice of man",
-            "keywords": [
-                "gunman",
-                "kill",
-                "leader",
-                "man",
-                "milwaukee",
-                "mosqu",
-                "prais",
-                "sacrific"
-            ],
-            "entity_signature": "conflict:gunman:killed",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Milwaukee mosque leaders praise sacrifice of man killed by gunman"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "7a2bfcbb-e4ed-447d-9746-e4b86cc68794",
-            "title": "Keralam health minister urges doctors to call off",
-            "keywords": [
-                "call",
-                "dec",
-                "doctor",
-                "health",
-                "keralam",
-                "minister",
-                "propos",
-                "strik"
-            ],
-            "entity_signature": "conflict:doctors:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Keralam health minister urges doctors to call off proposed strike from Dec 18"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "44080bb3-e071-4efd-a5c9-2a1251d5162b",
-            "title": "Telangana Govt faces tough time financially to",
-            "keywords": [
-                "bharosa",
-                "commit",
-                "fac",
-                "financialli",
-                "govt",
-                "lik",
-                "meet",
-                "rythu",
-                "telangana",
-                "tough"
-            ],
-            "entity_signature": "faces:india regional stakeholders:syntactic_subject",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Telangana Govt faces tough time financially to meet its commitments like Rythu Bharosa"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "a7239241-0783-4219-94cb-2a114340098b",
-            "title": "BJP-JD (S) government in Karnataka will introduce",
-            "keywords": [
-                "bas",
-                "bjp",
-                "educa",
-                "govern",
-                "introduc",
-                "karnataka",
-                "kumaraswami",
-                "minister",
-                "system",
-                "union"
-            ],
-            "entity_signature": "bjp-jd (s) government in karnataka will:children:civilians & impacted communities",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "BJP-JD (S) government in Karnataka will introduce value-based education system, says Union Minister Kumaraswamy"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "c4503d8b-315b-4e48-9ffe-6ee47ff1a024",
-            "title": "Govt proposes JJ Act overhaul, seeks to replace",
-            "keywords": [
-                "act",
-                "child",
-                "govt",
-                "juvenil",
-                "overhaul",
-                "penalti",
-                "propos",
-                "replac",
-                "seek",
-                "stricter"
-            ],
-            "entity_signature": "govt proposes jj act overhaul,:india regional stakeholders:legislation",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Govt proposes JJ Act overhaul, seeks to replace 'juvenile' with 'child'; proposes stricter penalties"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "70d09870-154c-4ade-ba2f-2d6546df7b88",
-            "title": "Mamata, MAITC leaders booked for blocking road",
-            "keywords": [
-                "abhishek",
-                "attack",
-                "block",
-                "book",
-                "leader",
-                "maitc",
-                "mamata",
-                "road"
-            ],
-            "entity_signature": "blocking:conflict:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mamata, MAITC leaders booked for blocking road after attack on Abhishek"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "e442733b-0c62-4cfc-bbd4-41d9adeb85eb",
-            "title": "MK Stalin compares Rahul Gandhi to a 'broken",
-            "keywords": [
-                "allega",
-                "broken",
-                "compar",
-                "fals",
-                "gandhi",
-                "rahul",
-                "record",
-                "repeat",
-                "stalin"
-            ],
-            "entity_signature": "congress:india regional stakeholders:mk stalin compares rahul gandhi to a 'broken record', says repeating the same false allegations",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "MK Stalin compares Rahul Gandhi to a 'broken record', says repeating the same false allegations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "bdc70f7c-2a7c-40f7-9d66-270e0e0f9288",
-            "title": "Sensex opens flat, Nifty 50 sees decline as",
-            "keywords": [
-                "await",
-                "decision",
-                "declin",
-                "fed",
-                "flat",
-                "key",
-                "market",
-                "nifti",
-                "open",
-                "see"
-            ],
-            "entity_signature": "US:economics:federal reserve:flat, nifty 50 sees decline as markets await key fed decision",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-08T04:55:27.417095+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Sensex opens flat, Nifty 50 sees decline as markets await key Fed decision",
-                "Sensex gains 105 points, Nifty closes above 25,950 as investors await US Fed decision",
-                "Sensex, Nifty open flat after US Fed hikes interest rate",
-                "Sensex opens 200 points lower, Nifty slips 129 points as markets open in red"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "fd61d877-bf67-49e1-b5be-2289f92e46de",
-            "title": "Russian strikes kill at least 16, target key",
-            "keywords": [
-                "across",
-                "infrastructur",
-                "key",
-                "kill",
-                "least",
-                "russian",
-                "strik",
-                "target",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:Volodymyr:Volodymyr Zelenskyy:kill",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-                "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "035602d9-5196-4888-957f-9beb413c02e3",
-            "title": "Punch the Monkey, Who Went Viral With His Stuffed",
-            "keywords": [
-                "die",
-                "infec",
-                "monkey",
-                "orangutan",
-                "parasitic",
-                "punch",
-                "stuff",
-                "viral",
-                "went"
-            ],
-            "entity_signature": "JP:dies:japan:japan sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-                "Viral star Punch, the Japanese baby monkey, dies"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "d4fdde34-0b03-48b9-a31c-9ef38bd158c2",
-            "title": "Milwaukee mosque was targeted in shooting by a",
-            "keywords": [
-                "authoriti",
-                "gunman",
-                "milwaukee",
-                "mosqu",
-                "old",
-                "say",
-                "shoot",
-                "target"
-            ],
-            "entity_signature": "judicial & investigative bodies:judicial & investigative bodies (police):milwaukee mosque",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-                "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "a7f1c787-fe91-4010-8103-994b79a3c580",
-            "title": "'We don't need cowardly public figures': China",
-            "keywords": [
-                "celebriti",
-                "chef",
-                "china",
-                "condemn",
-                "cowardli",
-                "don",
-                "figur",
-                "kill",
-                "need",
-                "new"
-            ],
-            "entity_signature": "CN:china:china celebrities:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "a4dc7901-198b-4a5b-bc12-dee7fce86214",
-            "title": "Amid Tata rift, RBI proposes prior approval for",
-            "keywords": [
-                "amid",
-                "approval",
-                "controll",
-                "nbfc",
-                "new",
-                "prior",
-                "propos",
-                "rbi",
-                "rift",
-                "tata"
-            ],
-            "entity_signature": "amid tata rift, rbi proposes prior approval for new trustees of nbfc-controlling trusts:india regional stakeholders:sovereign_stakeholder",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Amid Tata rift, RBI proposes prior approval for new trustees of NBFC-controlling trusts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "d77bfebe-2408-4dbe-a99b-5537d07d623a",
-            "title": "Vivo X500 may be a 'base' flagship, but is the",
-            "keywords": [
-                "bas",
-                "buy",
-                "flagship",
-                "mani",
-                "may",
-                "smartest",
-                "vivo",
-                "x500"
-            ],
-            "entity_signature": "buy:economics:economy",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Vivo X500 may be a 'base' flagship, but is the smartest buy for many"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "0cc59904-651f-48e7-8c23-c149daebffc4",
-            "title": "Rahul Gandhi calls Tata Sons listing a 'coerced",
-            "keywords": [
-                "call",
-                "coerc",
-                "control",
-                "firm",
-                "gandhi",
-                "list",
-                "rahul",
-                "son",
-                "tata",
-                "transfer"
-            ],
-            "entity_signature": "india regional stakeholders:rahul gandhi calls tata sons listing a 'coerced transfer of control', says other firms could be next:sovereign_stakeholder",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Rahul Gandhi calls Tata Sons listing a 'coerced transfer of control', says other firms could be next"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "f4c79822-bfff-4767-996b-b764a01d2fac",
-            "title": "One person killed in 'targeted attack on Muslim",
-            "keywords": [
-                "attack",
-                "commun",
-                "kill",
-                "milwaukee",
-                "mosqu",
-                "muslim",
-                "one",
-                "person",
-                "target"
-            ],
-            "entity_signature": "'targeted attack:conflict:killed",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC US"
-            ]
-        },
-        {
-            "arc_id": "bc402e11-e61b-4a9d-8796-feda710a044e",
-            "title": "Blast at Serbia explosives factory devastates",
-            "keywords": [
-                "blast",
-                "devastat",
-                "explosiv",
-                "factori",
-                "injur",
-                "kill",
-                "serbia",
-                "town"
-            ],
-            "entity_signature": "RS:11 and injuring more than 1,700:blast at serbia explosives factory devastates town,:killing",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "8459fa69-de07-4161-a3e5-379615892ebb",
-            "title": "Trump to sign trade deal with Vietnam during G20",
-            "keywords": [
-                "deal",
-                "g20",
-                "hous",
-                "sign",
-                "summit",
-                "trad",
-                "trump",
-                "vietnam",
-                "whit"
-            ],
-            "entity_signature": "VN:Donald:Donald Trump:diplomacy:economics",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump to sign trade deal with Vietnam during G20 summit, White House says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "787a6183-43c8-45d1-b34c-8b234a7eb23b",
-            "title": "Dozens killed in Saudi strike on detention",
-            "keywords": [
-                "agenci",
-                "deten",
-                "dozen",
-                "facil",
-                "houthi",
-                "kill",
-                "run",
-                "saudi",
-                "strik",
-                "yemen"
-            ],
-            "entity_signature": "SA:collective_faction:conflict:dozens",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "61e51b59-0549-471c-ab7c-f120ac4e0d85",
-            "title": "Trump to host Xi for dinner at Miami G20 but no",
-            "keywords": [
-                "announce",
-                "dinner",
-                "expect",
-                "g20",
-                "host",
-                "hous",
-                "major",
-                "miami",
-                "trump",
-                "whit"
-            ],
-            "entity_signature": "CN:US:Donald:Donald Trump:china",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "d5f8c132-9b56-44f3-adf3-2ad4f996ecdc",
-            "title": "China's giant CH-9 combat drone unveiled in full",
-            "keywords": [
-                "air",
-                "arsenal",
-                "china",
-                "combat",
-                "dron",
-                "full",
-                "giant",
-                "show",
-                "unveil",
-                "zhuhai"
-            ],
-            "entity_signature": "CN:china:china's giant ch-9 combat drone:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China's giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "01e42cf5-aa64-4dc9-8e80-71bf509739d9",
-            "title": "Malaysia's China-backed US$18 billion East Coast",
-            "keywords": [
-                "back",
-                "billion",
-                "china",
-                "coast",
-                "east",
-                "link",
-                "maiden",
-                "malaysia",
-                "rail",
-                "tak"
-            ],
-            "entity_signature": "CN:MY:US:backed:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Malaysia's China-backed US$18 billion East Coast Rail Link takes maiden trip"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "ab821354-1559-4eb8-8917-f817b17e8f88",
-            "title": "Belgium government collapses, PM resigns after",
-            "keywords": [
-                "belgium",
-                "budget",
-                "collaps",
-                "fail",
-                "govern",
-                "resign",
-                "talk"
-            ],
-            "entity_signature": "BE:be:belgium:belgium government collapses, pm",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Belgium government collapses, PM resigns after budget talks fail"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "42a14446-39f4-472a-882a-f1aa867eab2e",
-            "title": "Barcelona move 11 points clear of Real Madrid",
-            "keywords": [
-                "barcelona",
-                "clear",
-                "madrid",
-                "malaga",
-                "mov",
-                "point",
-                "real",
-                "win"
-            ],
-            "entity_signature": "ES:barcelona move 11 points clear of real madrid with 6-0:es:malaga",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "ecb2ab26-c432-4e50-bb95-8512a7956e20",
-            "title": "Paris protesters demand French news channel CNews",
-            "keywords": [
-                "air",
-                "channel",
-                "cnew",
-                "demand",
-                "french",
-                "pari",
-                "protester",
-                "taken"
-            ],
-            "entity_signature": "FR:civic activists / protesters:civic activists / protesters (protesters):collective_faction",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Paris protesters demand French news channel CNews be taken off air"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "0fcecbca-06a5-49d3-8b6e-7746f037e62d",
-            "title": "The best apps for tracking your reading and",
-            "keywords": [
-                "app",
-                "best",
-                "book",
-                "discover",
-                "new",
-                "read",
-                "track"
-            ],
-            "entity_signature": "best apps for tracking your reading and:discovering:economics",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The best apps for tracking your reading and discovering new books"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "6d057b2c-7ae4-4683-9dcc-c249c7b8a1e0",
-            "title": "Trump says he'll hold bilateral meeting with PM",
-            "keywords": [
-                "bilateral",
-                "deal",
-                "fin",
-                "going",
-                "hold",
-                "meet",
-                "modi",
-                "trad",
-                "trump"
-            ],
-            "entity_signature": "IN:US:Donald:Donald Trump:diplomacy",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump says he'll hold bilateral meeting with PM Modi, trade deal 'going fine'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "48c22b5d-d17c-4076-bc22-f52d4f380f71",
-            "title": "Two arrested after group attacks family with",
-            "keywords": [
-                "arrest",
-                "attack",
-                "brick",
-                "camp",
-                "delhi",
-                "famili",
-                "group",
-                "northwest",
-                "punjabi",
-                "two"
-            ],
-            "entity_signature": "arrested:india regional stakeholders:judicial & investigative bodies",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two arrested after group attacks family with bricks in northwest Delhi's Punjabi Camp"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "96e2c5b6-6699-4477-90ee-c8e13a8492a1",
-            "title": "Fresh tensions erupt as Abhishek Banerjee reaches",
-            "keywords": [
-                "abhishek",
-                "attack",
-                "banerjee",
-                "convoy",
-                "erupt",
-                "fresh",
-                "joka",
-                "polic",
-                "reach",
-                "sta"
-            ],
-            "entity_signature": "attack:collective_faction:conflict",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Fresh tensions erupt as Abhishek Banerjee reaches Thakurpukur police station over Joka convoy attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "ca6586f2-3534-4a36-a79b-79b40d7d018c",
-            "title": "Tanker carrying 19 Indian seafarers targeted in",
-            "keywords": [
-                "attack",
-                "carri",
-                "crew",
-                "hormuz",
-                "indian",
-                "minister",
-                "projectil",
-                "saf",
-                "seafarer",
-                "strait"
-            ],
-            "entity_signature": "IN:conflict:in:india",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Tanker carrying 19 Indian seafarers targeted in projectile attack in Strait of Hormuz, all crew safe: Minister"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "02b0f844-6f7d-4916-9f0a-71dfed276ea5",
-            "title": "Madras HC orders CB-CID probe into registration",
-            "keywords": [
-                "board",
-                "bogu",
-                "cid",
-                "deed",
-                "hous",
-                "madra",
-                "nadu",
-                "order",
-                "prob",
-                "properti"
-            ],
-            "entity_signature": "india regional stakeholders:justice:madras hc orders cb-cid",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Madras HC orders CB-CID probe into registration of 180 bogus sale deeds for Tamil Nadu Housing Board properties"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "324b833a-126a-4610-b612-ab8f37968379",
-            "title": "'Fully support': SP MLA backs delimitation-linked",
-            "keywords": [
-                "assembli",
-                "back",
-                "bill",
-                "delimita",
-                "fulli",
-                "link",
-                "mla",
-                "parti",
-                "stag",
-                "support"
-            ],
-            "entity_signature": "Modi:Narendra:backs:delimitation-linked bill:governance",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Fully support': SP MLA backs delimitation-linked bill in UP Assembly as party stages walkout"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "6512ef5f-b14a-4a50-a8bf-2c6441922204",
-            "title": "Withdraw construction ban around Pallikaranai",
-            "keywords": [
-                "around",
-                "ban",
-                "construc",
-                "marshland",
-                "pallikaranai",
-                "resident",
-                "say",
-                "withdraw"
-            ],
-            "entity_signature": "around pallikaranai marshland, say residents:ban:civilians & impacted communities",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-12T20:57:07.842478+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Withdraw construction ban around Pallikaranai marshland, say residents"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "7ea90120-9f92-4af3-ae42-d5af018d276f",
-            "title": "Ukrainian air strike hits Russian port city of",
-            "keywords": [
-                "air",
-                "citi",
-                "governor",
-                "hit",
-                "local",
-                "port",
-                "russian",
-                "strik",
-                "taganrog",
-                "ukrainian"
-            ],
-            "entity_signature": "RU:UA:conflict:hits russian port city of taganrog, local governor says:ru",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-09T14:40:00.967063+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-                "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-                "Ukrainian strike on Russian city of Taganrog kills 14, authorities say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "60c0ab4e-f11e-458a-8a31-4899ec03031b",
-            "title": "Putin says conquest of east Ukraine 'inevitable'",
-            "keywords": [
-                "ask",
-                "conquest",
-                "east",
-                "end",
-                "inevitabl",
-                "putin",
-                "russian",
-                "ukrain",
-                "war"
-            ],
-            "entity_signature": "RU:UA:Putin:Vladimir:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-10T22:00:46.194987+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-                "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "France 24"
             ]
         }
     ],
