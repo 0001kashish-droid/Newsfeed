@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13T09:00:31.040979+00:00",
+    "last_updated": "2026-12-14T01:14:18.639165+00:00",
     "arcs": [
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
@@ -20,8 +20,8 @@
                 "Middle East"
             ],
             "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 30,
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 32,
             "chapter_titles": [
                 "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
                 "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
@@ -52,7 +52,9 @@
                 "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
                 "What could Israel's new Eisenkot government mean for Palestinian territories?",
                 "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
-                "Israelis hold rival rallies for and against Eisenkot"
+                "Israelis hold rival rallies for and against Eisenkot",
+                "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+                "Protest against Israel's new government leads to arrests"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
@@ -86,18 +88,1204 @@
                 "India"
             ],
             "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 3,
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 4,
             "chapter_titles": [
                 "Vandalur tiger escape LIVE: Tiger T37caught on camera again, day after escaping search teams after tranquilliser shot",
                 "Escaped tiger captured in India after eight-day search",
-                "Escaped Vandalur tiger recaptured after eight-day search"
+                "Escaped Vandalur tiger recaptured after eight-day search",
+                "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera",
                 "Hindustan Times",
+                "New York Times",
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "c3777c33-8f64-4846-ae7a-3f394142304a",
+            "title": "Israel's new foreign minister says relations with",
+            "keywords": [
+                "foreign",
+                "gam",
+                "israel",
+                "minister",
+                "new",
+                "palestinian",
+                "rela",
+                "sum",
+                "zero"
+            ],
+            "entity_signature": "IL:PS:il:israel:israel sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+                "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+                "New Israel FM vows to restore diplomatic relations and address Palestinian suffering"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News",
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "2040a025-3334-4d9b-9703-68ea57e388ea",
+            "title": "Ex-Catalan president renews independence call",
+            "keywords": [
+                "call",
+                "catalan",
+                "exil",
+                "independenc",
+                "president",
+                "renew",
+                "return",
+                "spain"
+            ],
+            "entity_signature": "BE:ES:be:belgium:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Ex-Catalan president renews independence call after returning to Spain from exile",
+                "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "79f7c6cf-a985-4aed-b647-3a8b67f47cde",
+            "title": "Gaza doctors save baby delivered from mother",
+            "keywords": [
+                "air",
+                "babi",
+                "deliver",
+                "doctor",
+                "gaza",
+                "israeli",
+                "kill",
+                "mother",
+                "sav",
+                "strik"
+            ],
+            "entity_signature": "IL:PS:conflict:gaza doctors save baby delivered from mother:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+                "Gaza doctors save baby from womb of mother killed in Israeli airstrike"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "BBC Middle East",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "013de793-3aff-45b3-8b05-321f95f9d223",
+            "title": "Tiger that escaped Indian zoo safely recaptured",
+            "keywords": [
+                "escap",
+                "indian",
+                "minister",
+                "recaptur",
+                "safeli",
+                "tiger",
+                "zoo"
+            ],
+            "entity_signature": "IN:in:india:india sovereign authorities",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-13T09:00:30.669112+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Tiger that escaped Indian zoo safely recaptured, minister says",
+                "After 8 days on the lam in an Indian forest, an escaped tiger has been captured"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "3d93be65-8ca3-4cee-b11d-cf80cfce3dd5",
+            "title": "Israel's Eisenkot expected to meet Trump in",
+            "keywords": [
+                "eisenkot",
+                "expect",
+                "florida",
+                "israel",
+                "meet",
+                "official",
+                "say",
+                "trump"
+            ],
+            "entity_signature": "IL:Donald:Donald Trump:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+                "Israel's Eisenkot expected to meet Trump in Florida later this month"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "6352619e-3606-41b5-8d2c-ee0a4891dfd5",
+            "title": "Home Office bans all Eritreans from visiting UK",
+            "keywords": [
+                "ban",
+                "eritrean",
+                "hom",
+                "mov",
+                "offic",
+                "unprecedent",
+                "visit"
+            ],
+            "entity_signature": "UK:all eritreans:bans:home office",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-10T22:00:46.194987+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Home Office bans all Eritreans from visiting UK in unprecedented move"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "516bf2ea-07e9-4b8b-b930-c6bcfc1ec239",
+            "title": "Weaponisation of hunger in Sudan war is 'affront",
+            "keywords": [
+                "affront",
+                "human",
+                "hunger",
+                "minister",
+                "sudan",
+                "war",
+                "weaponisa"
+            ],
+            "entity_signature": "UK:civilians:civilians & impacted communities:civilians & impacted communities (civilians)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-10T22:00:46.194987+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "a84bce9f-bff3-4637-8529-ea353d98579d",
+            "title": "Punch the monkey, who won hearts for bonding with",
+            "keywords": [
+                "bond",
+                "cuddli",
+                "die",
+                "heart",
+                "japan",
+                "monkey",
+                "punch",
+                "toy",
+                "won"
+            ],
+            "entity_signature": "JP:dies:japan:jp",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-11T11:41:12.900853+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "57377ad1-2158-4429-89cb-7c6014397061",
+            "title": "Plain cakes and fewer parties: Santa tightens his",
+            "keywords": [
+                "amid",
+                "belt",
+                "cak",
+                "fewer",
+                "japan",
+                "parti",
+                "plain",
+                "pric",
+                "santa",
+                "surg"
+            ],
+            "entity_signature": "JP:japan:japan sovereign authorities:jp",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-11T11:41:12.900853+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "be92d163-3b23-40da-8147-deb5160ca1ee",
+            "title": "Eritrea condemns UK's visa ban after clash over",
+            "keywords": [
+                "ban",
+                "clash",
+                "condemn",
+                "eritrea",
+                "migrant",
+                "return",
+                "visa"
+            ],
+            "entity_signature": "UK:ban:civilians & impacted communities:civilians & impacted communities (migrant)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T05:14:23.281453+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Eritrea condemns UK's visa ban after clash over migrant returns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "4ab7fc19-c77a-4f93-aa1c-f61d33f792f5",
+            "title": "Belgium's prime minister resigns after failed",
+            "keywords": [
+                "belgium",
+                "budget",
+                "fail",
+                "minister",
+                "negotia",
+                "prim",
+                "resign"
+            ],
+            "entity_signature": "BE:be:belgium:belgium's prime minister",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Belgium's prime minister resigns after failed budget negotiations"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.8999999999999999,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "b77e9e4c-5271-4651-9670-71fd4cead556",
+            "title": "A woman who killed her husband escaped jail by",
+            "keywords": [
+                "daughter",
+                "escap",
+                "husband",
+                "impersonat",
+                "jail",
+                "kill",
+                "vanish",
+                "woman"
+            ],
+            "entity_signature": "europe regional stakeholders:her husband escaped jail:killed",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "42d55837-514c-4d7f-bd04-7bf6e4ef9801",
+            "title": "'Windmills of shame': what does far-right win",
+            "keywords": [
+                "agenda",
+                "beyond",
+                "far",
+                "germani",
+                "green",
+                "mean",
+                "right",
+                "sham",
+                "win",
+                "windmill"
+            ],
+            "entity_signature": "DE:climate:de:engineers",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Windmills of shame': what does far-right win mean for green agenda in Germany and beyond?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "b1090a4f-2bb4-4e7c-bffa-2dacad351b7e",
+            "title": "A Federal Ban on Hemp Sales Is in Effect: Here's",
+            "keywords": [
+                "ban",
+                "effect",
+                "federal",
+                "hemp",
+                "know",
+                "sal"
+            ],
+            "entity_signature": "ban:federal:hemp sales is",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-12T20:57:07.842478+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A Federal Ban on Hemp Sales Is in Effect: Here's What to Know."
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "c620660a-539c-4237-bd69-d3fb2d2fb14d",
+            "title": "UK and Denmark exploring youth mobility scheme to",
+            "keywords": [
+                "deal",
+                "denmark",
+                "exclusion",
+                "explor",
+                "get",
+                "mobil",
+                "round",
+                "schem",
+                "youth"
+            ],
+            "entity_signature": "DK:EU:UK:denmark:diplomacy",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-13T09:00:30.669112+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "25444a50-0a1c-49ba-a54d-0fde25349833",
+            "title": "Former Bahamian police chief to be arraigned in",
+            "keywords": [
+                "ambassador",
+                "arraign",
+                "bahamian",
+                "charg",
+                "chief",
+                "court",
+                "drug",
+                "former",
+                "launder",
+                "money"
+            ],
+            "entity_signature": "US:ambassador:collective_faction:court",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Former Bahamian police chief to be arraigned in US court on money laundering and drug charges, ambassador says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "574f55b5-71c4-4e47-a05d-a6ab4708ea86",
+            "title": "Former Canadian Prime Minister Paul Martin dies",
+            "keywords": [
+                "canadian",
+                "die",
+                "former",
+                "martin",
+                "minister",
+                "paul",
+                "prim"
+            ],
+            "entity_signature": "CA:88:ca:canada",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Former Canadian Prime Minister Paul Martin dies at 88"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "6c3f59db-c981-4ec3-bf06-cf9d4e5bfdd5",
+            "title": "UK's Burnham vows to call out Putin over Ukraine",
+            "keywords": [
+                "burnham",
+                "call",
+                "g20",
+                "putin",
+                "ukrain"
+            ],
+            "entity_signature": "UA:UK:Putin:Vladimir:call out putin",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK's Burnham vows to call out Putin over Ukraine at G20"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "b5c1a9f0-ffab-4c1c-86f9-50de6625460d",
+            "title": "What a £100m rocket part gathering dust in",
+            "keywords": [
+                "100m",
+                "dilemma",
+                "dust",
+                "europ",
+                "gather",
+                "part",
+                "reveal",
+                "rocket",
+                "spac",
+                "stevenag"
+            ],
+            "entity_signature": "EU:US:about europe's space dilemma:eu:european union",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "eb4e79ec-be1d-4679-b7d7-8fcf3dfa3d0b",
+            "title": "Rare Earth Shortages Raise the Stakes for Trump's",
+            "keywords": [
+                "earth",
+                "meet",
+                "rais",
+                "rar",
+                "shortag",
+                "stak",
+                "trump"
+            ],
+            "entity_signature": "CN:Donald:Donald Trump:china:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Rare Earth Shortages Raise the Stakes for Trump's Meeting With Xi"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "cc401cf3-ce78-45b3-ae83-b33ac9ab2c55",
+            "title": "A year on from Bondi shooting, a divided",
+            "keywords": [
+                "australia",
+                "bondi",
+                "divid",
+                "hop",
+                "look",
+                "shoot"
+            ],
+            "entity_signature": "AU:, a divided australia looks:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A year on from Bondi shooting, a divided Australia looks for hope"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "f6ffbabd-509f-4227-9dd1-d4118b53ff32",
+            "title": "Data of 5 million Zurich Insurance customers in",
+            "keywords": [
+                "customer",
+                "dark",
+                "data",
+                "hong",
+                "insuranc",
+                "kong",
+                "million",
+                "sold",
+                "web",
+                "zurich"
+            ],
+            "entity_signature": "US:dark web:data of 5 million zurich insurance customers in hong kong being:economy",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Data of 5 million Zurich Insurance customers in Hong Kong being sold on dark web"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "3828cbf5-f301-441a-a9d8-36132e98f1d0",
+            "title": "How Ukrainians Seized Professor Molchanov, a",
+            "keywords": [
+                "molchanov",
+                "professor",
+                "research",
+                "russian",
+                "seiz",
+                "ukrainian",
+                "vessel"
+            ],
+            "entity_signature": "RU:UA:how ukrainians:professor molchanov, a russian research vessel:ru",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "dfc8bfad-dd8d-49ef-b975-9f16b34b7cba",
+            "title": "Language and Belonging: EdUHK's Prof Gu Mingyue",
+            "keywords": [
+                "belong",
+                "eduhk",
+                "explor",
+                "hidden",
+                "languag",
+                "michell",
+                "migrant",
+                "mingyu",
+                "prof",
+                "skill"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:civilians & impacted communities:civilians & impacted communities (migrants)",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Language and Belonging: EdUHK's Prof Gu Mingyue Michelle Explores Skilled Migrants' Hidden Struggles"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "dccc77f2-fd5c-4088-ae57-423ba58b875d",
+            "title": "Family of chef killed in NYC subway attack calls",
+            "keywords": [
+                "across",
+                "attack",
+                "call",
+                "chef",
+                "famili",
+                "honour",
+                "kill",
+                "nyc",
+                "ralli",
+                "subway"
+            ],
+            "entity_signature": "US:civic activists / protesters:civic activists / protesters (protesters):conflict",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "209625b6-3e01-4ffc-8126-698c2795f2b6",
+            "title": "Pope Leo announces his first new cardinals",
+            "keywords": [
+                "archbishop",
+                "cardinal",
+                "first",
+                "includ",
+                "leo",
+                "new",
+                "pari",
+                "pop"
+            ],
+            "entity_signature": "FR:announces:fr:france",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Pope Leo announces his first new cardinals, including Paris archbishop"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "a0704bd8-e587-4e2f-999c-1a267495a2b1",
+            "title": "Democrats announce Philadelphia as pick for 2028",
+            "keywords": [
+                "announc",
+                "conven",
+                "democrat",
+                "philadelphia",
+                "pick",
+                "presidential"
+            ],
+            "entity_signature": "announce:democrats:middle east regional stakeholders",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Democrats announce Philadelphia as pick for 2028 presidential convention"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "a4647dee-4d17-4b55-9803-59cc8769f32f",
+            "title": "Israel to probe October 7 failures",
+            "keywords": [
+                "failur",
+                "israel",
+                "october",
+                "prob"
+            ],
+            "entity_signature": "IL:PS:election:hamas:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel to probe October 7 failures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "51e3d937-3d50-42ad-bc9a-68d1d28fd587",
+            "title": "Australia remembers Bondi Beach mass shooting a",
+            "keywords": [
+                "australia",
+                "beach",
+                "bondi",
+                "mass",
+                "remember",
+                "shoot",
+                "tragedi"
+            ],
+            "entity_signature": "AU:au:australia:australia remembers bondi beach mass",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Australia remembers Bondi Beach mass shooting a year after tragedy"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "eecda189-c8fc-4929-9748-173494fb40ce",
+            "title": "Iran war live: Araghchi says Tehran will never",
+            "keywords": [
+                "araghchi",
+                "iran",
+                "never",
+                "pressur",
+                "surrender",
+                "tehran",
+                "war"
+            ],
+            "entity_signature": "IL:IR:PS:conflict:diplomat",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran war live: Araghchi says Tehran will never surrender to US pressure"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "1f6015a3-a2b4-40db-be08-0f7d5708e21b",
+            "title": "In 2027, Apple could launch smart glasses and so",
+            "keywords": [
+                "appl",
+                "glass",
+                "iphon",
+                "launch",
+                "mani",
+                "smart"
+            ],
+            "entity_signature": "apple:in 2027, apple could:launch",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "In 2027, Apple could launch smart glasses and so many iPhones"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "b3d8bdef-b9f7-4084-bdbf-3111a123ad84",
+            "title": "31.5 Million Nutribullet Blenders Are Recalled",
+            "keywords": [
+                "blender",
+                "burn",
+                "cut",
+                "million",
+                "nutribullet",
+                "recall"
+            ],
+            "entity_signature": "31.5 million nutribullet blenders are recalled after reports of:and burns:cuts",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "dee6ac82-3001-4cb0-b117-e2e24d6438e2",
+            "title": "Lee Majors, who starred in 'The Fall Guy' and",
+            "keywords": [
+                "died",
+                "dollar",
+                "fall",
+                "guy",
+                "lee",
+                "major",
+                "man",
+                "million",
+                "six",
+                "starr"
+            ],
+            "entity_signature": "died:lee majors' has:north america regional stakeholders",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "3fc49c28-7080-4045-9d5f-f9d0edd63268",
+            "title": "The quiet DC outfit that helped crack open",
+            "keywords": [
+                "crack",
+                "help",
+                "iceberg",
+                "just",
+                "megaspe",
+                "open",
+                "outfit",
+                "quiet",
+                "tip"
+            ],
+            "entity_signature": "megaspeed says it's 'just the tip of the iceberg:north america regional stakeholders:open",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "bee8c056-b5a2-415e-81aa-74d3793fa43c",
+            "title": "Judge blocks Trump's DC golf course redo, in",
+            "keywords": [
+                "block",
+                "cours",
+                "golf",
+                "judg",
+                "latest",
+                "president",
+                "redo",
+                "revamp",
+                "setback",
+                "trump"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:blocks:judge",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "3c63d2cc-a1e9-42ca-9656-aed6e1861493",
+            "title": "PM Modi four-nation tour LIVE: PM Modi holds",
+            "keywords": [
+                "andi",
+                "bilateral",
+                "burnham",
+                "four",
+                "hold",
+                "meet",
+                "minister",
+                "modi",
+                "nation",
+                "prim"
+            ],
+            "entity_signature": "UK:Modi:Narendra:diplomacy:g20",
+            "category": "National",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "PM Modi four-nation tour LIVE: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "4893fdba-0625-42d7-bb2d-986797327454",
+            "title": "Nine NCP(SP) MLAs to meet Sharad Pawar over",
+            "keywords": [
+                "govern",
+                "jankar",
+                "join",
+                "legislator",
+                "meet",
+                "mla",
+                "ncp",
+                "nin",
+                "pawar",
+                "sharad"
+            ],
+            "entity_signature": "india regional stakeholders:meet:nine ncp(sp) mlas",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Nine NCP(SP) MLAs to meet Sharad Pawar over joining government: Solapur legislator Jankar"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "a776f58d-d30e-4c82-8381-eefc71f57ddc",
+            "title": "PM Modi meets German Chancellor Merz in Miami",
+            "keywords": [
+                "chancellor",
+                "german",
+                "meet",
+                "merz",
+                "miami",
+                "modi"
+            ],
+            "entity_signature": "DE:Modi:Narendra:de:diplomacy",
+            "category": "National",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "PM Modi meets German Chancellor Merz in Miami"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "611e9f29-8326-47bb-a553-54c6b27adaf5",
+            "title": "SpiceJet names SRGA & Co. as new auditor in race",
+            "keywords": [
+                "auditor",
+                "cash",
+                "fil",
+                "nam",
+                "new",
+                "rac",
+                "rais",
+                "result",
+                "spicejet",
+                "srga"
+            ],
+            "entity_signature": "file:india regional stakeholders:results, raise cash",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-14T01:14:18.236214+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "SpiceJet names SRGA & Co. as new auditor in race to file results, raise cash"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
                 "The Hindu"
             ]
         },
@@ -160,72 +1348,6 @@
             "sources_involved": [
                 "New York Times",
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "2040a025-3334-4d9b-9703-68ea57e388ea",
-            "title": "Ex-Catalan president renews independence call",
-            "keywords": [
-                "call",
-                "catalan",
-                "exil",
-                "independenc",
-                "president",
-                "renew",
-                "return",
-                "spain"
-            ],
-            "entity_signature": "BE:ES:be:belgium:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Ex-Catalan president renews independence call after returning to Spain from exile",
-                "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "79f7c6cf-a985-4aed-b647-3a8b67f47cde",
-            "title": "Gaza doctors save baby delivered from mother",
-            "keywords": [
-                "air",
-                "babi",
-                "deliver",
-                "doctor",
-                "gaza",
-                "israeli",
-                "kill",
-                "mother",
-                "sav",
-                "strik"
-            ],
-            "entity_signature": "IL:PS:conflict:gaza doctors save baby delivered from mother:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-                "Gaza doctors save baby from womb of mother killed in Israeli airstrike"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "BBC Middle East",
-                "France 24"
             ]
         },
         {
@@ -360,156 +1482,6 @@
             ]
         },
         {
-            "arc_id": "6352619e-3606-41b5-8d2c-ee0a4891dfd5",
-            "title": "Home Office bans all Eritreans from visiting UK",
-            "keywords": [
-                "ban",
-                "eritrean",
-                "hom",
-                "mov",
-                "offic",
-                "unprecedent",
-                "visit"
-            ],
-            "entity_signature": "UK:all eritreans:bans:home office",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-10T22:00:46.194987+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Home Office bans all Eritreans from visiting UK in unprecedented move"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "516bf2ea-07e9-4b8b-b930-c6bcfc1ec239",
-            "title": "Weaponisation of hunger in Sudan war is 'affront",
-            "keywords": [
-                "affront",
-                "human",
-                "hunger",
-                "minister",
-                "sudan",
-                "war",
-                "weaponisa"
-            ],
-            "entity_signature": "UK:civilians:civilians & impacted communities:civilians & impacted communities (civilians)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-10T22:00:46.194987+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "a84bce9f-bff3-4637-8529-ea353d98579d",
-            "title": "Punch the monkey, who won hearts for bonding with",
-            "keywords": [
-                "bond",
-                "cuddli",
-                "die",
-                "heart",
-                "japan",
-                "monkey",
-                "punch",
-                "toy",
-                "won"
-            ],
-            "entity_signature": "JP:dies:japan:jp",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "57377ad1-2158-4429-89cb-7c6014397061",
-            "title": "Plain cakes and fewer parties: Santa tightens his",
-            "keywords": [
-                "amid",
-                "belt",
-                "cak",
-                "fewer",
-                "japan",
-                "parti",
-                "plain",
-                "pric",
-                "santa",
-                "surg"
-            ],
-            "entity_signature": "JP:japan:japan sovereign authorities:jp",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "be92d163-3b23-40da-8147-deb5160ca1ee",
-            "title": "Eritrea condemns UK's visa ban after clash over",
-            "keywords": [
-                "ban",
-                "clash",
-                "condemn",
-                "eritrea",
-                "migrant",
-                "return",
-                "visa"
-            ],
-            "entity_signature": "UK:ban:civilians & impacted communities:civilians & impacted communities (migrant)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Eritrea condemns UK's visa ban after clash over migrant returns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "691cd212-acec-4765-a861-30d3f03a0133",
             "title": "Boeing cuts nearly 500 jobs in US, layoffs to not",
             "keywords": [
@@ -541,36 +1513,6 @@
             ]
         },
         {
-            "arc_id": "4ab7fc19-c77a-4f93-aa1c-f61d33f792f5",
-            "title": "Belgium's prime minister resigns after failed",
-            "keywords": [
-                "belgium",
-                "budget",
-                "fail",
-                "minister",
-                "negotia",
-                "prim",
-                "resign"
-            ],
-            "entity_signature": "BE:be:belgium:belgium's prime minister",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Belgium's prime minister resigns after failed budget negotiations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.8999999999999999,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
             "arc_id": "dada7e41-8b0d-406d-9de8-50adcf4d9ed1",
             "title": "U.S. Trade and Tech Pressure on Asia Could Be",
             "keywords": [
@@ -596,68 +1538,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "b77e9e4c-5271-4651-9670-71fd4cead556",
-            "title": "A woman who killed her husband escaped jail by",
-            "keywords": [
-                "daughter",
-                "escap",
-                "husband",
-                "impersonat",
-                "jail",
-                "kill",
-                "vanish",
-                "woman"
-            ],
-            "entity_signature": "europe regional stakeholders:her husband escaped jail:killed",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "42d55837-514c-4d7f-bd04-7bf6e4ef9801",
-            "title": "'Windmills of shame': what does far-right win",
-            "keywords": [
-                "agenda",
-                "beyond",
-                "far",
-                "germani",
-                "green",
-                "mean",
-                "right",
-                "sham",
-                "win",
-                "windmill"
-            ],
-            "entity_signature": "DE:climate:de:engineers",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Windmills of shame': what does far-right win mean for green agenda in Germany and beyond?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -715,34 +1595,6 @@
             "peak_velocity": 0.5,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "b1090a4f-2bb4-4e7c-bffa-2dacad351b7e",
-            "title": "A Federal Ban on Hemp Sales Is in Effect: Here's",
-            "keywords": [
-                "ban",
-                "effect",
-                "federal",
-                "hemp",
-                "know",
-                "sal"
-            ],
-            "entity_signature": "ban:federal:hemp sales is",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A Federal Ban on Hemp Sales Is in Effect: Here's What to Know."
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
             ]
         },
         {
@@ -920,35 +1772,6 @@
             ]
         },
         {
-            "arc_id": "013de793-3aff-45b3-8b05-321f95f9d223",
-            "title": "Tiger that escaped Indian zoo safely recaptured",
-            "keywords": [
-                "escap",
-                "indian",
-                "minister",
-                "recaptur",
-                "safeli",
-                "tiger",
-                "zoo"
-            ],
-            "entity_signature": "IN:in:india:india sovereign authorities",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Tiger that escaped Indian zoo safely recaptured, minister says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
             "arc_id": "f0504192-0107-4683-be3d-cc8a191fc553",
             "title": "A £22 pigeon cap reveals how Britain's museums",
             "keywords": [
@@ -1039,37 +1862,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "c620660a-539c-4237-bd69-d3fb2d2fb14d",
-            "title": "UK and Denmark exploring youth mobility scheme to",
-            "keywords": [
-                "deal",
-                "denmark",
-                "exclusion",
-                "explor",
-                "get",
-                "mobil",
-                "round",
-                "schem",
-                "youth"
-            ],
-            "entity_signature": "DK:EU:UK:denmark:diplomacy",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-13T09:00:30.669112+00:00",
-            "last_seen": "2026-12-13T09:00:30.669112+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -2322,801 +3114,6 @@
             "sources_involved": [
                 "BBC Europe",
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "e9608733-d25e-4e68-90de-9fe7258637df",
-            "title": "Car bomb rocks central Kyiv, killing four in",
-            "keywords": [
-                "apparent",
-                "attack",
-                "bomb",
-                "car",
-                "central",
-                "four",
-                "kill",
-                "kyiv",
-                "rock",
-                "target"
-            ],
-            "entity_signature": "UA:bomb:car:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-                "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine's Capital"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC News",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "9b06e428-0d97-46a2-902c-900975190be3",
-            "title": "US Senate fails to advance its own government",
-            "keywords": [
-                "advanc",
-                "avert",
-                "bill",
-                "fail",
-                "fund",
-                "govern",
-                "senat",
-                "shutdown"
-            ],
-            "entity_signature": "US:advance:collective_faction:congress",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-10T05:30:27.694549+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "US Senate fails to advance its own government funding bill to avert a shutdown",
-                "US Senate passes stopgap bill to avert weekend government shutdown"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "960f9e0e-0ceb-48b1-8fb4-29b2e86762cc",
-            "title": "Ukraine and Russia signal support for",
-            "keywords": [
-                "back",
-                "ceasefir",
-                "christma",
-                "new",
-                "russia",
-                "signal",
-                "support",
-                "trump",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:Donald:Donald Trump:backed",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-                "Russia, Ukraine agree to Trump-mediated holiday ceasefires"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "47afb759-9fca-4cb2-ae4f-45a3d4ff3927",
-            "title": "China unveils swarm drones, uncrewed stealth",
-            "keywords": [
-                "china",
-                "dron",
-                "fighter",
-                "gap",
-                "narrow",
-                "robot",
-                "seek",
-                "soldier",
-                "stealth",
-                "swarm"
-            ],
-            "entity_signature": "CN:US:china:cn:collective_faction",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-10T05:30:27.694549+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "767ea124-3901-461d-8fea-e0d5d174da68",
-            "title": "Subject of 'real-life Truman Show' says TV hoax",
-            "keywords": [
-                "angri",
-                "embarrass",
-                "hoax",
-                "left",
-                "lif",
-                "real",
-                "show",
-                "subject",
-                "truman"
-            ],
-            "entity_signature": "DK:denmark:denmark sovereign authorities:dk",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-10T22:00:46.194987+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "ac00a4ea-88d8-46a8-8d41-fcf3df82d055",
-            "title": "'Extremely loud' ballistic missile attack on",
-            "keywords": [
-                "attack",
-                "ballistic",
-                "bridg",
-                "damag",
-                "dnipro",
-                "extremeli",
-                "kyiv",
-                "loud",
-                "missil",
-                "southern"
-            ],
-            "entity_signature": "FR:RU:UA:attack:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-11T11:41:12.900853+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Extremely loud' ballistic missile attack on Dnipro, Kyiv's Southern Bridge damaged"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "1762d265-9415-42bb-b029-519aa2e73ed2",
-            "title": "Joshua outpoints Fury to win underwhelming",
-            "keywords": [
-                "battl",
-                "britain",
-                "furi",
-                "heavyweight",
-                "joshua",
-                "outpoint",
-                "underwhelm",
-                "win"
-            ],
-            "entity_signature": "UK:joshua outpoints fury:syntactic_subject:uk",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Joshua outpoints Fury to win underwhelming heavyweight 'Battle of Britain'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "f7875f90-71ce-47ae-8561-57080f0c2ff7",
-            "title": "Deloitte says US employee payroll data affected",
-            "keywords": [
-                "affect",
-                "cybersecur",
-                "data",
-                "deloitt",
-                "employee",
-                "incident",
-                "payroll"
-            ],
-            "entity_signature": "US:deloitte says us employee payroll data affected by cybersecurity incident:sovereign_stakeholder:technology",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Deloitte says US employee payroll data affected by cybersecurity incident"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "eaa2fa62-57f0-473a-b48b-51f04f843aa5",
-            "title": "Cathay helps probe how teen boarded South",
-            "keywords": [
-                "africa",
-                "board",
-                "cathay",
-                "check",
-                "flight",
-                "help",
-                "hong",
-                "kong",
-                "prob",
-                "south"
-            ],
-            "entity_signature": "ZA:cathay helps:how teen boarded south africa-hong kong flight without checks:justice",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cathay helps probe how teen boarded South Africa-Hong Kong flight without checks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "a059a2da-4ee6-46ae-8fa5-d0790b71efb0",
-            "title": "CK Hutchison-backed drug developer considers",
-            "keywords": [
-                "back",
-                "consider",
-                "developer",
-                "drug",
-                "expansion",
-                "hetao",
-                "hutchison",
-                "innova",
-                "zon"
-            ],
-            "entity_signature": "CN:backed:china:ck hutchison-",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "CK Hutchison-backed drug developer considers expansion into Hetao innovation zone"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "3b25f387-fec1-4bd0-8c33-a86e0486af38",
-            "title": "From deep space to the deep seas, how China is",
-            "keywords": [
-                "china",
-                "deep",
-                "diplomatic",
-                "explor",
-                "frontier",
-                "new",
-                "sea",
-                "spac"
-            ],
-            "entity_signature": "CN:china:china sovereign authorities:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "From deep space to the deep seas, how China is exploring new diplomatic frontiers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "f6da2431-979b-441d-94b9-16fb278575d2",
-            "title": "As drink-spiking scams rise in Japan, foreigners",
-            "keywords": [
-                "drink",
-                "drop",
-                "foreigner",
-                "guard",
-                "japan",
-                "ris",
-                "scam",
-                "spik"
-            ],
-            "entity_signature": "JP:as drink-spiking scams rise in japan, foreigners:japan:japan sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "As drink-spiking scams rise in Japan, foreigners are warned not to drop their guard"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "6c3aa2d2-a5aa-4986-9919-ba627c9d54ba",
-            "title": "Zelensky says proposed holiday ceasefires an",
-            "keywords": [
-                "ceasefir",
-                "holiday",
-                "last",
-                "negotiat",
-                "opportun",
-                "peac",
-                "propos",
-                "zelenski"
-            ],
-            "entity_signature": "UA:US:Donald:Donald Trump:climate",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "6757323a-08ac-483f-9748-b5c8cb79cc54",
-            "title": "Why Israel's closure of UNRWA schools continues",
-            "keywords": [
-                "closur",
-                "continu",
-                "demand",
-                "despit",
-                "israel",
-                "school",
-                "unrwa"
-            ],
-            "entity_signature": "IL:demands:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Why Israel's closure of UNRWA schools continues despite UN demands"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "e4bc0e35-9f55-4b0a-9a8d-e8a44da25ae8",
-            "title": "Milwaukee mosque shooting: What to know about",
-            "keywords": [
-                "gunman",
-                "know",
-                "milwaukee",
-                "mosqu",
-                "shoot"
-            ],
-            "entity_signature": "US:legislation:milwaukee mosque:officials",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Milwaukee mosque shooting: What to know about gunman"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "5912cdcc-394e-48ed-bf78-1381636af174",
-            "title": "What we know about the Milwaukee Islamic center",
-            "keywords": [
-                "center",
-                "islamic",
-                "know",
-                "milwaukee",
-                "shoot"
-            ],
-            "entity_signature": "legislation:north america regional stakeholders:shooting",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "What we know about the Milwaukee Islamic center shooting"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "bf40ca14-4db2-451f-b4b1-9159f21c074d",
-            "title": "Trump and Putin Announce Holiday Cease-Fire in",
-            "keywords": [
-                "announc",
-                "ceas",
-                "fir",
-                "holiday",
-                "putin",
-                "trump",
-                "ukrain",
-                "war"
-            ],
-            "entity_signature": "UA:Donald:Donald Trump:announce:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump and Putin Announce Holiday Cease-Fire in Ukraine War"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "f6ae4860-b4d0-4422-9a25-901e47b9824e",
-            "title": "SpaceX is building a 64-foot wall around its data",
-            "keywords": [
-                "around",
-                "build",
-                "center",
-                "complaint",
-                "data",
-                "foot",
-                "spacex",
-                "stop",
-                "wall"
-            ],
-            "entity_signature": "64-foot wall around its data center. will it stop complaints?:building:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "d7cca81a-f6fa-4f62-8208-788daa5dd51d",
-            "title": "Trump Administration Escalates Pressure on Cuba's",
-            "keywords": [
-                "administra",
-                "cuba",
-                "escalat",
-                "exil",
-                "leadership",
-                "pressur",
-                "tak",
-                "trump"
-            ],
-            "entity_signature": "CU:US:Donald:Donald Trump:conflict",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump Administration Escalates Pressure on Cuba's Leadership to Take Exile"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "c3e64205-0ce3-42f7-a23e-2440772dba53",
-            "title": "Lawyers for Lisa Cook, Fed Governor Targeted by",
-            "keywords": [
-                "ambush",
-                "cook",
-                "fear",
-                "fed",
-                "governor",
-                "lawyer",
-                "lisa",
-                "rais",
-                "target",
-                "trump"
-            ],
-            "entity_signature": "Donald:Donald Trump:lawyers for lisa cook, fed governor:leader:north america regional stakeholders",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an 'Ambush'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "77493e0b-5845-476c-90cb-8a47dfb36a45",
-            "title": "SpaceX-inspired heat pump startup raises $320M to",
-            "keywords": [
-                "320m",
-                "center",
-                "cool",
-                "data",
-                "heat",
-                "inspir",
-                "pump",
-                "rais",
-                "spacex",
-                "startup"
-            ],
-            "entity_signature": "$320m:north america regional stakeholders:raises",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "ea7dd003-6429-4dbc-bc11-bc5838028f84",
-            "title": "Netflix Is Said to Strike $3.5 Billion World Cup",
-            "keywords": [
-                "billion",
-                "cup",
-                "deal",
-                "expand",
-                "netflix",
-                "sport",
-                "strik",
-                "world"
-            ],
-            "entity_signature": "US:$3.5 billion world cup deal as it expands live sports:conflict:diplomacy",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "7ae3e2ff-e2a8-4723-8f48-fe6b02a32ce0",
-            "title": "Israel's New Government Vows to Reinstate Key",
-            "keywords": [
-                "curb",
-                "govern",
-                "israel",
-                "key",
-                "new",
-                "reinstat",
-                "settler",
-                "tool",
-                "violenc"
-            ],
-            "entity_signature": "IL:PS:geopolitics:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel's New Government Vows to Reinstate Key Tool to Curb Settler Violence"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "5f961b07-cb84-4581-b62e-fbb937744cca",
-            "title": "Harley-Davidson's electric motorcycle spin-off",
-            "keywords": [
-                "bankruptci",
-                "davidson",
-                "electric",
-                "fil",
-                "harley",
-                "livewir",
-                "motorcycl",
-                "spin"
-            ],
-            "entity_signature": "bankruptcy:filed:harley-davidson's electric motorcycle spin-off livewire",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Harley-Davidson's electric motorcycle spin-off LiveWire filed for bankruptcy"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "28765a8e-1b18-45b7-b053-60401c65623f",
-            "title": "Guggenheim Abu Dhabi opens, casting a light on",
-            "keywords": [
-                "abu",
-                "art",
-                "cast",
-                "dhabi",
-                "global",
-                "guggenheim",
-                "light",
-                "open",
-                "pop"
-            ],
-            "entity_signature": ", casting a light:guggenheim abu dhabi:north america regional stakeholders",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Guggenheim Abu Dhabi opens, casting a light on global pop art"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "0e1edf0c-e276-4a47-b072-a52247f7204e",
-            "title": "Former Ukraine Army Chief Says the West Is",
-            "keywords": [
-                "armi",
-                "chief",
-                "former",
-                "peril",
-                "russia",
-                "ukrain",
-                "unreadi",
-                "west"
-            ],
-            "entity_signature": "RU:UA:army:collective_faction:former ukraine army",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-12T05:14:23.281453+00:00",
-            "last_seen": "2026-12-12T05:14:23.281453+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
             ]
         }
     ],
