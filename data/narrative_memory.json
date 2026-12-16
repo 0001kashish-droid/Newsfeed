@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16T17:28:19.492525+00:00",
+    "last_updated": "2026-12-16T23:30:55.001959+00:00",
     "arcs": [
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
@@ -20,7 +20,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-11-29T18:32:16.132359+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
             "chapter_count": 35,
             "chapter_titles": [
                 "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
@@ -91,20 +91,1498 @@
                 "North America"
             ],
             "first_seen": "2026-12-12T20:57:07.842478+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 5,
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 6,
             "chapter_titles": [
                 "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
                 "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
                 "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
                 "Takeaways from the Trump-hosted G20 summit",
-                "Xi Jinping leaves for China from Miami as G20 summit concludes"
+                "Xi Jinping leaves for China from Miami as G20 summit concludes",
+                "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.15,
             "sources_involved": [
+                "Ars Technica",
                 "NPR News",
                 "SCMP"
+            ]
+        },
+        {
+            "arc_id": "26ec120b-fa7d-4b4f-a8e8-43d4aefd9848",
+            "title": "US signs trade deals with Vietnam and India at G20",
+            "keywords": [
+                "deal",
+                "g20",
+                "india",
+                "sign",
+                "trad",
+                "vietnam"
+            ],
+            "entity_signature": "IN:US:VN:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-15T12:55:12.919559+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "US signs trade deals with Vietnam and India at G20",
+                "Sensex, Nifty flat after breakthrough in US-India trade negotiations",
+                "India-US trade deal: What do both sides gain from the $500bn pact?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia",
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "dd8ae8a9-e478-4b09-8857-42fdcefd24c8",
+            "title": "Manslaughter Charges Filed in New Zealand Coal",
+            "keywords": [
+                "charg",
+                "coal",
+                "fil",
+                "later",
+                "manslaughter",
+                "min",
+                "new",
+                "tragedi",
+                "zealand"
+            ],
+            "entity_signature": "NZ:crisis:filed:manslaughter charges",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-16T06:20:15.424886+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+                "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+                "New Zealand lays manslaughter charges over Pike River mine disaster"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Asia",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "125ed5df-9ab7-4c11-98a6-7d8119e404d1",
+            "title": "Israeli says military 'inadvertently' hit UN post",
+            "keywords": [
+                "hit",
+                "inadvertentli",
+                "israeli",
+                "kill",
+                "militari",
+                "peacekeeper",
+                "post",
+                "syria",
+                "two"
+            ],
+            "entity_signature": "IL:SY:collective_faction:conflict:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+                "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+                "Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "3d93be65-8ca3-4cee-b11d-cf80cfce3dd5",
+            "title": "Israel's Eisenkot expected to meet Trump in",
+            "keywords": [
+                "eisenkot",
+                "expect",
+                "florida",
+                "israel",
+                "meet",
+                "official",
+                "say",
+                "trump"
+            ],
+            "entity_signature": "IL:Donald:Donald Trump:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+                "Israel's Eisenkot expected to meet Trump in Florida later this month"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "f6c68016-028c-4950-9eed-b2b05633ab93",
+            "title": "Israel's new cabinet approves inquiry into 7",
+            "keywords": [
+                "approv",
+                "attack",
+                "cabinet",
+                "inquiri",
+                "israel",
+                "new",
+                "october"
+            ],
+            "entity_signature": "IL:PS:attack:conflict:hamas",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+                "Israel's new government approves inquiry into Oct. 7 attacks security failures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Middle East",
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "e559d141-473a-42c0-8132-5f11748d45ec",
+            "title": "China earthquake kills 61 as rescuers search for",
+            "keywords": [
+                "china",
+                "earthquak",
+                "freez",
+                "kill",
+                "rescuer",
+                "search",
+                "survivor",
+                "weather"
+            ],
+            "entity_signature": "CN:61 as rescuers search:china:china earthquake",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+                "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Asia",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "eb4e79ec-be1d-4679-b7d7-8fcf3dfa3d0b",
+            "title": "Rare Earth Shortages Raise the Stakes for Trump's",
+            "keywords": [
+                "earth",
+                "meet",
+                "rais",
+                "rar",
+                "shortag",
+                "stak",
+                "trump"
+            ],
+            "entity_signature": "CN:Donald:Donald Trump:china:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T01:14:18.236214+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Rare Earth Shortages Raise the Stakes for Trump's Meeting With Xi",
+                "What's at stake as Trump and Xi meet for the fourth time this year?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "dcf0a1e0-bc09-41f2-a450-5c70e9e6cd9a",
+            "title": "Morocco appoints first ambassador to Israel to",
+            "keywords": [
+                "ambassador",
+                "appoint",
+                "deepen",
+                "first",
+                "israel",
+                "morocco",
+                "tie"
+            ],
+            "entity_signature": "IL:ambassador:appoints first ambassador:collective_faction",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-15T12:55:12.919559+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Morocco appoints first ambassador to Israel to deepen ties",
+                "Who is Zineb Bentahila, Morocco's first ambassador to Israel?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Al Jazeera",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "2a52cba7-55c1-4bc0-aba3-ad7a76878a7f",
+            "title": "'A historic turning point' in India-EU relations",
+            "keywords": [
+                "fta",
+                "historic",
+                "india",
+                "modi",
+                "point",
+                "rela",
+                "sign",
+                "turn"
+            ],
+            "entity_signature": "EU:IN:Modi:Narendra:economics",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "'A historic turning point' in India-EU relations, says Modi as FTA is signed",
+                "PM Modi four-nation tour HIGHLIGHTS: 'A historic turning point' in India-EU relations, says PM as FTA is signed"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "c4efc8e9-96de-40a8-ad38-e8bfe88610f3",
+            "title": "Japan sentences remote ringleader of tokuryū",
+            "keywords": [
+                "crim",
+                "death",
+                "gang",
+                "japan",
+                "remot",
+                "ringleader",
+                "sentenc"
+            ],
+            "entity_signature": "JP:court:governance:japan",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan sentences remote ringleader of tokuryū crime gang to death"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "8aa2ae2c-8ef2-4964-b135-6a193aefd1b0",
+            "title": "Houthi drone intercepted near Riyadh civilian",
+            "keywords": [
+                "civilian",
+                "coali",
+                "dron",
+                "houthi",
+                "intercept",
+                "led",
+                "near",
+                "riyadh",
+                "saudi",
+                "sit"
+            ],
+            "entity_signature": "IR:SA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "7c8b0345-9e65-4344-adad-0e1ebbd9a0e2",
+            "title": "Trump to host new Israeli PM in Florida next week",
+            "keywords": [
+                "florida",
+                "host",
+                "israeli",
+                "new",
+                "trump"
+            ],
+            "entity_signature": "IL:Donald:Donald Trump:geopolitics:host",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-14T16:06:20.735138+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump to host new Israeli PM in Florida next week"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "eb7b3811-8a48-49a0-abb3-37367199b009",
+            "title": "From Perfume to Meth: How Traffickers Are Using",
+            "keywords": [
+                "ban",
+                "chemical",
+                "common",
+                "meth",
+                "perfum",
+                "trafficker",
+                "using"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:ban:health",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-15T12:55:12.919559+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "28ff5b7f-1384-4330-80c5-20880e693bb9",
+            "title": "Unrest challenges Lebanese government's pledge to",
+            "keywords": [
+                "challeng",
+                "disarm",
+                "govern",
+                "hezbollah",
+                "lebanes",
+                "pledg",
+                "unrest"
+            ],
+            "entity_signature": "LB:collective_faction:disarm hezbollah:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T06:20:15.424886+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Middle East",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "b2997a0c-385b-4367-8679-f99cfa0f0eb5",
+            "title": "Food, toilet paper and cash: New Zealanders",
+            "keywords": [
+                "advis",
+                "amid",
+                "attack",
+                "cash",
+                "cyber",
+                "essential",
+                "food",
+                "new",
+                "paper",
+                "stockpil"
+            ],
+            "entity_signature": "NZ:attacks:economy:new zealand",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-16T06:20:15.424886+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c4617ed0-cc32-416b-b4f8-cb486196b789",
+            "title": "AfD premier plans office to organise",
+            "keywords": [
+                "afd",
+                "eastern",
+                "german",
+                "offic",
+                "organis",
+                "plan",
+                "premier",
+                "remigra",
+                "stat"
+            ],
+            "entity_signature": "DE:afd premier plans office to organise 'remigration' from eastern german state:civilians & impacted communities:civilians & impacted communities (migrant)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T06:20:15.424886+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "AfD premier plans office to organise 'remigration' from eastern German state"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "ac21fd84-6d47-442d-b5d4-8b4063f1acd1",
+            "title": "UK diplomats call for release of UN report on",
+            "keywords": [
+                "call",
+                "civil",
+                "diplomat",
+                "releas",
+                "report",
+                "rol",
+                "sudan",
+                "uae",
+                "war"
+            ],
+            "entity_signature": "UK:collective_faction:conflict:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK diplomats call for release of UN report on UAE's role in Sudan civil war"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1e7dafff-abdf-4f3b-a5fb-a81c36d70471",
+            "title": "\"Our media are under attack, especially when our",
+            "keywords": [
+                "attack",
+                "brand",
+                "especialli",
+                "fak",
+                "identiti",
+                "impersonat",
+                "media"
+            ],
+            "entity_signature": ", especially:attack:conflict",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "\"Our media are under attack, especially when our brands are impersonated by fake identities\""
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "ff5c2bff-807f-429e-a646-41c4ff4be28c",
+            "title": "Anger after French far-right party says it will",
+            "keywords": [
+                "anger",
+                "attend",
+                "far",
+                "french",
+                "holocaust",
+                "parti",
+                "right",
+                "survivor",
+                "tribut"
+            ],
+            "entity_signature": "FR:anger after french far-right party says it will attend tribute to holocaust survivor:civilians & impacted communities:civilians & impacted communities (survivor)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Anger after French far-right party says it will attend tribute to Holocaust survivor"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5f10de03-8b6b-484e-b844-41fa0b15ee94",
+            "title": "Israel's Eisenkot vows crackdown on 'racist'",
+            "keywords": [
+                "anti",
+                "arab",
+                "crackdown",
+                "eisenkot",
+                "israel",
+                "racist",
+                "riot",
+                "violenc"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:crackdown:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's Eisenkot vows crackdown on 'racist' violence after anti-Arab riots"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "d030ba32-6de5-416d-96fa-c4065fd821db",
+            "title": "Israel PM condemns 'racist' attacks on Arabs at",
+            "keywords": [
+                "anti",
+                "arab",
+                "attack",
+                "condemn",
+                "govern",
+                "israel",
+                "protest",
+                "racist"
+            ],
+            "entity_signature": "IL:arabs:attacks:civic activists / protesters",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel PM condemns 'racist' attacks on Arabs at anti-government protest"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "f8cca5eb-d50f-41d9-9e62-16aaa8ebea7b",
+            "title": "Google Agrees to Pay $1 Billion and Let Students",
+            "keywords": [
+                "agre",
+                "billion",
+                "googl",
+                "onlin",
+                "pay",
+                "search",
+                "student",
+                "without"
+            ],
+            "entity_signature": "agrees:commission:economics",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I."
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "924b1284-a322-4c21-90c1-a0b7dbaebd89",
+            "title": "Infosys tightens work-from-office rules, raises",
+            "keywords": [
+                "daili",
+                "infosi",
+                "januari",
+                "minimum",
+                "offic",
+                "rais",
+                "rul",
+                "six",
+                "tighten",
+                "work"
+            ],
+            "entity_signature": ", raises minimum daily hours:india regional stakeholders:infosys tightens work-from-office",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Infosys tightens work-from-office rules, raises minimum daily hours to six from January 1"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "dccb2e12-7bb6-41b4-8511-f51fbb26af68",
+            "title": "Trump tells Reuters he is open to AI safeguards",
+            "keywords": [
+                "agre",
+                "ai",
+                "china",
+                "open",
+                "safeguard",
+                "trad",
+                "truc",
+                "trump",
+                "uncertain"
+            ],
+            "entity_signature": "CN:Donald:Donald Trump:ai safeguards if china agrees:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "6356c700-8a87-4c94-ad30-3be2942d8ea3",
+            "title": "Burnham to unveil 10-year plan to 'put power back",
+            "keywords": [
+                "back",
+                "burnham",
+                "hand",
+                "peopl",
+                "plan",
+                "power",
+                "put",
+                "unveil"
+            ],
+            "entity_signature": "UK:10-year plan:burnham:syntactic_subject",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Burnham to unveil 10-year plan to 'put power back into people's hands'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "1f1c5c20-f134-4cde-9812-1c5c7dc1f143",
+            "title": "New antibiotic found in Canadian soil targets",
+            "keywords": [
+                "antibiotic",
+                "bacteria",
+                "canadian",
+                "caus",
+                "found",
+                "new",
+                "soil",
+                "target",
+                "tuberculosi"
+            ],
+            "entity_signature": "CA:bacteria that causes tuberculosis:ca:canada",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "92ce965b-6128-41c4-9ad2-c16b54281bca",
+            "title": "Canada spy chief says Iran probably behind",
+            "keywords": [
+                "attack",
+                "behind",
+                "canada",
+                "chief",
+                "consulat",
+                "iran",
+                "probabli",
+                "spy",
+                "synagogu"
+            ],
+            "entity_signature": "CA:CN:IR:attacks:ca",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Canada spy chief says Iran probably behind attacks on synagogues and US consulate"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e1344f7a-ab0b-47a7-a5b3-0957f4f018bd",
+            "title": "Sara Duterte's impeachment trial comes to a",
+            "keywords": [
+                "bit",
+                "com",
+                "dutert",
+                "end",
+                "impeach",
+                "nail",
+                "sara",
+                "surviv",
+                "trial"
+            ],
+            "entity_signature": "?:asia-pacific regional stakeholders:justice",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sara Duterte's impeachment trial comes to a nail-biting end - will she survive?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "5a083072-b8da-4921-b9a1-867eaa6894cf",
+            "title": "Pop Mart to open Fifth Avenue flagship, betting",
+            "keywords": [
+                "amid",
+                "avenu",
+                "bett",
+                "big",
+                "cool",
+                "demand",
+                "expansion",
+                "fifth",
+                "flagship",
+                "mart"
+            ],
+            "entity_signature": "US:fifth avenue flagship, betting big:open:pop mart",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Pop Mart to open Fifth Avenue flagship, betting big on US expansion amid cooling demand"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "baacef94-2f23-4cc9-b1fd-fcddea8012c9",
+            "title": "US customs officer who shot Olivia Kim Quinn dead",
+            "keywords": [
+                "custom",
+                "dead",
+                "fear",
+                "kim",
+                "lif",
+                "officer",
+                "olivia",
+                "quinn",
+                "shot"
+            ],
+            "entity_signature": "US:judicial & investigative bodies:judicial & investigative bodies (police):olivia kim quinn dead says he feared",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US customs officer who shot Olivia Kim Quinn dead says he feared for his life"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "4c3f1f7a-12ec-4e30-a480-119c2bca64eb",
+            "title": "Alen Zheng, accused of planting bomb at US base",
+            "keywords": [
+                "accus",
+                "alen",
+                "arrest",
+                "bas",
+                "bomb",
+                "china",
+                "kick",
+                "plant",
+                "zheng"
+            ],
+            "entity_signature": "CN:US:air force:alen zheng, accused of planting:bomb",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "16603aa4-dfcc-4d8c-819d-b2d69d7e1a40",
+            "title": "Hybrid war: 'we have to have consequences that",
+            "keywords": [
+                "cia",
+                "consequenc",
+                "former",
+                "hybrid",
+                "matter",
+                "officer",
+                "russia",
+                "war"
+            ],
+            "entity_signature": "FR:RU:Putin:Vladimir:cia",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "33c0124a-7734-4367-80df-05d421c13655",
+            "title": "What the 500m-year-old 'penis worm' reveals about",
+            "keywords": [
+                "500m",
+                "lif",
+                "old",
+                "peni",
+                "reveal",
+                "tree",
+                "worm"
+            ],
+            "entity_signature": "about the tree of life:europe regional stakeholders:reveals",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "What the 500m-year-old 'penis worm' reveals about the tree of life"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1e156086-f790-4144-9c65-17d4b1981373",
+            "title": "Swedish teacher fined for taping shut mouths of",
+            "keywords": [
+                "fin",
+                "mouth",
+                "old",
+                "pupil",
+                "shut",
+                "six",
+                "swedish",
+                "tap",
+                "teacher"
+            ],
+            "entity_signature": "SE:court:fined:governance",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Swedish teacher fined for taping shut mouths of six-year-old pupils"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "2b69973e-b1e8-486d-9da5-196344923b61",
+            "title": "Israel world's second-worst jailer of journalists",
+            "keywords": [
+                "cpj",
+                "israel",
+                "jailer",
+                "journalist",
+                "second",
+                "world",
+                "worst"
+            ],
+            "entity_signature": "IL:PS:il:israel:israel sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel world's second-worst jailer of journalists in 2026, CPJ says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "9a6009c6-d7d8-448b-ad31-498fd498942b",
+            "title": "This compact 45W power bank with two built-in",
+            "keywords": [
+                "45w",
+                "bank",
+                "built",
+                "cabl",
+                "compact",
+                "power",
+                "two"
+            ],
+            "entity_signature": "-in cables is down:built:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "This compact 45W power bank with two built-in cables is down to $30"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "d9ad3513-04e6-4af2-a519-99d1af120deb",
+            "title": "US immigration agent charged in Alex Pretti's",
+            "keywords": [
+                "agent",
+                "alex",
+                "arrest",
+                "avoid",
+                "charg",
+                "continu",
+                "death",
+                "immigra",
+                "pretti"
+            ],
+            "entity_signature": "US:arrest:citizen:civilians & impacted communities",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US immigration agent charged in Alex Pretti's death continues to avoid arrest"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC US"
+            ]
+        },
+        {
+            "arc_id": "7459a207-c4e8-4990-8edd-54ac7ded3829",
+            "title": "Rep. Henry Cuellar, who Trump pardoned, may now",
+            "keywords": [
+                "censur",
+                "cuellar",
+                "fac",
+                "henri",
+                "hous",
+                "may",
+                "now",
+                "pardon",
+                "rep",
+                "trump"
+            ],
+            "entity_signature": "Donald:Donald Trump:censure:election:facing",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "5939d52a-27da-43aa-8f5e-8d78b3cee80b",
+            "title": "Google launches Titanium, its first dedicated",
+            "keywords": [
+                "cyber",
+                "dedicat",
+                "first",
+                "frontier",
+                "googl",
+                "launch",
+                "model",
+                "titanium"
+            ],
+            "entity_signature": "google:launches:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google launches Titanium, its first dedicated frontier cyber model"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "1d94887c-4ab5-4d8a-bed5-36f1ef3a969e",
+            "title": "Google says it will let schools turn off its AI",
+            "keywords": [
+                "ai",
+                "featur",
+                "follow",
+                "googl",
+                "school",
+                "settle",
+                "turn"
+            ],
+            "entity_signature": "ftc:google:google says it will let schools turn off its ai features following a $1b settlement",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google says it will let schools turn off its AI features following a $1B settlement"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "c10e2d10-ada1-4aeb-b239-2ad4db1b5b65",
+            "title": "'Morning Edition' hosts revisit their favorite",
+            "keywords": [
+                "edi",
+                "favorit",
+                "host",
+                "interview",
+                "morn",
+                "revisit"
+            ],
+            "entity_signature": "hosts:morning edition:north america regional stakeholders",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Morning Edition' hosts revisit their favorite interviews of 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "b2f36914-e8c4-4f2e-91ba-b38c4784f249",
+            "title": "I tested several cases for the Switch 2 and these",
+            "keywords": [
+                "best",
+                "cas",
+                "several",
+                "switch",
+                "test"
+            ],
+            "entity_signature": "i:north america regional stakeholders:several cases",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "I tested several cases for the Switch 2 and these are the best"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "79ebcc85-d110-411e-9168-c01350650a1c",
+            "title": "German Far Right, in First Move Since Taking",
+            "keywords": [
+                "far",
+                "first",
+                "german",
+                "mov",
+                "power",
+                "public",
+                "right",
+                "sinc",
+                "tak",
+                "target"
+            ],
+            "entity_signature": "DE:de:german far right, in first move since taking power,:germany",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "German Far Right, in First Move Since Taking Power, Targets Public TV"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "16e6a1cb-5aa0-465c-94c4-d6ddf1b3f562",
+            "title": "UC Berkeley professor launches platform to help",
+            "keywords": [
+                "academic",
+                "age",
+                "ai",
+                "berkeley",
+                "help",
+                "launch",
+                "platform",
+                "professor",
+                "protect",
+                "publish"
+            ],
+            "entity_signature": "launches:north america regional stakeholders:platform",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "d88e3d34-264f-43cf-8f16-1c168709e55c",
+            "title": "PM Modi expresses grief over Asansol mine blast",
+            "keywords": [
+                "asansol",
+                "blast",
+                "deceas",
+                "express",
+                "gratia",
+                "grief",
+                "kin",
+                "lakh",
+                "min",
+                "modi"
+            ],
+            "entity_signature": "Modi:Narendra:announces:india regional stakeholders:leader",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "PM Modi expresses grief over Asansol mine blast, announces ₹2 lakh ex gratia for kin of deceased"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "5c8c4c77-0998-4d74-bc2e-84b84db219ca",
+            "title": "'Respect sanctity of UN premises': India condemns",
+            "keywords": [
+                "accidental",
+                "condemn",
+                "india",
+                "israel",
+                "kill",
+                "nepali",
+                "peacekeeper",
+                "premis",
+                "respect",
+                "sanct"
+            ],
+            "entity_signature": "IL:IN:SY:collective_faction:conflict",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Respect sanctity of UN premises': India condemns Israel's 'accidental' shelling that killed 3 Nepali peacekeepers in Syria"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "16403ff4-7333-4255-a420-0d46fe40f96c",
+            "title": "0% on Indian textiles, leather: Big tariff cuts",
+            "keywords": [
+                "big",
+                "cut",
+                "deal",
+                "india",
+                "indian",
+                "leather",
+                "tariff",
+                "textil",
+                "trad"
+            ],
+            "entity_signature": "EU:IN:big tariff:cuts:diplomacy",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "0% on Indian textiles, leather: Big tariff cuts for India under trade deal with EU"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "b4dd9289-8565-4065-8a67-e4a1caff87ec",
+            "title": "Integration of direct instruction, review and",
+            "keywords": [
+                "classroom",
+                "direct",
+                "expert",
+                "inclusiv",
+                "instruc",
+                "integra",
+                "move",
+                "need",
+                "review",
+                "teach"
+            ],
+            "entity_signature": "india regional stakeholders:integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-16T23:30:54.720934+00:00",
+            "last_seen": "2026-12-16T23:30:54.720934+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
             ]
         },
         {
@@ -142,473 +1620,6 @@
                 "Hindustan Times",
                 "Reuters",
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "26ec120b-fa7d-4b4f-a8e8-43d4aefd9848",
-            "title": "US signs trade deals with Vietnam and India at G20",
-            "keywords": [
-                "deal",
-                "g20",
-                "india",
-                "sign",
-                "trad",
-                "vietnam"
-            ],
-            "entity_signature": "IN:US:VN:Donald:Donald Trump",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "US signs trade deals with Vietnam and India at G20",
-                "Sensex, Nifty flat after breakthrough in US-India trade negotiations",
-                "India-US trade deal: What do both sides gain from the $500bn pact?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia",
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "dd8ae8a9-e478-4b09-8857-42fdcefd24c8",
-            "title": "Manslaughter Charges Filed in New Zealand Coal",
-            "keywords": [
-                "charg",
-                "coal",
-                "fil",
-                "later",
-                "manslaughter",
-                "min",
-                "new",
-                "tragedi",
-                "zealand"
-            ],
-            "entity_signature": "NZ:crisis:filed:manslaughter charges",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-16T06:20:15.424886+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-                "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-                "New Zealand lays manslaughter charges over Pike River mine disaster"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Asia",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "3d93be65-8ca3-4cee-b11d-cf80cfce3dd5",
-            "title": "Israel's Eisenkot expected to meet Trump in",
-            "keywords": [
-                "eisenkot",
-                "expect",
-                "florida",
-                "israel",
-                "meet",
-                "official",
-                "say",
-                "trump"
-            ],
-            "entity_signature": "IL:Donald:Donald Trump:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-                "Israel's Eisenkot expected to meet Trump in Florida later this month"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "France 24",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "f6c68016-028c-4950-9eed-b2b05633ab93",
-            "title": "Israel's new cabinet approves inquiry into 7",
-            "keywords": [
-                "approv",
-                "attack",
-                "cabinet",
-                "inquiri",
-                "israel",
-                "new",
-                "october"
-            ],
-            "entity_signature": "IL:PS:attack:conflict:hamas",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T16:06:20.735138+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-                "Israel's new government approves inquiry into Oct. 7 attacks security failures"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Middle East",
-                "BBC News",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "e559d141-473a-42c0-8132-5f11748d45ec",
-            "title": "China earthquake kills 61 as rescuers search for",
-            "keywords": [
-                "china",
-                "earthquak",
-                "freez",
-                "kill",
-                "rescuer",
-                "search",
-                "survivor",
-                "weather"
-            ],
-            "entity_signature": "CN:61 as rescuers search:china:china earthquake",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-14T16:06:20.735138+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-                "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Asia",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "eb4e79ec-be1d-4679-b7d7-8fcf3dfa3d0b",
-            "title": "Rare Earth Shortages Raise the Stakes for Trump's",
-            "keywords": [
-                "earth",
-                "meet",
-                "rais",
-                "rar",
-                "shortag",
-                "stak",
-                "trump"
-            ],
-            "entity_signature": "CN:Donald:Donald Trump:china:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-14T01:14:18.236214+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Rare Earth Shortages Raise the Stakes for Trump's Meeting With Xi",
-                "What's at stake as Trump and Xi meet for the fourth time this year?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "dcf0a1e0-bc09-41f2-a450-5c70e9e6cd9a",
-            "title": "Morocco appoints first ambassador to Israel to",
-            "keywords": [
-                "ambassador",
-                "appoint",
-                "deepen",
-                "first",
-                "israel",
-                "morocco",
-                "tie"
-            ],
-            "entity_signature": "IL:ambassador:appoints first ambassador:collective_faction",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Morocco appoints first ambassador to Israel to deepen ties",
-                "Who is Zineb Bentahila, Morocco's first ambassador to Israel?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "Al Jazeera",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "125ed5df-9ab7-4c11-98a6-7d8119e404d1",
-            "title": "Israeli says military 'inadvertently' hit UN post",
-            "keywords": [
-                "hit",
-                "inadvertentli",
-                "israeli",
-                "kill",
-                "militari",
-                "peacekeeper",
-                "post",
-                "syria",
-                "two"
-            ],
-            "entity_signature": "IL:SY:collective_faction:conflict:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-                "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "c4efc8e9-96de-40a8-ad38-e8bfe88610f3",
-            "title": "Japan sentences remote ringleader of tokuryū",
-            "keywords": [
-                "crim",
-                "death",
-                "gang",
-                "japan",
-                "remot",
-                "ringleader",
-                "sentenc"
-            ],
-            "entity_signature": "JP:court:governance:japan",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-14T16:06:20.735138+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Japan sentences remote ringleader of tokuryū crime gang to death"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "8aa2ae2c-8ef2-4964-b135-6a193aefd1b0",
-            "title": "Houthi drone intercepted near Riyadh civilian",
-            "keywords": [
-                "civilian",
-                "coali",
-                "dron",
-                "houthi",
-                "intercept",
-                "led",
-                "near",
-                "riyadh",
-                "saudi",
-                "sit"
-            ],
-            "entity_signature": "IR:SA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T16:06:20.735138+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "7c8b0345-9e65-4344-adad-0e1ebbd9a0e2",
-            "title": "Trump to host new Israeli PM in Florida next week",
-            "keywords": [
-                "florida",
-                "host",
-                "israeli",
-                "new",
-                "trump"
-            ],
-            "entity_signature": "IL:Donald:Donald Trump:geopolitics:host",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-14T16:06:20.735138+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump to host new Israeli PM in Florida next week"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "eb7b3811-8a48-49a0-abb3-37367199b009",
-            "title": "From Perfume to Meth: How Traffickers Are Using",
-            "keywords": [
-                "ban",
-                "chemical",
-                "common",
-                "meth",
-                "perfum",
-                "trafficker",
-                "using"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:ban:health",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "28ff5b7f-1384-4330-80c5-20880e693bb9",
-            "title": "Unrest challenges Lebanese government's pledge to",
-            "keywords": [
-                "challeng",
-                "disarm",
-                "govern",
-                "hezbollah",
-                "lebanes",
-                "pledg",
-                "unrest"
-            ],
-            "entity_signature": "LB:collective_faction:disarm hezbollah:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T06:20:15.424886+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Middle East",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "b2997a0c-385b-4367-8679-f99cfa0f0eb5",
-            "title": "Food, toilet paper and cash: New Zealanders",
-            "keywords": [
-                "advis",
-                "amid",
-                "attack",
-                "cash",
-                "cyber",
-                "essential",
-                "food",
-                "new",
-                "paper",
-                "stockpil"
-            ],
-            "entity_signature": "NZ:attacks:economy:new zealand",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-16T06:20:15.424886+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c4617ed0-cc32-416b-b4f8-cb486196b789",
-            "title": "AfD premier plans office to organise",
-            "keywords": [
-                "afd",
-                "eastern",
-                "german",
-                "offic",
-                "organis",
-                "plan",
-                "premier",
-                "remigra",
-                "stat"
-            ],
-            "entity_signature": "DE:afd premier plans office to organise 'remigration' from eastern german state:civilians & impacted communities:civilians & impacted communities (migrant)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T06:20:15.424886+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "AfD premier plans office to organise 'remigration' from eastern German state"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
             ]
         },
         {
@@ -698,37 +1709,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "ac21fd84-6d47-442d-b5d4-8b4063f1acd1",
-            "title": "UK diplomats call for release of UN report on",
-            "keywords": [
-                "call",
-                "civil",
-                "diplomat",
-                "releas",
-                "report",
-                "rol",
-                "sudan",
-                "uae",
-                "war"
-            ],
-            "entity_signature": "UK:collective_faction:conflict:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK diplomats call for release of UN report on UAE's role in Sudan civil war"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -824,66 +1804,6 @@
             ]
         },
         {
-            "arc_id": "1e7dafff-abdf-4f3b-a5fb-a81c36d70471",
-            "title": "\"Our media are under attack, especially when our",
-            "keywords": [
-                "attack",
-                "brand",
-                "especialli",
-                "fak",
-                "identiti",
-                "impersonat",
-                "media"
-            ],
-            "entity_signature": ", especially:attack:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "\"Our media are under attack, especially when our brands are impersonated by fake identities\""
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "ff5c2bff-807f-429e-a646-41c4ff4be28c",
-            "title": "Anger after French far-right party says it will",
-            "keywords": [
-                "anger",
-                "attend",
-                "far",
-                "french",
-                "holocaust",
-                "parti",
-                "right",
-                "survivor",
-                "tribut"
-            ],
-            "entity_signature": "FR:anger after french far-right party says it will attend tribute to holocaust survivor:civilians & impacted communities:civilians & impacted communities (survivor)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Anger after French far-right party says it will attend tribute to Holocaust survivor"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "a9d84adc-cbfa-441b-9ffe-2700f9d2c3a9",
             "title": "Jailing of former People's party minister puts",
             "keywords": [
@@ -946,66 +1866,6 @@
             ]
         },
         {
-            "arc_id": "5f10de03-8b6b-484e-b844-41fa0b15ee94",
-            "title": "Israel's Eisenkot vows crackdown on 'racist'",
-            "keywords": [
-                "anti",
-                "arab",
-                "crackdown",
-                "eisenkot",
-                "israel",
-                "racist",
-                "riot",
-                "violenc"
-            ],
-            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:crackdown:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel's Eisenkot vows crackdown on 'racist' violence after anti-Arab riots"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "d030ba32-6de5-416d-96fa-c4065fd821db",
-            "title": "Israel PM condemns 'racist' attacks on Arabs at",
-            "keywords": [
-                "anti",
-                "arab",
-                "attack",
-                "condemn",
-                "govern",
-                "israel",
-                "protest",
-                "racist"
-            ],
-            "entity_signature": "IL:arabs:attacks:civic activists / protesters",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel PM condemns 'racist' attacks on Arabs at anti-government protest"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
             "arc_id": "d449a104-ed2d-484d-93fe-a750bfc8c6b9",
             "title": "US states seek moratorium on AI development",
             "keywords": [
@@ -1060,36 +1920,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "BBC US"
-            ]
-        },
-        {
-            "arc_id": "f8cca5eb-d50f-41d9-9e62-16aaa8ebea7b",
-            "title": "Google Agrees to Pay $1 Billion and Let Students",
-            "keywords": [
-                "agre",
-                "billion",
-                "googl",
-                "onlin",
-                "pay",
-                "search",
-                "student",
-                "without"
-            ],
-            "entity_signature": "agrees:commission:economics",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I."
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
             ]
         },
         {
@@ -1274,36 +2104,6 @@
             ]
         },
         {
-            "arc_id": "2a52cba7-55c1-4bc0-aba3-ad7a76878a7f",
-            "title": "'A historic turning point' in India-EU relations",
-            "keywords": [
-                "fta",
-                "historic",
-                "india",
-                "modi",
-                "point",
-                "rela",
-                "sign",
-                "turn"
-            ],
-            "entity_signature": "EU:IN:Modi:Narendra:economics",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'A historic turning point' in India-EU relations, says Modi as FTA is signed"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
             "arc_id": "9f59140f-d95f-4aea-b212-1d3d4c5d3b34",
             "title": "From boxing ring to Bishnoi gang: How Ritik Boxer",
             "keywords": [
@@ -1333,38 +2133,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "924b1284-a322-4c21-90c1-a0b7dbaebd89",
-            "title": "Infosys tightens work-from-office rules, raises",
-            "keywords": [
-                "daili",
-                "infosi",
-                "januari",
-                "minimum",
-                "offic",
-                "rais",
-                "rul",
-                "six",
-                "tighten",
-                "work"
-            ],
-            "entity_signature": ", raises minimum daily hours:india regional stakeholders:infosys tightens work-from-office",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-16T17:28:19.238019+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Infosys tightens work-from-office rules, raises minimum daily hours to six from January 1"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
             ]
         },
         {
@@ -2345,751 +3113,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "e302f7ac-fd15-4609-8706-3819121111f8",
-            "title": "A schoolboy killed a girl, then was acquitted on",
-            "keywords": [
-                "acquitt",
-                "girl",
-                "ground",
-                "insan",
-                "kill",
-                "mum",
-                "now",
-                "schoolboy",
-                "suing"
-            ],
-            "entity_signature": "MY:girl, then was acquitted:impacted_community:killed",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "032766a0-2007-49ec-9f5b-72514da92bb0",
-            "title": "Hong Kong ends Dubai's streak to win 'world's",
-            "keywords": [
-                "airport",
-                "award",
-                "dubai",
-                "end",
-                "hong",
-                "kong",
-                "lead",
-                "streak",
-                "travel",
-                "win"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:hong kong ends dubai's streak:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hong Kong ends Dubai's streak to win 'world's leading airport' in 2026 travel awards"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "97cef99c-db8f-402c-91b1-d4047ceddb1f",
-            "title": "Ex-teacher cleared of indecent assault sues",
-            "keywords": [
-                "assault",
-                "clear",
-                "indecent",
-                "sack",
-                "school",
-                "sue",
-                "teacher"
-            ],
-            "entity_signature": "US:conflict:ex-teacher cleared of indecent assault:school",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ex-teacher cleared of indecent assault sues school for HK$312,000 over sacking"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "8c84fba1-29d4-4a87-b17f-00e9992ede35",
-            "title": "Japan crime boss sentenced to death for directing",
-            "keywords": [
-                "boss",
-                "crim",
-                "death",
-                "detain",
-                "direct",
-                "japan",
-                "luffi",
-                "robberi",
-                "sentenc"
-            ],
-            "entity_signature": "JP:PH:death:japan:japan crime boss",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Japan crime boss sentenced to death for directing 'Luffy' robberies while detained"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "9b771786-6060-4821-97b4-ee7ddeeb16f6",
-            "title": "Satellite images reveal scale of Serbia blast",
-            "keywords": [
-                "blast",
-                "damag",
-                "imag",
-                "reveal",
-                "satellit",
-                "scal",
-                "serbia"
-            ],
-            "entity_signature": "RS:reveal:rs:satellite images",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Satellite images reveal scale of Serbia blast damage"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "4fb48d08-3f87-411e-8f16-1f1dac3d0e7a",
-            "title": "Burnham's Russia comment sounded like 'walking",
-            "keywords": [
-                "back",
-                "badenoch",
-                "burnham",
-                "com",
-                "lik",
-                "politic",
-                "russia",
-                "sound",
-                "strategi",
-                "walk"
-            ],
-            "entity_signature": "CN:RU:UK:Jinping:Xi Jinping",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Burnham's Russia comment sounded like 'walking back of strategy', claims Badenoch – UK politics live"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "00bce790-7ad1-4237-b6a7-b1a9deeb028e",
-            "title": "First major redesign of euro banknotes revealed",
-            "keywords": [
-                "banknot",
-                "euro",
-                "first",
-                "major",
-                "redesign",
-                "reveal"
-            ],
-            "entity_signature": "EU:economics:eu:european union",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "First major redesign of euro banknotes revealed"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "208a6060-f2ed-4508-8afe-7c8523e89514",
-            "title": "'We've lived the same stories,' Gisèle Pelicot",
-            "keywords": [
-                "first",
-                "joann",
-                "liv",
-                "meet",
-                "pelicot",
-                "stori",
-                "young"
-            ],
-            "entity_signature": "FR:fr:france:france sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "0d283a0f-aece-4b0a-8f9d-dda7036c7ffa",
-            "title": "Staff at aviation body Iata seek inquiry into",
-            "keywords": [
-                "alleg",
-                "avia",
-                "bodi",
-                "bulli",
-                "condi",
-                "iata",
-                "inquiri",
-                "poor",
-                "seek",
-                "work"
-            ],
-            "entity_signature": "economics:economy:europe regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "8375f0f6-88c5-4a81-8a9d-f7d9ca891979",
-            "title": "Some UK defence capabilities will soon be at",
-            "keywords": [
-                "capabiliti",
-                "chief",
-                "defenc",
-                "lowest",
-                "militari",
-                "point",
-                "soon"
-            ],
-            "entity_signature": "UK:collective_faction:geopolitics:military",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Some UK defence capabilities will soon be at lowest point, military chief warns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "2ecfa726-7243-4227-9ce0-105cedb14787",
-            "title": "Tunisia's court upholds life sentence for Rached",
-            "keywords": [
-                "court",
-                "ghannouchi",
-                "lif",
-                "rach",
-                "sentenc",
-                "tunisia",
-                "uphold"
-            ],
-            "entity_signature": "collective_faction:court:governance",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Tunisia's court upholds life sentence for Rached Ghannouchi"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "b977f8d4-3f8c-4aeb-a30e-5fb06a44aadd",
-            "title": "Is the EU able to survive Europe's rising",
-            "keywords": [
-                "abl",
-                "europ",
-                "far",
-                "right",
-                "ris",
-                "surviv",
-                "tid"
-            ],
-            "entity_signature": "EU:eu:europe's rising far-right tide?:european union",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Is the EU able to survive Europe's rising far-right tide?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "752dc8d5-e1b0-4e23-be66-e2bf73afb965",
-            "title": "G20 begins with notable absences. And, teen to be",
-            "keywords": [
-                "absenc",
-                "adult",
-                "begin",
-                "charg",
-                "g20",
-                "kill",
-                "liang",
-                "notabl",
-                "teen"
-            ],
-            "entity_signature": "ZA:Cyril:Cyril Ramaphosa:conflict:diplomacy",
-            "category": "National",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "G20 begins with notable absences. And, teen to be charged as adult in Liang killing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "5db72e24-44ba-43ff-b854-a94b17cfb1ff",
-            "title": "UK's CMA orders WhatsApp to allow other AI agents",
-            "keywords": [
-                "agent",
-                "ai",
-                "allow",
-                "block",
-                "cma",
-                "instinct",
-                "order",
-                "whatsapp"
-            ],
-            "entity_signature": "UK:blocked:instinct:justice",
-            "category": "Tech",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "178127e5-2000-4cc1-8831-eca9227cbeed",
-            "title": "Airport Strikes in Europe: What to Know About",
-            "keywords": [
-                "airport",
-                "cancella",
-                "delay",
-                "europ",
-                "know",
-                "potential",
-                "strik"
-            ],
-            "entity_signature": "BE:ES:EU:airport:be",
-            "category": "Business",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "a4532c9c-38fe-4ed1-b76d-47e9877d2179",
-            "title": "Claude now lets you create widgets on iOS and",
-            "keywords": [
-                "android",
-                "claud",
-                "creat",
-                "ios",
-                "let",
-                "now",
-                "widget"
-            ],
-            "entity_signature": "claude lets you:create:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Claude now lets you create widgets on iOS and Android"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "30c6ba09-20a7-4642-8cd2-cf0c0edce1fa",
-            "title": "Small Factories Struggle to Meet Defense",
-            "keywords": [
-                "cyber",
-                "defens",
-                "depart",
-                "factori",
-                "meet",
-                "small",
-                "standard",
-                "struggl"
-            ],
-            "entity_signature": "defense department cyber standards:geopolitics:meet",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Small Factories Struggle to Meet Defense Department Cyber Standards"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "11d65307-8e7d-43d8-88bf-6d77bb3ce544",
-            "title": "Neuralwatt says it can double inference capacity",
-            "keywords": [
-                "capac",
-                "doubl",
-                "inferenc",
-                "neuralwatt",
-                "new",
-                "plant",
-                "power",
-                "without"
-            ],
-            "entity_signature": "neuralwatt says it can double inference capacity without new power plants:north america regional stakeholders:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Neuralwatt says it can double inference capacity without new power plants — here's how"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "5c3d2d10-5c31-4c77-b3cc-1c64c522d58e",
-            "title": "Media Is Tech and Tech Is Media. Whether That's",
-            "keywords": [
-                "good",
-                "media",
-                "open",
-                "ques",
-                "tech",
-                "whether"
-            ],
-            "entity_signature": "media is tech and tech is media. whether that's good for you is an:north america regional stakeholders:open",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Media Is Tech and Tech Is Media. Whether That's Good for You Is an Open Question."
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "d4fef0c0-a09e-48b2-8fab-9e9e209c1715",
-            "title": "Fujifilm issues warning as vibe-coded firmware",
-            "keywords": [
-                "cod",
-                "firmwar",
-                "fujifilm",
-                "goe",
-                "issu",
-                "vib",
-                "viral",
-                "warn"
-            ],
-            "entity_signature": "as vibe-coded firmware goes viral:fujifilm issues:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Fujifilm issues warning as vibe-coded firmware goes viral"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "7386ddf9-7f3c-41b3-9589-de4cbb892fd8",
-            "title": "Shine Fusion raises over $300M for its unorthodox",
-            "keywords": [
-                "300m",
-                "fusion",
-                "path",
-                "power",
-                "rais",
-                "shin",
-                "unorthodox"
-            ],
-            "entity_signature": "$300m:north america regional stakeholders:raises",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Shine Fusion raises over $300M for its unorthodox path to fusion power"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "342d4f6b-44a0-41d0-ae76-85696940a37d",
-            "title": "State AGs sue to block federal rule governing",
-            "keywords": [
-                "ags",
-                "bett",
-                "block",
-                "federal",
-                "govern",
-                "market",
-                "predic",
-                "rul",
-                "sport",
-                "stat"
-            ],
-            "entity_signature": "block federal rule governing sports betting:general:military command / armed forces",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "State AGs sue to block federal rule governing sports betting on prediction markets"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "1062ca76-8196-4931-b8c6-d74b3541af90",
-            "title": "Oracle said it immediately sold Microsoft's",
-            "keywords": [
-                "abandon",
-                "gpu",
-                "immediateli",
-                "microsoft",
-                "oracl",
-                "sold"
-            ],
-            "entity_signature": "microsoft:microsoft's abandoned gpus:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Oracle said it immediately sold Microsoft's abandoned GPUs"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "853af8da-443e-4d1e-a74b-20619bb4efdf",
-            "title": "Kodiak launches daily driverless freight runs in",
-            "keywords": [
-                "daili",
-                "driverless",
-                "freight",
-                "kodiak",
-                "launch",
-                "run",
-                "texa"
-            ],
-            "entity_signature": "daily driverless freight runs:kodiak:launches",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Kodiak launches daily driverless freight runs in Texas"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "aeca667a-8d45-4769-b30a-feedf08f1b75",
-            "title": "Oracle thumbs its nose at AI bears, says it's",
-            "keywords": [
-                "ai",
-                "bear",
-                "build",
-                "fulli",
-                "fund",
-                "nos",
-                "oracl",
-                "thumb"
-            ],
-            "entity_signature": "-out:build:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-15T12:55:12.919559+00:00",
-            "last_seen": "2026-12-15T12:55:12.919559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build-out"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
             ]
         }
     ],
