@@ -1,6 +1,1542 @@
 {
-    "last_updated": "2026-12-19T06:53:09.751403+00:00",
+    "last_updated": "2026-12-19T12:57:54.804948+00:00",
     "arcs": [
+        {
+            "arc_id": "80200ad8-6c2b-42ce-93b2-028ad972ec7d",
+            "title": "Ukraine strikes Russian bridge to Crimea",
+            "keywords": [
+                "bridg",
+                "crimea",
+                "install",
+                "moscow",
+                "official",
+                "russian",
+                "strik",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:collective_faction:moscow-installed official:official",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+                "Ukraine attacks Russia's bridge to Crimea, Moscow-installed official says",
+                "Ukraine strikes Russian bridge to Crimea, Russia says",
+                "Ukraine strikes Russia's bridge to Crimea, Moscow-installed official says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.8999999999999999,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "125ed5df-9ab7-4c11-98a6-7d8119e404d1",
+            "title": "Israeli says military 'inadvertently' hit UN post",
+            "keywords": [
+                "hit",
+                "inadvertentli",
+                "israeli",
+                "kill",
+                "militari",
+                "peacekeeper",
+                "post",
+                "syria",
+                "two"
+            ],
+            "entity_signature": "IL:SY:collective_faction:conflict:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+                "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+                "Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+                "Nepal, Syria want 'accountability' after Israeli strike killed peacekeepers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "4a39642a-9a34-4c95-b765-7fd6cd1e7c2a",
+            "title": "Egypt signs agreement with Board of Peace, Gaza",
+            "keywords": [
+                "agree",
+                "board",
+                "bodi",
+                "egypt",
+                "gaza",
+                "peac",
+                "polic",
+                "sign",
+                "train"
+            ],
+            "entity_signature": "EG:PS:agreement:body for police:collective_faction",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-18T00:54:17.950454+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Egypt signs agreement with Board of Peace, Gaza body for police training",
+                "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
+                "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Middle East",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5f10de03-8b6b-484e-b844-41fa0b15ee94",
+            "title": "Israel's Eisenkot vows crackdown on 'racist'",
+            "keywords": [
+                "anti",
+                "arab",
+                "crackdown",
+                "eisenkot",
+                "israel",
+                "racist",
+                "riot",
+                "violenc"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:crackdown:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Israel's Eisenkot vows crackdown on 'racist' violence after anti-Arab riots",
+                "Netanyahu calls for end to anti-Arab violence while urging mass protests"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "9770753d-6a90-4180-996d-6a96137194f7",
+            "title": "German states back commission to assess possible",
+            "keywords": [
+                "afd",
+                "assess",
+                "back",
+                "ban",
+                "commission",
+                "german",
+                "possibl"
+            ],
+            "entity_signature": "DE:back:collective_faction:commission",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "German states back commission to assess possible AfD ban",
+                "German states back commission to assess possible ban on far-right AfD"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "411fbbca-e8d7-4bb1-bf37-6ed8ebe675a2",
+            "title": "Trump says a meeting with North Korean leader",
+            "keywords": [
+                "arrang",
+                "korean",
+                "leader",
+                "meet",
+                "north",
+                "trump"
+            ],
+            "entity_signature": "KP:Donald:Donald Trump:kp:leader",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-19T01:30:09.834407+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Trump says a meeting with North Korean leader will be arranged next year",
+                "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "28ff5b7f-1384-4330-80c5-20880e693bb9",
+            "title": "Unrest challenges Lebanese government's pledge to",
+            "keywords": [
+                "challeng",
+                "disarm",
+                "govern",
+                "hezbollah",
+                "lebanes",
+                "pledg",
+                "unrest"
+            ],
+            "entity_signature": "LB:collective_faction:disarm hezbollah:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-16T06:20:15.424886+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Middle East",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "ac21fd84-6d47-442d-b5d4-8b4063f1acd1",
+            "title": "UK diplomats call for release of UN report on",
+            "keywords": [
+                "call",
+                "civil",
+                "diplomat",
+                "releas",
+                "report",
+                "rol",
+                "sudan",
+                "uae",
+                "war"
+            ],
+            "entity_signature": "UK:collective_faction:conflict:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-16T17:28:19.238019+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK diplomats call for release of UN report on UAE's role in Sudan civil war"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "a4f1e156-3764-4d2b-96ee-cb8db3732a7d",
+            "title": "Seven missing after fire breaks out on",
+            "keywords": [
+                "break",
+                "coast",
+                "djibouti",
+                "fir",
+                "link",
+                "miss",
+                "saudi",
+                "seven",
+                "tanker"
+            ],
+            "entity_signature": "SA:UK:breaks out:fire:sa",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-17T11:28:03.712852+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "7757c96d-7e8a-410c-89a1-f4072f361fa0",
+            "title": "Israel's new government condemned for advancing",
+            "keywords": [
+                "advanc",
+                "condemn",
+                "govern",
+                "hom",
+                "israel",
+                "new",
+                "plan",
+                "settler"
+            ],
+            "entity_signature": "IL:PS:advancing:diplomacy:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-17T17:17:58.806832+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's new government condemned for advancing plans for 3,000 settler homes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "7638b74d-2505-4bc6-a64c-3cc700ccf2c3",
+            "title": "Sensex falls 300 points, Nifty goes below 25,600",
+            "keywords": [
+                "ai",
+                "amid",
+                "crud",
+                "fall",
+                "goe",
+                "interest",
+                "nifti",
+                "point",
+                "pric",
+                "renew"
+            ],
+            "entity_signature": "economics:economy:india regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-18T06:17:02.798165+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sensex falls 300 points, Nifty goes below 25,600 amid renewed interest in AI stocks, rising crude prices"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "1785b19a-d621-4c5e-be8e-707abbd2ab8f",
+            "title": "Sara Duterte: Ex-Philippines vice-president says",
+            "keywords": [
+                "accept",
+                "convic",
+                "dutert",
+                "impeach",
+                "philippin",
+                "president",
+                "sara",
+                "vic"
+            ],
+            "entity_signature": "PH:ph:philippines:sara duterte",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "74cf1977-8cca-4f44-af57-f02bafe19ebc",
+            "title": "Japan lifts interest rate again, ending the year",
+            "keywords": [
+                "end",
+                "hik",
+                "interest",
+                "japan",
+                "lift",
+                "rat",
+                "sinc"
+            ],
+            "entity_signature": "JP:economics:economy:hikes",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan lifts interest rate again, ending the year with most hikes since 1989"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "c370c488-c7d6-4957-ae9b-f907436d3d40",
+            "title": "RFK Jr said a tragedy in Samoa created a 'natural",
+            "keywords": [
+                "creat",
+                "experi",
+                "exploit",
+                "natural",
+                "rfk",
+                "samoa",
+                "tragedi",
+                "tri"
+            ],
+            "entity_signature": "'natural experiment', then tried:asia-pacific regional stakeholders:congress",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "RFK Jr said a tragedy in Samoa created a 'natural experiment', then tried to exploit it"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e078d222-98b8-4697-9cff-534080ce97f2",
+            "title": "Japan announces record defence spending as it",
+            "keywords": [
+                "citizen",
+                "conflict",
+                "defenc",
+                "japan",
+                "prepar",
+                "record",
+                "spend"
+            ],
+            "entity_signature": "CN:JP:TW:announces:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Japan announces record defence spending as it tells citizens to prepare for conflict"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "17c9fcce-a471-4e38-96d4-d6e9dbcf3d97",
+            "title": "Ukraine attacks Kerch rail bridge linking annexed",
+            "keywords": [
+                "annex",
+                "attack",
+                "bridg",
+                "crimea",
+                "kerch",
+                "link",
+                "rail",
+                "russia",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:attacks:kerch rail bridge linking annexed crimea:ru",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.8999999999999999,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "bc483d4f-9815-4440-93c5-251d09709d47",
+            "title": "Nightly Clashes in Lebanon Test Whether Hezbollah",
+            "keywords": [
+                "call",
+                "clash",
+                "hezbollah",
+                "lebanon",
+                "nightli",
+                "shot",
+                "still",
+                "test",
+                "whether"
+            ],
+            "entity_signature": "LB:collective_faction:hezbollah:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "c8643475-3d35-410c-8b3b-d05822814ea5",
+            "title": "Firefighters in Chile Started a Deadly Fire",
+            "keywords": [
+                "ask",
+                "chil",
+                "deadli",
+                "fir",
+                "firefighter",
+                "polic",
+                "start",
+                "still"
+            ],
+            "entity_signature": "CL:. police still ask why.:chile:cl",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why."
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "d059739c-ace8-4104-b8d5-da14af92b43e",
+            "title": "Mercedes-Benz cuts prices of imported cars in",
+            "keywords": [
+                "agre",
+                "benz",
+                "car",
+                "cut",
+                "fta",
+                "import",
+                "india",
+                "less",
+                "merc",
+                "pric"
+            ],
+            "entity_signature": "IN:cuts:economics:economy",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Mercedes-Benz cuts prices of imported cars in India, but less than what's agreed in FTA"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "45e58bc8-3930-4178-8a3b-344f58ec143c",
+            "title": "German states appoint working group to examine",
+            "keywords": [
+                "afd",
+                "appoint",
+                "ban",
+                "examin",
+                "german",
+                "group",
+                "possibl",
+                "work"
+            ],
+            "entity_signature": "DE:ban:de:election",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T18:16:15.336844+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "German states appoint working group to examine possible AfD ban"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "6b70a77f-85b7-4653-aedb-c44d350be17a",
+            "title": "\"Music heals, explosions kill\": Raving in a",
+            "keywords": [
+                "explosion",
+                "heal",
+                "kill",
+                "music",
+                "rav",
+                "warzon"
+            ],
+            "entity_signature": "UA:civilians:civilians & impacted communities:civilians & impacted communities (civilians)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T18:16:15.336844+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "\"Music heals, explosions kill\": Raving in a warzone"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "3e1db698-235f-4292-9184-31071426c68a",
+            "title": "Congress passes long-awaited farm bill, with",
+            "keywords": [
+                "await",
+                "bill",
+                "congress",
+                "cut",
+                "delay",
+                "farm",
+                "federal",
+                "long",
+                "pass",
+                "snap"
+            ],
+            "entity_signature": "collective_faction:congress:governance",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-18T18:16:15.336844+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "8cdc11da-bf59-4729-985d-e01e5a292d45",
+            "title": "The UK's House of Lords Survived Centuries. Is",
+            "keywords": [
+                "centuri",
+                "end",
+                "hous",
+                "lord",
+                "surviv"
+            ],
+            "entity_signature": "UK:centuries. is this how it ends?:survived:syntactic_subject",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T18:16:15.336844+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The UK's House of Lords Survived Centuries. Is This How It Ends?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "44e1f40d-7762-4f2e-9b39-423fc2f0b735",
+            "title": "Govt to summon Meta over WhatsApp restrictions on",
+            "keywords": [
+                "ai",
+                "amid",
+                "assistant",
+                "govt",
+                "launch",
+                "meta",
+                "mus",
+                "restric",
+                "rival",
+                "summon"
+            ],
+            "entity_signature": "govt to summon meta over whatsapp restrictions on rival ai assistants amid muse:india regional stakeholders:launch",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-18T18:16:15.336844+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Govt to summon Meta over WhatsApp restrictions on rival AI assistants amid Muse launch"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "7932442d-f86e-492c-97b3-eb055cc5368f",
+            "title": "Equatorial Guinea could send man deported by US",
+            "keywords": [
+                "back",
+                "deport",
+                "equatorial",
+                "eritrea",
+                "guinea",
+                "man",
+                "send"
+            ],
+            "entity_signature": "US:equatorial guinea could send man deported by us back to eritrea, un:sovereign_stakeholder:un",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-18T22:17:35.710621+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "659ba07c-fa0a-4a44-8da2-fa845eead675",
+            "title": "Married at First Sight UK cast members urge Ofcom",
+            "keywords": [
+                "cast",
+                "first",
+                "investigat",
+                "marri",
+                "member",
+                "ofcom",
+                "show",
+                "sight",
+                "urg"
+            ],
+            "entity_signature": "UK:married at first sight uk cast members:ofcom:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T01:30:09.834407+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Married at First Sight UK cast members urge Ofcom to investigate show"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "6b2babdb-de37-4630-9497-2edb1e7b4ab2",
+            "title": "EFF calls on Google to let everyone turn off AI",
+            "keywords": [
+                "ai",
+                "call",
+                "eff",
+                "everyon",
+                "extension",
+                "googl",
+                "launch",
+                "remov",
+                "search",
+                "turn"
+            ],
+            "entity_signature": "ai-removing extension:eff calls on google to let everyone turn off ai in search,:google",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T01:30:09.834407+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "01197f60-929a-43f9-beb3-7024a594aa3e",
+            "title": "US Senate will probe how Trump took US to war in",
+            "keywords": [
+                "iran",
+                "lawmaker",
+                "prob",
+                "senat",
+                "senior",
+                "took",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "IR:US:Donald:Donald Trump:conflict",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "9f888de6-336c-494c-9d10-c5757dffebe5",
+            "title": "Fire at Safran's aerospace plant in eastern",
+            "keywords": [
+                "aerospac",
+                "authoriti",
+                "control",
+                "eastern",
+                "fir",
+                "franc",
+                "plant",
+                "safran",
+                "say"
+            ],
+            "entity_signature": "FR:fire:fr:france",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Fire at Safran's aerospace plant in eastern France is under control, authorities say"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "1c34fb3a-1f91-43d8-bb0b-4742c92b692c",
+            "title": "Rio beaches zero-tolerance operation 'targeting",
+            "keywords": [
+                "beach",
+                "black",
+                "opera",
+                "peopl",
+                "poor",
+                "rio",
+                "target",
+                "toleranc",
+                "zero"
+            ],
+            "entity_signature": "BR:activists:black and poor people:br",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Rio beaches zero-tolerance operation 'targeting Black and poor people'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ef93eeca-734c-4273-9bdc-944d1b6adb0a",
+            "title": "India watchdog proposes social media curbs, not",
+            "keywords": [
+                "ban",
+                "children",
+                "curb",
+                "india",
+                "media",
+                "propos",
+                "social",
+                "watchdog"
+            ],
+            "entity_signature": "IN:,:ban:children",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "India watchdog proposes social media curbs, not ban, for children"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "b2a5f184-f461-460d-893b-2352daf1abcd",
+            "title": "China could lose the lead in humanoid robot race",
+            "keywords": [
+                "china",
+                "expert",
+                "humanoid",
+                "industri",
+                "lead",
+                "los",
+                "rac",
+                "robot",
+                "warn"
+            ],
+            "entity_signature": "CN:US:china:china could:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China could lose the lead in humanoid robot race against US, industry experts warn"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "d990463d-c01f-4b4b-94e4-ca608d27131c",
+            "title": "'Non-profit' Asean-linked trade centre in Hong",
+            "keywords": [
+                "annual",
+                "asean",
+                "centr",
+                "fee",
+                "hong",
+                "kong",
+                "link",
+                "million",
+                "non",
+                "plan"
+            ],
+            "entity_signature": "ASEAN:CN:US:asean:asean sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Non-profit' Asean-linked trade centre in Hong Kong plans HK$1 million annual fee"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "08bbbcd2-8487-4c06-addb-54efc4f334d5",
+            "title": "Will Russia attack Europe? Spy agencies on what",
+            "keywords": [
+                "agenci",
+                "attack",
+                "europ",
+                "happen",
+                "russia",
+                "spy"
+            ],
+            "entity_signature": "EU:RU:Putin:Vladimir:attack",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Will Russia attack Europe? Spy agencies on what could happen next"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c46479b3-adb2-4337-98c7-3d07048ea2d3",
+            "title": "'You have to keep dancing': In Ukraine, raving in",
+            "keywords": [
+                "danc",
+                "fac",
+                "keep",
+                "rav",
+                "ukrain",
+                "war"
+            ],
+            "entity_signature": "RU:UA:conflict:face:geopolitics",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'You have to keep dancing': In Ukraine, raving in the face of war"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "6c526ad8-c2f2-4f57-9244-7d731bae601e",
+            "title": "United Nations Security Council backs phased",
+            "keywords": [
+                "back",
+                "council",
+                "exit",
+                "lebanon",
+                "nation",
+                "phas",
+                "secur",
+                "unifil",
+                "unit"
+            ],
+            "entity_signature": "FR:LB:US:backs:diplomatic envoys",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "United Nations Security Council backs phased UNIFIL exit from Lebanon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "73b269f3-eff0-4d4d-9650-7ac1d729e7ec",
+            "title": "Senior Iranian scholar says Iraq's PM has 'no",
+            "keywords": [
+                "iranian",
+                "iraq",
+                "legitimaci",
+                "obey",
+                "scholar",
+                "senior"
+            ],
+            "entity_signature": "IR:US:election:ir:iran",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Senior Iranian scholar says Iraq's PM has 'no legitimacy', is 'obeying' US"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "cf1f7e66-84d0-4f61-b385-c61cd78db832",
+            "title": "Mourinho rules out Endrick exit from Real Madrid",
+            "keywords": [
+                "amid",
+                "concern",
+                "endrick",
+                "exit",
+                "gam",
+                "madrid",
+                "mourinho",
+                "real",
+                "rul"
+            ],
+            "entity_signature": "BR:ES:br:brazil:es",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Mourinho rules out Endrick exit from Real Madrid amid game time concerns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "b4d7e296-c9f5-4d8c-8e76-985ccce4fe70",
+            "title": "'Dunesday' Brings Marvel and Dune Fans to",
+            "keywords": [
+                "bring",
+                "dun",
+                "dunesday",
+                "fan",
+                "marvel",
+                "screen",
+                "sold"
+            ],
+            "entity_signature": "-out screenings:dunesday' brings marvel and dune fans:north america regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "56d21723-b318-4752-b8f6-4327407d76db",
+            "title": "These widows lost nearly everything. They want to",
+            "keywords": [
+                "ensur",
+                "everyth",
+                "happen",
+                "lost",
+                "nearli",
+                "never",
+                "other",
+                "want",
+                "widow"
+            ],
+            "entity_signature": "KE:election:ke:kenya",
+            "category": "National",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "These widows lost nearly everything. They want to ensure that never happens to others"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "17d4fcb5-9600-4a6e-8ed9-917250b74d83",
+            "title": "Former employees say OpenAI and Anthropic",
+            "keywords": [
+                "anthropic",
+                "employe",
+                "former",
+                "openai",
+                "prioritiz",
+                "safeti",
+                "say",
+                "winn"
+            ],
+            "entity_signature": "anthropic:former employees say openai and anthropic prioritized:north america regional stakeholders",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Former employees say OpenAI and Anthropic prioritized winning over safety"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "fb6b09dd-4983-4f11-b14c-508952f53b0a",
+            "title": "Victoria's Secret Is Moving Forward by Looking",
+            "keywords": [
+                "back",
+                "buy",
+                "forward",
+                "look",
+                "mov",
+                "secret",
+                "shopper",
+                "victoria"
+            ],
+            "entity_signature": ". are shoppers buying it?:back:north america regional stakeholders",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Victoria's Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "551ee5e1-f2ac-4156-aa8e-75195b4e723c",
+            "title": "ED's money laundering probe leads to discovery of",
+            "keywords": [
+                "adulterat",
+                "ancillari",
+                "discoveri",
+                "food",
+                "ghee",
+                "launder",
+                "lead",
+                "money",
+                "oil",
+                "palmolein"
+            ],
+            "entity_signature": "ed's money laundering:india regional stakeholders:justice",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "ED's money laundering probe leads to discovery of food ancillary units adulterating ghee with palmolein oil"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "b8f02012-e22e-454c-ab84-712b705b6e9f",
+            "title": "ASI digitises Tirumala temple inscriptions, says",
+            "keywords": [
+                "asi",
+                "devote",
+                "digitis",
+                "histori",
+                "inscrip",
+                "know",
+                "must",
+                "templ",
+                "tirumala"
+            ],
+            "entity_signature": "asi digitises tirumala temple inscriptions, says devotees must know its history:india regional stakeholders:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "ASI digitises Tirumala temple inscriptions, says devotees must know its history"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "81c1a87c-194a-4289-a786-6f46208cc761",
+            "title": "'Avengers may return, but these things won't': PM",
+            "keywords": [
+                "aim",
+                "avenger",
+                "marvel",
+                "may",
+                "modi",
+                "naxalism",
+                "post",
+                "return",
+                "tak",
+                "terrorism"
+            ],
+            "entity_signature": "Modi:Narendra:avengers may return, but these things:india regional stakeholders:leader",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Avengers may return, but these things won't': PM Modi's Marvel-themed post takes aim at naxalism, terrorism"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "52359dc9-dc4c-4e2c-9fa8-24882ff42642",
+            "title": "Priyanka Gandhi Vadra terms probe against Sonia",
+            "keywords": [
+                "completeli",
+                "gandhi",
+                "political",
+                "priyanka",
+                "prob",
+                "sonia",
+                "term",
+                "vadra"
+            ],
+            "entity_signature": "congress:india regional stakeholders:justice",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Priyanka Gandhi Vadra terms probe against Sonia Gandhi 'completely political'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "6a111311-6b1c-4e4c-a926-b6671f596184",
+            "title": "Lok Sabha secretariat warns MPs against protests",
+            "keywords": [
+                "insid",
+                "lok",
+                "mps",
+                "parlia",
+                "premis",
+                "protest",
+                "sabha",
+                "secretariat"
+            ],
+            "entity_signature": "collective_faction:conflict:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Lok Sabha secretariat warns MPs against protests inside Parliament premises"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "5d473eac-795f-469d-bf14-934d18333e48",
+            "title": "Azam Khan asks Akhilesh Yadav to shed 'excessive",
+            "keywords": [
+                "akhilesh",
+                "ask",
+                "azam",
+                "candl",
+                "chief",
+                "excessiv",
+                "giv",
+                "khan",
+                "light",
+                "melt"
+            ],
+            "entity_signature": "azam khan asks akhilesh yadav to shed 'excessive tolerance:india regional stakeholders:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Azam Khan asks Akhilesh Yadav to shed 'excessive tolerance'; SP chief says candle must melt to give light"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "b020e186-bf9f-458d-b646-ca5364960712",
+            "title": "Maharashtra plans 'yellow number plates' for",
+            "keywords": [
+                "bik",
+                "commerc",
+                "deliveri",
+                "maharashtra",
+                "new",
+                "number",
+                "plan",
+                "plat",
+                "rul",
+                "taxi"
+            ],
+            "entity_signature": "india regional stakeholders:maharashtra plans 'yellow number plates' for e-commerce delivery vehicles under new bike taxi:rules",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Maharashtra plans 'yellow number plates' for e-commerce delivery vehicles under new bike taxi rules"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "e8138d2a-e209-497b-a978-deceb519549d",
+            "title": "BJP criticises Kanhaiya Kumar's 'fashion week'",
+            "keywords": [
+                "anti",
+                "bjp",
+                "congress",
+                "criticis",
+                "fashion",
+                "irani",
+                "kanhaiya",
+                "kumar",
+                "remark",
+                "show"
+            ],
+            "entity_signature": "bjp criticises kanhaiya kumar's 'fashion week' remark against smriti irani, says 'shows anti-woman stance of congress:collective_faction:congress",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-19T12:57:54.507800+00:00",
+            "last_seen": "2026-12-19T12:57:54.507800+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "BJP criticises Kanhaiya Kumar's 'fashion week' remark against Smriti Irani, says 'shows anti-woman stance of Congress'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
         {
             "arc_id": "070ac171-4bc4-4780-9208-1e037957ced4",
             "title": "No Sign of Unity Deal in Israel as",
@@ -72,171 +1608,6 @@
             ]
         },
         {
-            "arc_id": "80200ad8-6c2b-42ce-93b2-028ad972ec7d",
-            "title": "Ukraine strikes Russian bridge to Crimea",
-            "keywords": [
-                "bridg",
-                "crimea",
-                "install",
-                "moscow",
-                "official",
-                "russian",
-                "strik",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:collective_faction:moscow-installed official:official",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-                "Ukraine attacks Russia's bridge to Crimea, Moscow-installed official says",
-                "Ukraine strikes Russian bridge to Crimea, Russia says",
-                "Ukraine strikes Russia's bridge to Crimea, Moscow-installed official says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.8999999999999999,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "125ed5df-9ab7-4c11-98a6-7d8119e404d1",
-            "title": "Israeli says military 'inadvertently' hit UN post",
-            "keywords": [
-                "hit",
-                "inadvertentli",
-                "israeli",
-                "kill",
-                "militari",
-                "peacekeeper",
-                "post",
-                "syria",
-                "two"
-            ],
-            "entity_signature": "IL:SY:collective_faction:conflict:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-                "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-                "Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "4a39642a-9a34-4c95-b765-7fd6cd1e7c2a",
-            "title": "Egypt signs agreement with Board of Peace, Gaza",
-            "keywords": [
-                "agree",
-                "board",
-                "bodi",
-                "egypt",
-                "gaza",
-                "peac",
-                "polic",
-                "sign",
-                "train"
-            ],
-            "entity_signature": "EG:PS:agreement:body for police:collective_faction",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-18T00:54:17.950454+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Egypt signs agreement with Board of Peace, Gaza body for police training",
-                "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
-                "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.7,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Middle East",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "5f10de03-8b6b-484e-b844-41fa0b15ee94",
-            "title": "Israel's Eisenkot vows crackdown on 'racist'",
-            "keywords": [
-                "anti",
-                "arab",
-                "crackdown",
-                "eisenkot",
-                "israel",
-                "racist",
-                "riot",
-                "violenc"
-            ],
-            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:crackdown:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Israel's Eisenkot vows crackdown on 'racist' violence after anti-Arab riots",
-                "Netanyahu calls for end to anti-Arab violence while urging mass protests"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "9770753d-6a90-4180-996d-6a96137194f7",
-            "title": "German states back commission to assess possible",
-            "keywords": [
-                "afd",
-                "assess",
-                "back",
-                "ban",
-                "commission",
-                "german",
-                "possibl"
-            ],
-            "entity_signature": "DE:back:collective_faction:commission",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "German states back commission to assess possible AfD ban",
-                "German states back commission to assess possible ban on far-right AfD"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
             "arc_id": "d7eb6cb2-0347-4209-9373-30d621428d75",
             "title": "Two Years After Brain Thompson's Killing",
             "keywords": [
@@ -266,36 +1637,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "411fbbca-e8d7-4bb1-bf37-6ed8ebe675a2",
-            "title": "Trump says a meeting with North Korean leader",
-            "keywords": [
-                "arrang",
-                "korean",
-                "leader",
-                "meet",
-                "north",
-                "trump"
-            ],
-            "entity_signature": "KP:Donald:Donald Trump:kp:leader",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-19T01:30:09.834407+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Trump says a meeting with North Korean leader will be arranged next year",
-                "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters",
-                "The Guardian"
             ]
         },
         {
@@ -331,128 +1672,6 @@
             ]
         },
         {
-            "arc_id": "28ff5b7f-1384-4330-80c5-20880e693bb9",
-            "title": "Unrest challenges Lebanese government's pledge to",
-            "keywords": [
-                "challeng",
-                "disarm",
-                "govern",
-                "hezbollah",
-                "lebanes",
-                "pledg",
-                "unrest"
-            ],
-            "entity_signature": "LB:collective_faction:disarm hezbollah:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-16T06:20:15.424886+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Middle East",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "ac21fd84-6d47-442d-b5d4-8b4063f1acd1",
-            "title": "UK diplomats call for release of UN report on",
-            "keywords": [
-                "call",
-                "civil",
-                "diplomat",
-                "releas",
-                "report",
-                "rol",
-                "sudan",
-                "uae",
-                "war"
-            ],
-            "entity_signature": "UK:collective_faction:conflict:diplomatic envoys",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T17:28:19.238019+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK diplomats call for release of UN report on UAE's role in Sudan civil war"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "a4f1e156-3764-4d2b-96ee-cb8db3732a7d",
-            "title": "Seven missing after fire breaks out on",
-            "keywords": [
-                "break",
-                "coast",
-                "djibouti",
-                "fir",
-                "link",
-                "miss",
-                "saudi",
-                "seven",
-                "tanker"
-            ],
-            "entity_signature": "SA:UK:breaks out:fire:sa",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-17T11:28:03.712852+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "7757c96d-7e8a-410c-89a1-f4072f361fa0",
-            "title": "Israel's new government condemned for advancing",
-            "keywords": [
-                "advanc",
-                "condemn",
-                "govern",
-                "hom",
-                "israel",
-                "new",
-                "plan",
-                "settler"
-            ],
-            "entity_signature": "IL:PS:advancing:diplomacy:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-17T17:17:58.806832+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel's new government condemned for advancing plans for 3,000 settler homes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
             "arc_id": "1079db39-6138-41c5-8a2b-32dcb9179592",
             "title": "US lawmakers vote to ban Chinese vehicle sales",
             "keywords": [
@@ -478,370 +1697,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "7638b74d-2505-4bc6-a64c-3cc700ccf2c3",
-            "title": "Sensex falls 300 points, Nifty goes below 25,600",
-            "keywords": [
-                "ai",
-                "amid",
-                "crud",
-                "fall",
-                "goe",
-                "interest",
-                "nifti",
-                "point",
-                "pric",
-                "renew"
-            ],
-            "entity_signature": "economics:economy:india regional stakeholders",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T06:17:02.798165+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sensex falls 300 points, Nifty goes below 25,600 amid renewed interest in AI stocks, rising crude prices"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "1785b19a-d621-4c5e-be8e-707abbd2ab8f",
-            "title": "Sara Duterte: Ex-Philippines vice-president says",
-            "keywords": [
-                "accept",
-                "convic",
-                "dutert",
-                "impeach",
-                "philippin",
-                "president",
-                "sara",
-                "vic"
-            ],
-            "entity_signature": "PH:ph:philippines:sara duterte",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "74cf1977-8cca-4f44-af57-f02bafe19ebc",
-            "title": "Japan lifts interest rate again, ending the year",
-            "keywords": [
-                "end",
-                "hik",
-                "interest",
-                "japan",
-                "lift",
-                "rat",
-                "sinc"
-            ],
-            "entity_signature": "JP:economics:economy:hikes",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Japan lifts interest rate again, ending the year with most hikes since 1989"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "c370c488-c7d6-4957-ae9b-f907436d3d40",
-            "title": "RFK Jr said a tragedy in Samoa created a 'natural",
-            "keywords": [
-                "creat",
-                "experi",
-                "exploit",
-                "natural",
-                "rfk",
-                "samoa",
-                "tragedi",
-                "tri"
-            ],
-            "entity_signature": "'natural experiment', then tried:asia-pacific regional stakeholders:congress",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "RFK Jr said a tragedy in Samoa created a 'natural experiment', then tried to exploit it"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e078d222-98b8-4697-9cff-534080ce97f2",
-            "title": "Japan announces record defence spending as it",
-            "keywords": [
-                "citizen",
-                "conflict",
-                "defenc",
-                "japan",
-                "prepar",
-                "record",
-                "spend"
-            ],
-            "entity_signature": "CN:JP:TW:announces:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Japan announces record defence spending as it tells citizens to prepare for conflict"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "17c9fcce-a471-4e38-96d4-d6e9dbcf3d97",
-            "title": "Ukraine attacks Kerch rail bridge linking annexed",
-            "keywords": [
-                "annex",
-                "attack",
-                "bridg",
-                "crimea",
-                "kerch",
-                "link",
-                "rail",
-                "russia",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:attacks:kerch rail bridge linking annexed crimea:ru",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.8999999999999999,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "bc483d4f-9815-4440-93c5-251d09709d47",
-            "title": "Nightly Clashes in Lebanon Test Whether Hezbollah",
-            "keywords": [
-                "call",
-                "clash",
-                "hezbollah",
-                "lebanon",
-                "nightli",
-                "shot",
-                "still",
-                "test",
-                "whether"
-            ],
-            "entity_signature": "LB:collective_faction:hezbollah:insurgent / rebel factions",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "c8643475-3d35-410c-8b3b-d05822814ea5",
-            "title": "Firefighters in Chile Started a Deadly Fire",
-            "keywords": [
-                "ask",
-                "chil",
-                "deadli",
-                "fir",
-                "firefighter",
-                "polic",
-                "start",
-                "still"
-            ],
-            "entity_signature": "CL:. police still ask why.:chile:cl",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why."
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "d059739c-ace8-4104-b8d5-da14af92b43e",
-            "title": "Mercedes-Benz cuts prices of imported cars in",
-            "keywords": [
-                "agre",
-                "benz",
-                "car",
-                "cut",
-                "fta",
-                "import",
-                "india",
-                "less",
-                "merc",
-                "pric"
-            ],
-            "entity_signature": "IN:cuts:economics:economy",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mercedes-Benz cuts prices of imported cars in India, but less than what's agreed in FTA"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "45e58bc8-3930-4178-8a3b-344f58ec143c",
-            "title": "German states appoint working group to examine",
-            "keywords": [
-                "afd",
-                "appoint",
-                "ban",
-                "examin",
-                "german",
-                "group",
-                "possibl",
-                "work"
-            ],
-            "entity_signature": "DE:ban:de:election",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "German states appoint working group to examine possible AfD ban"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "6b70a77f-85b7-4653-aedb-c44d350be17a",
-            "title": "\"Music heals, explosions kill\": Raving in a",
-            "keywords": [
-                "explosion",
-                "heal",
-                "kill",
-                "music",
-                "rav",
-                "warzon"
-            ],
-            "entity_signature": "UA:civilians:civilians & impacted communities:civilians & impacted communities (civilians)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "\"Music heals, explosions kill\": Raving in a warzone"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "3e1db698-235f-4292-9184-31071426c68a",
-            "title": "Congress passes long-awaited farm bill, with",
-            "keywords": [
-                "await",
-                "bill",
-                "congress",
-                "cut",
-                "delay",
-                "farm",
-                "federal",
-                "long",
-                "pass",
-                "snap"
-            ],
-            "entity_signature": "collective_faction:congress:governance",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
             ]
         },
         {
@@ -936,94 +1791,6 @@
             ]
         },
         {
-            "arc_id": "8cdc11da-bf59-4729-985d-e01e5a292d45",
-            "title": "The UK's House of Lords Survived Centuries. Is",
-            "keywords": [
-                "centuri",
-                "end",
-                "hous",
-                "lord",
-                "surviv"
-            ],
-            "entity_signature": "UK:centuries. is this how it ends?:survived:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The UK's House of Lords Survived Centuries. Is This How It Ends?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "44e1f40d-7762-4f2e-9b39-423fc2f0b735",
-            "title": "Govt to summon Meta over WhatsApp restrictions on",
-            "keywords": [
-                "ai",
-                "amid",
-                "assistant",
-                "govt",
-                "launch",
-                "meta",
-                "mus",
-                "restric",
-                "rival",
-                "summon"
-            ],
-            "entity_signature": "govt to summon meta over whatsapp restrictions on rival ai assistants amid muse:india regional stakeholders:launch",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Govt to summon Meta over WhatsApp restrictions on rival AI assistants amid Muse launch"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "7932442d-f86e-492c-97b3-eb055cc5368f",
-            "title": "Equatorial Guinea could send man deported by US",
-            "keywords": [
-                "back",
-                "deport",
-                "equatorial",
-                "eritrea",
-                "guinea",
-                "man",
-                "send"
-            ],
-            "entity_signature": "US:equatorial guinea could send man deported by us back to eritrea, un:sovereign_stakeholder:un",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T22:17:35.710621+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "b57c002b-8ede-47f4-8086-9c848670e58a",
             "title": "What to Know About 'Dunesday,' the Parallel",
             "keywords": [
@@ -1049,69 +1816,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "659ba07c-fa0a-4a44-8da2-fa845eead675",
-            "title": "Married at First Sight UK cast members urge Ofcom",
-            "keywords": [
-                "cast",
-                "first",
-                "investigat",
-                "marri",
-                "member",
-                "ofcom",
-                "show",
-                "sight",
-                "urg"
-            ],
-            "entity_signature": "UK:married at first sight uk cast members:ofcom:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-19T01:30:09.834407+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Married at First Sight UK cast members urge Ofcom to investigate show"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "6b2babdb-de37-4630-9497-2edb1e7b4ab2",
-            "title": "EFF calls on Google to let everyone turn off AI",
-            "keywords": [
-                "ai",
-                "call",
-                "eff",
-                "everyon",
-                "extension",
-                "googl",
-                "launch",
-                "remov",
-                "search",
-                "turn"
-            ],
-            "entity_signature": "ai-removing extension:eff calls on google to let everyone turn off ai in search,:google",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-19T01:30:09.834407+00:00",
-            "last_seen": "2026-12-19T06:53:09.474559+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -2399,734 +3103,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "8f66513d-66e0-49d1-9194-7d4ea31f3012",
-            "title": "UK mosques warned to stay vigilant after bomb",
-            "keywords": [
-                "bomb",
-                "know",
-                "mosqu",
-                "stay",
-                "threat",
-                "vigilant"
-            ],
-            "entity_signature": "UK:conflict:judicial & investigative bodies:judicial & investigative bodies (police)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK mosques warned to stay vigilant after bomb threats: What we know"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "5c8bd26b-23b4-4426-8f8c-7e8414ef72f9",
-            "title": "US man who faced nine execution dates told by",
-            "keywords": [
-                "court",
-                "dat",
-                "execu",
-                "fac",
-                "free",
-                "judg",
-                "man",
-                "nin",
-                "walk"
-            ],
-            "entity_signature": "US:collective_faction:court:faced",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US man who faced nine execution dates told by judge he can walk free from court"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC US"
-            ]
-        },
-        {
-            "arc_id": "4dac30f7-0338-427f-a0af-e23f65e99733",
-            "title": "JNTU-Raidurg contra-flow bus lane likely to open",
-            "keywords": [
-                "bus",
-                "contra",
-                "flow",
-                "januari",
-                "jntu",
-                "lan",
-                "likeli",
-                "open",
-                "raidurg"
-            ],
-            "entity_signature": "india regional stakeholders:january 2027:jntu-raidurg contra-flow bus lane likely",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "JNTU-Raidurg contra-flow bus lane likely to open by January 2027"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "9afe9995-8881-4522-b925-be4820bfa422",
-            "title": "Goa casino firing: 36-year-old man with alleged",
-            "keywords": [
-                "alleg",
-                "arrest",
-                "bishnoi",
-                "casino",
-                "fir",
-                "gang",
-                "goa",
-                "link",
-                "madhya",
-                "man"
-            ],
-            "entity_signature": "firing:goa casino:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "e9ca5b83-c9ea-435f-860d-424df35c4a58",
-            "title": "Delhi traffic police issues advisory for December",
-            "keywords": [
-                "advisori",
-                "bjp",
-                "december",
-                "delhi",
-                "executiv",
-                "ggsipu",
-                "held",
-                "issu",
-                "meet",
-                "nate"
-            ],
-            "entity_signature": "collective_faction:delhi traffic police:delhi traffic police issues advisory for december 19, 20 as bjp national executive",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Delhi traffic police issues advisory for December 19, 20 as BJP national executive meet set to be held at GGSIPU"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "945c0b54-019f-4e75-903c-1d3eb3109801",
-            "title": "Canada to invest $250 billion in India over 15",
-            "keywords": [
-                "billion",
-                "canada",
-                "goyal",
-                "india",
-                "invest",
-                "pact",
-                "piyush",
-                "trad"
-            ],
-            "entity_signature": "CA:IN:ca:canada:canada sovereign authorities",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "2ba6c97c-1acd-4353-820d-f5220b73255f",
-            "title": "APEDA to launch digital platform to link organic",
-            "keywords": [
-                "apeda",
-                "buyer",
-                "digital",
-                "farmer",
-                "launch",
-                "link",
-                "organic",
-                "platform"
-            ],
-            "entity_signature": "apeda:digital platform:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-18T18:16:15.336844+00:00",
-            "last_seen": "2026-12-18T18:16:15.336844+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "APEDA to launch digital platform to link organic farmers with buyers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "652e92cf-4c46-4b42-a7f3-2f0df93fb820",
-            "title": "Moment Trump's Epstein files veto comes minutes",
-            "keywords": [
-                "com",
-                "deadlin",
-                "epstein",
-                "fil",
-                "minut",
-                "moment",
-                "trump",
-                "veto"
-            ],
-            "entity_signature": "Donald:Donald Trump:congress:files:house of representatives",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-17T11:28:03.712852+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 9,
-            "chapter_titles": [
-                "Moment Trump's Epstein files veto comes minutes before deadline",
-                "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't",
-                "US lawmakers override Epstein bill veto in rebuke to Trump",
-                "Moment Trump's last-minute veto of Epstein bill is read to House",
-                "US Congress overrides Trump's Epstein veto in show of bipartisan defiance",
-                "Congress overrides Trump's Epstein files veto: What happens next?",
-                "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-                "New Epstein files bill becomes law after US Congress overrides Trump veto",
-                "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News",
-                "BBC US",
-                "NPR News",
-                "Reuters",
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "6a41d5b6-2f5b-40c5-8487-3e20a17f021d",
-            "title": "ICC issues arrest warrants for two Venezuelan",
-            "keywords": [
-                "alleg",
-                "arrest",
-                "crim",
-                "icc",
-                "issu",
-                "official",
-                "two",
-                "venezuelan",
-                "warrant"
-            ],
-            "entity_signature": "VE:arrest:collective_faction:icc",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-17T17:17:58.806832+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-                "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-                "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "New York Times",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "1e156086-f790-4144-9c65-17d4b1981373",
-            "title": "Swedish teacher fined for taping shut mouths of",
-            "keywords": [
-                "fin",
-                "mouth",
-                "old",
-                "pupil",
-                "shut",
-                "six",
-                "swedish",
-                "tap",
-                "teacher"
-            ],
-            "entity_signature": "SE:court:fined:governance",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-16T23:30:54.720934+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Swedish teacher fined for taping shut mouths of six-year-old pupils",
-                "Teacher fined for taping children's mouths in Swedish preschool class"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "304598df-0c2a-49f6-9c32-4dfc603609b7",
-            "title": "UK tobacco group Imperial Brands rejects £28.8",
-            "keywords": [
-                "bid",
-                "billion",
-                "brand",
-                "group",
-                "imperial",
-                "reject",
-                "rival",
-                "takeover",
-                "tobacco"
-            ],
-            "entity_signature": "UK:rejects:syntactic_subject:uk",
-            "category": "Business",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-17T11:28:03.712852+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK tobacco group Imperial Brands rejects £28.8 billion takeover bid from rivals"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "a9275e64-e827-4378-a2d2-57e35e3c979b",
-            "title": "The store that lost its way: historic Paris",
-            "keywords": [
-                "bhv",
-                "collaps",
-                "emporium",
-                "fac",
-                "historic",
-                "lost",
-                "pari",
-                "stor",
-                "way"
-            ],
-            "entity_signature": "FR:crisis:fr:france",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-17T17:17:58.806832+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The store that lost its way: historic Paris emporium BHV facing collapse"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "6d4bc371-0ddb-4c8f-89b9-03decd83a515",
-            "title": "Apple and Micron announce $8.5 billion deal for",
-            "keywords": [
-                "american",
-                "announc",
-                "appl",
-                "billion",
-                "deal",
-                "mad",
-                "memori",
-                "micron"
-            ],
-            "entity_signature": "US:$8.5 billion deal:announce:apple",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-17T21:26:00.150015+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Apple and Micron announce $8.5 billion deal for American-made memory"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "4f924d5a-85de-4ee6-b0c9-c942f7b6c6dd",
-            "title": "TikTok fined $2 billion—largest yet under strict",
-            "keywords": [
-                "billion",
-                "fin",
-                "largest",
-                "law",
-                "strict",
-                "tech",
-                "tiktok",
-                "yet"
-            ],
-            "entity_signature": "EU:$2 billion:eu:european union",
-            "category": "Tech",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-17T21:26:00.150015+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "TikTok fined $2 billion—largest yet under strict EU tech law"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "7711cbfc-9e88-4d87-b86f-b46e17789cbe",
-            "title": "VW spinoff Scout Motors will build an off-road",
-            "keywords": [
-                "audi",
-                "build",
-                "market",
-                "motor",
-                "road",
-                "scout",
-                "spinoff"
-            ],
-            "entity_signature": "US:build:economics:economy",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-17T21:26:00.150015+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "VW spinoff Scout Motors will build an off-road Audi for the US market"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "2b15c78d-c868-4f93-869c-8c67739cfb0d",
-            "title": "NYC passes Delivery Protection Act that would",
-            "keywords": [
-                "act",
-                "amazon",
-                "deliveri",
-                "limit",
-                "nyc",
-                "parti",
-                "pass",
-                "protec",
-                "third"
-            ],
-            "entity_signature": "US:amazon:delivery protection act that would limit amazon's third-party deliveries:legislation",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T00:54:17.950454+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "NYC passes Delivery Protection Act that would limit Amazon's third-party deliveries"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "3423a6a3-a8f0-456c-b3ee-c15a76876994",
-            "title": "Meta's massive AI data center is putting",
-            "keywords": [
-                "ai",
-                "center",
-                "congress",
-                "data",
-                "law",
-                "massiv",
-                "meta",
-                "new",
-                "permitt",
-                "putt"
-            ],
-            "entity_signature": "congress:legislation:meta",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T06:17:02.798165+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Meta's massive AI data center is putting Congress' new permitting law to the test"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "86b6548d-36ba-49c5-b31d-d5b1fc682ea9",
-            "title": "Rocket Report: Europe reuse plans keep flailing",
-            "keywords": [
-                "crisi",
-                "europ",
-                "fix",
-                "flail",
-                "keep",
-                "launch",
-                "plan",
-                "report",
-                "reus",
-                "rocket"
-            ],
-            "entity_signature": "EU:crisis?:eu:europe reuse plans keep flailing, can we fix the",
-            "category": "Tech",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Ars Technica"
-            ]
-        },
-        {
-            "arc_id": "33437ff8-9ed8-4f44-a29c-93bcf19f582c",
-            "title": "Facebook-owner Meta's legal challenge against UK",
-            "keywords": [
-                "challeng",
-                "facebook",
-                "fail",
-                "legal",
-                "media",
-                "meta",
-                "owner",
-                "regulator"
-            ],
-            "entity_signature": "UK:collective_faction:facebook:facebook-owner meta's legal challenge against uk media regulator fails",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Facebook-owner Meta's legal challenge against UK media regulator fails"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "93ac6a5e-0a0e-4e54-ac44-5b4078b9aff3",
-            "title": "US Justice Department sought to question Lutnick",
-            "keywords": [
-                "chip",
-                "depart",
-                "justic",
-                "lieutenant",
-                "lutnick",
-                "nvidia",
-                "prob",
-                "ques",
-                "rol",
-                "say"
-            ],
-            "entity_signature": "US:justice:nvidia:question lutnick lieutenant",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "1b4e9e1f-77af-4672-b6fa-f32f78c4a469",
-            "title": "Only 1 in 5 Hong Kong firms meet basic",
-            "keywords": [
-                "basic",
-                "cybersecur",
-                "firm",
-                "hong",
-                "kong",
-                "meet",
-                "outsourc",
-                "servic",
-                "standard"
-            ],
-            "entity_signature": "asia-pacific regional stakeholders:basic cybersecurity standards:meet",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Only 1 in 5 Hong Kong firms meet basic cybersecurity standards for outsourced services"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "1fb79435-62cf-48d3-92f6-71cfeb4166bd",
-            "title": "China sent the world's biggest multifold umbrella",
-            "keywords": [
-                "antenna",
-                "biggest",
-                "china",
-                "landslid",
-                "multifold",
-                "sent",
-                "spac",
-                "umbrella",
-                "warn",
-                "world"
-            ],
-            "entity_signature": "CN:china:china sent the world's biggest multifold umbrella antenna into space:china sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China sent the world's biggest multifold umbrella antenna into space to warn of landslides"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "89959abc-7642-4ce1-bd4c-cae89096077d",
-            "title": "Winter warriors: China's AI-guided robots, drones",
-            "keywords": [
-                "ai",
-                "battl",
-                "china",
-                "demand",
-                "dron",
-                "guid",
-                "hit",
-                "ice",
-                "power",
-                "record"
-            ],
-            "entity_signature": "CN:china:china sovereign authorities:china's ai-guided robots, drones battle ice as power",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-18T13:11:22.346230+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Winter warriors: China's AI-guided robots, drones battle ice as power demand hits records"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
             ]
         }
     ],
