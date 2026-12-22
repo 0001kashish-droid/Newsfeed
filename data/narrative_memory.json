@@ -1,6 +1,1608 @@
 {
-    "last_updated": "2026-12-22T00:57:02.144559+00:00",
+    "last_updated": "2026-12-22T07:24:12.807268+00:00",
     "arcs": [
+        {
+            "arc_id": "19049890-88b0-4b68-836d-a6d2aad53ece",
+            "title": "US believes Russia was behind Serbia explosives",
+            "keywords": [
+                "behind",
+                "believ",
+                "blast",
+                "explosiv",
+                "factori",
+                "report",
+                "russia",
+                "serbia"
+            ],
+            "entity_signature": "RS:RU:US:geopolitics:military",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-19T20:28:43.563715+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "US believes Russia was behind Serbia explosives factory blast, report says",
+                "US suspects Russia was behind deadly Serbia factory explosion",
+                "US believes Russia was behind Serbia explosives factory blast",
+                "EU sends experts to Serbia to help investigate explosives factory blasts",
+                "Russia accused of involvement in deadly Serbia factory blasts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "France 24",
+                "SCMP",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "f784991d-f521-4056-af52-db08e2c15470",
+            "title": "US Senate passes export-control legislation amid",
+            "keywords": [
+                "amid",
+                "concern",
+                "control",
+                "export",
+                "legisla",
+                "nvidia",
+                "pass",
+                "senat"
+            ],
+            "entity_signature": "US:collective_faction:congress:export-control legislation",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-20T22:42:40.863482+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "US Senate passes export-control legislation amid Nvidia concerns",
+                "US Senate passes new chip export controls",
+                "US Senate passes export-control bill amid Nvidia concerns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters",
+                "TechCrunch",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9770753d-6a90-4180-996d-6a96137194f7",
+            "title": "German states back commission to assess possible",
+            "keywords": [
+                "afd",
+                "assess",
+                "back",
+                "ban",
+                "commission",
+                "german",
+                "possibl"
+            ],
+            "entity_signature": "DE:back:collective_faction:commission",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-18T13:11:22.346230+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "German states back commission to assess possible AfD ban",
+                "German states back commission to assess possible ban on far-right AfD"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "411fbbca-e8d7-4bb1-bf37-6ed8ebe675a2",
+            "title": "Trump says a meeting with North Korean leader",
+            "keywords": [
+                "arrang",
+                "korean",
+                "leader",
+                "meet",
+                "north",
+                "trump"
+            ],
+            "entity_signature": "KP:Donald:Donald Trump:kp:leader",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-19T01:30:09.834407+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Trump says a meeting with North Korean leader will be arranged next year",
+                "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
+            "title": "Russia suspends rail traffic on Kerch bridge",
+            "keywords": [
+                "bridg",
+                "kerch",
+                "latest",
+                "rail",
+                "russia",
+                "strik",
+                "suspend",
+                "traffic",
+                "ukrain"
+            ],
+            "entity_signature": "RU:UA:conflict:ru:russia",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
+                "Ukraine strikes Crimea bridge again"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "649fa320-932f-4474-bd12-3e34d83cac9c",
+            "title": "Trump, Israel's Eisenkot to meet for first time",
+            "keywords": [
+                "agenda",
+                "eisenkot",
+                "first",
+                "gaza",
+                "iran",
+                "israel",
+                "meet",
+                "trump"
+            ],
+            "entity_signature": "IL:IR:PS:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+                "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "France 24",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "7932442d-f86e-492c-97b3-eb055cc5368f",
+            "title": "Equatorial Guinea could send man deported by US",
+            "keywords": [
+                "back",
+                "deport",
+                "equatorial",
+                "eritrea",
+                "guinea",
+                "man",
+                "send"
+            ],
+            "entity_signature": "US:equatorial guinea could send man deported by us back to eritrea, un:sovereign_stakeholder:un",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-18T22:17:35.710621+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e751fd8a-0d87-4614-99c1-2a323efb9811",
+            "title": "Romania accuses Russia of attacking three cargo",
+            "keywords": [
+                "accus",
+                "attack",
+                "cargo",
+                "countri",
+                "nato",
+                "romania",
+                "russia",
+                "ship",
+                "three",
+                "water"
+            ],
+            "entity_signature": "EU:RO:RU:attacking:eu",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-19T17:30:14.762998+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "117310c9-93c9-40eb-8a43-768bdee9f7ad",
+            "title": "Let's dance! Calls grow for South Korea to shake",
+            "keywords": [
+                "ban",
+                "call",
+                "club",
+                "danc",
+                "grow",
+                "korea",
+                "shak",
+                "small",
+                "south"
+            ],
+            "entity_signature": "KR:ban:kr:legislation",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-20T02:09:14.421496+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Let's dance! Calls grow for South Korea to shake up small-club dancing ban"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "0ae6c4e1-ba95-49e8-bfbf-a0e0e049cc24",
+            "title": "A Mine Blast That Killed Dozens, After Weeks of",
+            "keywords": [
+                "blast",
+                "dozen",
+                "kill",
+                "min",
+                "warn",
+                "worker"
+            ],
+            "entity_signature": "IN:dozens,:in:india",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-20T15:04:29.582870+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "f19821c6-db4f-4440-b312-5fcb26e4bd87",
+            "title": "Toddler at centre of one of Australia's biggest",
+            "keywords": [
+                "australia",
+                "biggest",
+                "cas",
+                "centr",
+                "cold",
+                "coroner",
+                "dead",
+                "one",
+                "rul",
+                "toddler"
+            ],
+            "entity_signature": "AU:au:australia:australia sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-21T01:52:10.333804+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "ecf80d40-3717-4333-bff6-708c724a5d23",
+            "title": "India's New Rules Led Meta to Remove 5.4 Million",
+            "keywords": [
+                "india",
+                "led",
+                "media",
+                "meta",
+                "million",
+                "new",
+                "post",
+                "remov",
+                "rul",
+                "social"
+            ],
+            "entity_signature": "IN:in:india:india's new",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-21T08:28:24.369065+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "India's New Rules Led Meta to Remove 5.4 Million Social Media Posts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "392a1dee-0911-4db0-883e-fbaa8f80768f",
+            "title": "Thai police launch trafficking probe as 240",
+            "keywords": [
+                "foreigner",
+                "found",
+                "island",
+                "launch",
+                "polic",
+                "prob",
+                "thai",
+                "traffick"
+            ],
+            "entity_signature": "MY:TH:collective_faction:judicial & investigative bodies:judicial & investigative bodies (police)",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-21T08:28:24.369065+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Thai police launch trafficking probe as 240 foreigners found on islands"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "fd25bce2-e4e7-4878-ba13-d0f4e5afd20d",
+            "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+            "keywords": [
+                "aged",
+                "die",
+                "egyptian",
+                "king",
+                "moham",
+                "mounir",
+                "pop"
+            ],
+            "entity_signature": "EG:aged 72:dies:eg",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "King of Egyptian pop Mohamed Mounir dies aged 72"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ae3ccbec-52f1-4ed6-8f25-929ae3e87ccd",
+            "title": "Anglo American mine's toxic spill into Chilean",
+            "keywords": [
+                "american",
+                "anglo",
+                "chilean",
+                "creat",
+                "crisi",
+                "environmental",
+                "min",
+                "river",
+                "spill",
+                "toxic"
+            ],
+            "entity_signature": "CL:US:anglo american mine's toxic spill into chilean river:chile:cl",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Anglo American mine's toxic spill into Chilean river creates environmental crisis"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "2e1e4602-7575-45dc-a99b-d68d87949b6a",
+            "title": "UK man who raped wife in Pelicot-like case given",
+            "keywords": [
+                "cas",
+                "given",
+                "lif",
+                "lik",
+                "man",
+                "pelicot",
+                "rap",
+                "sentenc",
+                "wif"
+            ],
+            "entity_signature": "UK:judge:judicial & investigative bodies:judicial & investigative bodies (judge)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK man who raped wife in Pelicot-like case given life sentence"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "66be9954-08ea-4d6f-9dfd-42a285c232d0",
+            "title": "EU and UK agree to suspend tariffs on each",
+            "keywords": [
+                "agree",
+                "ev",
+                "export",
+                "suspend",
+                "tariff"
+            ],
+            "entity_signature": "CN:EU:UK:agree:china",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "EU and UK agree to suspend tariffs on each other's EV exports"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "380b4d70-e12e-4fe3-adab-5d56a810b650",
+            "title": "Polish authorities arrest four for alleged",
+            "keywords": [
+                "alleg",
+                "arrest",
+                "authoriti",
+                "behalf",
+                "four",
+                "polish",
+                "russia",
+                "sabotag"
+            ],
+            "entity_signature": "PL:RU:arrest:four:justice",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Polish authorities arrest four for alleged sabotage on behalf of Russia"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "c3eca747-ecc8-4a24-a8a2-b28c150549d7",
+            "title": "Iran's Military Has Seized the Country's Oil",
+            "keywords": [
+                "countri",
+                "fund",
+                "iran",
+                "machin",
+                "militari",
+                "oil",
+                "seiz",
+                "war",
+                "wealth"
+            ],
+            "entity_signature": "IR:collective_faction:conflict:country's oil wealth",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran's Military Has Seized the Country's Oil Wealth to Fund a War Machine"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "7531e27e-aa91-48f3-b861-6fd6eab2064f",
+            "title": "Trump calls Taiwan chips 'made in China,' raising",
+            "keywords": [
+                "call",
+                "china",
+                "chip",
+                "mad",
+                "polici",
+                "ques",
+                "rais",
+                "taiwan",
+                "trump"
+            ],
+            "entity_signature": "CN:TW:US:Donald:Donald Trump",
+            "category": "National",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "9dcfa27d-9715-454a-b50c-22a3eaa27025",
+            "title": "Atal Pension Yojana crosses 10 crore enrolments",
+            "keywords": [
+                "account",
+                "amount",
+                "appli",
+                "atal",
+                "benefit",
+                "check",
+                "cror",
+                "cross",
+                "enrol",
+                "open"
+            ],
+            "entity_signature": "IN:account:check who can apply, pension amount, benefits and steps:citizens",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-21T18:08:39.572123+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Atal Pension Yojana crosses 10 crore enrolments; Check who can apply, pension amount, benefits and steps to open account"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "0858db27-3f36-4807-9471-cc59f2ec75dc",
+            "title": "US Congress passes AI chip export restrictions in",
+            "keywords": [
+                "ai",
+                "chip",
+                "congress",
+                "export",
+                "nvidia",
+                "pass",
+                "restric",
+                "scandal",
+                "wak"
+            ],
+            "entity_signature": "CN:US:ai chip export restrictions:china:cn",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "c2980f98-3974-4f10-9d78-dcad6e984325",
+            "title": "Robots build solar farms as US solar power growth",
+            "keywords": [
+                "build",
+                "fac",
+                "farm",
+                "growth",
+                "labor",
+                "power",
+                "robot",
+                "shortag",
+                "solar"
+            ],
+            "entity_signature": "US:build:climate:robots",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Robots build solar farms as US solar power growth faces labor shortage"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Ars Technica"
+            ]
+        },
+        {
+            "arc_id": "98ec7e4d-725b-4d2e-b15f-f04de986e08a",
+            "title": "Ukrainians in 'tormented city' see life upended",
+            "keywords": [
+                "citi",
+                "lif",
+                "russian",
+                "see",
+                "strik",
+                "torment",
+                "ukrainian",
+                "upend"
+            ],
+            "entity_signature": "RU:UA:ru:russia:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukrainians in 'tormented city' see life upended by Russian strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "457c33d9-7558-48b2-ad3a-34e7a00aee65",
+            "title": "Two polar bears killed in Iceland after rare",
+            "keywords": [
+                "bear",
+                "countri",
+                "iceland",
+                "kill",
+                "polar",
+                "rar",
+                "sight",
+                "two"
+            ],
+            "entity_signature": "europe regional stakeholders:iceland:judicial & investigative bodies",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Two polar bears killed in Iceland after rare sighting in country"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "beacee4f-d58f-4c0e-8a33-5061a1f15af5",
+            "title": "Israeli strikes in Gaza kill seven, health",
+            "keywords": [
+                "board",
+                "eisenkot",
+                "gaza",
+                "health",
+                "israeli",
+                "kill",
+                "meet",
+                "official",
+                "peac",
+                "say"
+            ],
+            "entity_signature": "IL:PS:collective_faction:diplomacy:gaza kill seven, health officials say,",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "6928ce8c-b2d6-4fd7-8d7a-064d7153edbc",
+            "title": "Hormuz ship attacks reach new weekly record",
+            "keywords": [
+                "attack",
+                "hormuz",
+                "new",
+                "reach",
+                "record",
+                "ship",
+                "weekli"
+            ],
+            "entity_signature": "attacks:hormuz ship:middle east regional stakeholders",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hormuz ship attacks reach new weekly record"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "098c1fe7-11a6-414a-9894-6a5f506de9cc",
+            "title": "Beirut port blast judge issues new arrest",
+            "keywords": [
+                "arrest",
+                "beirut",
+                "blast",
+                "former",
+                "issu",
+                "judg",
+                "new",
+                "official",
+                "port",
+                "senior"
+            ],
+            "entity_signature": "LB:arrest:beirut port blast judge issues new:collective_faction",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beirut port blast judge issues new arrest warrants for former senior officials"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "dd644521-1525-401d-b0f8-6953039eed00",
+            "title": "Congress just made it harder to sell Nvidia chips",
+            "keywords": [
+                "bill",
+                "china",
+                "chip",
+                "congress",
+                "harder",
+                "just",
+                "mad",
+                "nvidia",
+                "sell"
+            ],
+            "entity_signature": "CN:US:china:cn:collective_faction",
+            "category": "National",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "7a18816b-1f09-4a20-bfae-94bf22c76c4e",
+            "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide",
+            "keywords": [
+                "carbon",
+                "death",
+                "ford",
+                "leak",
+                "link",
+                "monoxid",
+                "sued"
+            ],
+            "entity_signature": "2 deaths linked:civilians & impacted communities:civilians & impacted communities (families)",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "b6929c22-e297-4e27-a06e-06217a418357",
+            "title": "Microsoft CEO blasts AI labs for creating a",
+            "keywords": [
+                "ai",
+                "blast",
+                "cash",
+                "ceo",
+                "creat",
+                "crisi",
+                "cybersecur",
+                "lab",
+                "microsoft"
+            ],
+            "entity_signature": "Nadella:Satya:creating:cybersecurity crisis:leader",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "f137abb8-e6b6-4023-bdc8-67edb8cdf8c4",
+            "title": "The lawsuits are starting. When could we see more",
+            "keywords": [
+                "epstein",
+                "fil",
+                "lawsuit",
+                "see",
+                "start"
+            ],
+            "entity_signature": "Donald:Donald Trump:?:congress:files",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The lawsuits are starting. When could we see more Epstein files?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "6fc588f7-dda4-40d3-8bbb-54e9eeb5747f",
+            "title": "Linux 7.4 launches with HDMI 2.1 support for AMD",
+            "keywords": [
+                "amd",
+                "card",
+                "graphic",
+                "hdmi",
+                "launch",
+                "linux",
+                "support"
+            ],
+            "entity_signature": "hdmi 2.1 support:launches:linux 7.4",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "9d967dd3-1879-4d68-a0ce-3f9363bf4312",
+            "title": "The final images from NASA's Mars Odyssey orbiter",
+            "keywords": [
+                "crater",
+                "curios",
+                "explor",
+                "final",
+                "imag",
+                "includ",
+                "mar",
+                "nasa",
+                "odyssey",
+                "orbiter"
+            ],
+            "entity_signature": "explored:final images from nasa's mars odyssey orbiter include the crater curiosity:nasa",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T00:57:01.733532+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The final images from NASA's Mars Odyssey orbiter include the crater Curiosity explored"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "414a2c22-6ec1-4a4e-92c5-ed5e2ed33dc5",
+            "title": "Mahmood's immigration rules threaten future of",
+            "keywords": [
+                "academic",
+                "futur",
+                "immigra",
+                "mahmood",
+                "rul",
+                "scienc",
+                "threaten",
+                "warn"
+            ],
+            "entity_signature": "UK:mahmood's immigration:rules:scientific & research teams",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Mahmood's immigration rules threaten future of science in UK, academics warn"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "71d4d3bb-544b-4eb8-aff6-452a7837364f",
+            "title": "'They want to traumatise a generation': Iranians",
+            "keywords": [
+                "escalat",
+                "execu",
+                "genera",
+                "iranian",
+                "tell",
+                "tortur",
+                "traumatis",
+                "want"
+            ],
+            "entity_signature": "IR:civilians & impacted communities:civilians & impacted communities (detainees):detainees",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'They want to traumatise a generation': Iranians tell of escalating torture and executions"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "72eb897b-4fff-477a-be92-26de90139959",
+            "title": "War and Drought Escalate India's Farmer Suicide",
+            "keywords": [
+                "crisi",
+                "drought",
+                "escalat",
+                "farmer",
+                "india",
+                "suicid",
+                "war"
+            ],
+            "entity_signature": "IN:IR:conflict:economics:escalate",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "War and Drought Escalate India's Farmer Suicide Crisis"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "6ab47746-9ffa-4363-bbc6-972c132eb54e",
+            "title": "Man sentenced to jail in Japan after killing",
+            "keywords": [
+                "crush",
+                "hamster",
+                "jail",
+                "japan",
+                "kill",
+                "man",
+                "sentenc",
+                "video"
+            ],
+            "entity_signature": "JP:jail:japan:jp",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Man sentenced to jail in Japan after killing hamsters for 'crush videos'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "4096b1b2-a318-475a-83f7-aa4dacc39b53",
+            "title": "'We joke about dying while dancing': How Kyiv's",
+            "keywords": [
+                "danc",
+                "daryna",
+                "dying",
+                "help",
+                "jok",
+                "kyiv",
+                "scen",
+                "techno",
+                "war"
+            ],
+            "entity_signature": "RU:UA:conflict:dying:geopolitics",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'We joke about dying while dancing': How Kyiv's techno scene helps Daryna live with war"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "0ededc2a-cd30-48c2-bdda-5df5e8d5e5a6",
+            "title": "Macron to meet with Lebanese president in Beirut",
+            "keywords": [
+                "beirut",
+                "lebanes",
+                "macron",
+                "meet",
+                "president"
+            ],
+            "entity_signature": "FR:LB:Emmanuel:Emmanuel Macron:fr",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Macron to meet with Lebanese president in Beirut"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "c1731da7-7a1a-4447-8f75-a0b11f0b6184",
+            "title": "Are Israel's far-right media outlets and Nation",
+            "keywords": [
+                "attack",
+                "far",
+                "israel",
+                "law",
+                "media",
+                "nation",
+                "outlet",
+                "right",
+                "stat"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:?:are israel's far-right media outlets and nation state law under",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Are Israel's far-right media outlets and Nation State Law under attack?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "16811049-7e1f-4757-b002-6b0a70cc8264",
+            "title": "Palestine Weekly: New Israeli government talks",
+            "keywords": [
+                "attack",
+                "chang",
+                "continu",
+                "govern",
+                "israeli",
+                "new",
+                "palestin",
+                "talk",
+                "weekli"
+            ],
+            "entity_signature": "IL:PS:attacks:continue:diplomacy",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Palestine Weekly: New Israeli government talks change, but attacks continue"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "1b61c843-f424-4726-8dc8-878d59d57810",
+            "title": "NASA chief urges Space Force protection amid",
+            "keywords": [
+                "amid",
+                "asset",
+                "chief",
+                "forc",
+                "nasa",
+                "protec",
+                "spac",
+                "threaten"
+            ],
+            "entity_signature": "US:nasa:nasa chief:science",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "NASA chief urges Space Force protection amid 'threatening assets'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "636b03bf-b0ec-4534-b048-4f3391d36cf7",
+            "title": "Kharge, Rahul write to Modi seeking debate on",
+            "keywords": [
+                "debat",
+                "kharg",
+                "modi",
+                "rahul",
+                "right",
+                "seek",
+                "session",
+                "sir",
+                "tribal",
+                "winter"
+            ],
+            "entity_signature": "Modi:Narendra:debate:india regional stakeholders:kharge, rahul write to modi",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Kharge, Rahul write to Modi seeking debate on tribal rights, SIR in Winter Session"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "1cffe728-30ed-455a-89ba-49a81a6200b4",
+            "title": "A Ban on Chinese Cars Challenges U.S. Automakers",
+            "keywords": [
+                "affordabl",
+                "alternativ",
+                "automaker",
+                "ban",
+                "build",
+                "car",
+                "challeng",
+                "chines"
+            ],
+            "entity_signature": "CN:US:a:ban:china",
+            "category": "Business",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "4a5783f3-5992-4f77-97a3-951cb432cfb2",
+            "title": "'Asking questions is a crime now': Rahul Gandhi",
+            "keywords": [
+                "ask",
+                "block",
+                "crim",
+                "gandhi",
+                "now",
+                "parlia",
+                "queri",
+                "ques",
+                "rahul"
+            ],
+            "entity_signature": "blocked:blocked in parliament:collective_faction",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Asking questions is a crime now': Rahul Gandhi says queries blocked in Parliament"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "9baf00e2-4ee1-4347-be25-e45c27ea3289",
+            "title": "Parliament Winter Session LIVE: Rijiju says",
+            "keywords": [
+                "away",
+                "discussion",
+                "issu",
+                "member",
+                "opposi",
+                "parlia",
+                "protest",
+                "right",
+                "rijiju",
+                "run"
+            ],
+            "entity_signature": "collective_faction:india regional stakeholders:parliament",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "22f82849-bd47-47b7-92dc-ac17134f4c48",
+            "title": "Congress submits Uttar Pradesh wishlist to SP",
+            "keywords": [
+                "akhilesh",
+                "congress",
+                "deal",
+                "likeli",
+                "pradesh",
+                "seat",
+                "shar",
+                "soon",
+                "submit",
+                "uttar"
+            ],
+            "entity_signature": "congress:congress submits uttar pradesh wishlist to sp, akhilesh yadav says seat-sharing deal likely soon:diplomacy",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Congress submits Uttar Pradesh wishlist to SP, Akhilesh Yadav says seat-sharing deal likely soon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "23ee57e9-3f46-499c-a2ca-f04719d4e3db",
+            "title": "Sensex, Nifty open flat as crude oil prices hover",
+            "keywords": [
+                "around",
+                "barrel",
+                "crud",
+                "flat",
+                "hover",
+                "nifti",
+                "oil",
+                "open",
+                "per",
+                "pric"
+            ],
+            "entity_signature": "IN:economics:economy:flat as crude oil prices hover around $90 per barrel",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sensex, Nifty open flat as crude oil prices hover around $90 per barrel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "2db37e41-9006-49bd-a882-cf52313cb194",
+            "title": "Draft guidelines on social media curbs for",
+            "keywords": [
+                "children",
+                "consider",
+                "curb",
+                "draft",
+                "finalis",
+                "guidelin",
+                "media",
+                "ncpcr",
+                "social",
+                "stakeholder"
+            ],
+            "entity_signature": "IN:children:civilians & impacted communities:civilians & impacted communities (children)",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "56070985-8c1c-41af-ac18-0540cde7c310",
+            "title": "Shooter in Balaji Telefilms office firing case",
+            "keywords": [
+                "balaji",
+                "cas",
+                "casino",
+                "fir",
+                "goa",
+                "guwahati",
+                "held",
+                "offic",
+                "shoot",
+                "shooter"
+            ],
+            "entity_signature": "case, goa casino shooting held:firing:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Shooter in Balaji Telefilms office firing case, Goa Casino shooting held from Guwahati"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "2bc3d8c3-45e8-485c-bc20-453cb83d5af7",
+            "title": "Stalin seeks action against those who 'pressured'",
+            "keywords": [
+                "action",
+                "complaint",
+                "harass",
+                "ias",
+                "mla",
+                "officer",
+                "pressur",
+                "seek",
+                "settl",
+                "stalin"
+            ],
+            "entity_signature": "action:commission:court",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-22T07:24:12.275100+00:00",
+            "last_seen": "2026-12-22T07:24:12.275100+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Stalin seeks action against those who 'pressured' IAS officer to settle harassment complaint against TVK MLA"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
         {
             "arc_id": "28ff5b7f-1384-4330-80c5-20880e693bb9",
             "title": "Unrest challenges Lebanese government's pledge to",
@@ -43,43 +1645,6 @@
             ]
         },
         {
-            "arc_id": "19049890-88b0-4b68-836d-a6d2aad53ece",
-            "title": "US believes Russia was behind Serbia explosives",
-            "keywords": [
-                "behind",
-                "believ",
-                "blast",
-                "explosiv",
-                "factori",
-                "report",
-                "russia",
-                "serbia"
-            ],
-            "entity_signature": "RS:RU:US:geopolitics:military",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-19T20:28:43.563715+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 5,
-            "chapter_titles": [
-                "US believes Russia was behind Serbia explosives factory blast, report says",
-                "US suspects Russia was behind deadly Serbia factory explosion",
-                "US believes Russia was behind Serbia explosives factory blast",
-                "EU sends experts to Serbia to help investigate explosives factory blasts",
-                "Russia accused of involvement in deadly Serbia factory blasts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "France 24",
-                "SCMP",
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "4a39642a-9a34-4c95-b765-7fd6cd1e7c2a",
             "title": "Egypt signs agreement with Board of Peace, Gaza",
             "keywords": [
@@ -111,99 +1676,6 @@
             "sources_involved": [
                 "Al Jazeera",
                 "BBC Middle East",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "9770753d-6a90-4180-996d-6a96137194f7",
-            "title": "German states back commission to assess possible",
-            "keywords": [
-                "afd",
-                "assess",
-                "back",
-                "ban",
-                "commission",
-                "german",
-                "possibl"
-            ],
-            "entity_signature": "DE:back:collective_faction:commission",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-18T13:11:22.346230+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "German states back commission to assess possible AfD ban",
-                "German states back commission to assess possible ban on far-right AfD"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "411fbbca-e8d7-4bb1-bf37-6ed8ebe675a2",
-            "title": "Trump says a meeting with North Korean leader",
-            "keywords": [
-                "arrang",
-                "korean",
-                "leader",
-                "meet",
-                "north",
-                "trump"
-            ],
-            "entity_signature": "KP:Donald:Donald Trump:kp:leader",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-19T01:30:09.834407+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Trump says a meeting with North Korean leader will be arranged next year",
-                "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
-            "title": "Russia suspends rail traffic on Kerch bridge",
-            "keywords": [
-                "bridg",
-                "kerch",
-                "latest",
-                "rail",
-                "russia",
-                "strik",
-                "suspend",
-                "traffic",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:conflict:ru:russia",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
-                "Ukraine strikes Crimea bridge again"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24",
                 "The Guardian"
             ]
         },
@@ -270,127 +1742,6 @@
             ]
         },
         {
-            "arc_id": "7932442d-f86e-492c-97b3-eb055cc5368f",
-            "title": "Equatorial Guinea could send man deported by US",
-            "keywords": [
-                "back",
-                "deport",
-                "equatorial",
-                "eritrea",
-                "guinea",
-                "man",
-                "send"
-            ],
-            "entity_signature": "US:equatorial guinea could send man deported by us back to eritrea, un:sovereign_stakeholder:un",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-18T22:17:35.710621+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e751fd8a-0d87-4614-99c1-2a323efb9811",
-            "title": "Romania accuses Russia of attacking three cargo",
-            "keywords": [
-                "accus",
-                "attack",
-                "cargo",
-                "countri",
-                "nato",
-                "romania",
-                "russia",
-                "ship",
-                "three",
-                "water"
-            ],
-            "entity_signature": "EU:RO:RU:attacking:eu",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-19T17:30:14.762998+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "117310c9-93c9-40eb-8a43-768bdee9f7ad",
-            "title": "Let's dance! Calls grow for South Korea to shake",
-            "keywords": [
-                "ban",
-                "call",
-                "club",
-                "danc",
-                "grow",
-                "korea",
-                "shak",
-                "small",
-                "south"
-            ],
-            "entity_signature": "KR:ban:kr:legislation",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-20T02:09:14.421496+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Let's dance! Calls grow for South Korea to shake up small-club dancing ban"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "0ae6c4e1-ba95-49e8-bfbf-a0e0e049cc24",
-            "title": "A Mine Blast That Killed Dozens, After Weeks of",
-            "keywords": [
-                "blast",
-                "dozen",
-                "kill",
-                "min",
-                "warn",
-                "worker"
-            ],
-            "entity_signature": "IN:dozens,:in:india",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-20T15:04:29.582870+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "9a0f9e2e-3c29-411a-bc62-100dd124985e",
             "title": "Investigation reveals French students sent to",
             "keywords": [
@@ -418,100 +1769,6 @@
             "peak_velocity": 0.4,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "f19821c6-db4f-4440-b312-5fcb26e4bd87",
-            "title": "Toddler at centre of one of Australia's biggest",
-            "keywords": [
-                "australia",
-                "biggest",
-                "cas",
-                "centr",
-                "cold",
-                "coroner",
-                "dead",
-                "one",
-                "rul",
-                "toddler"
-            ],
-            "entity_signature": "AU:au:australia:australia sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T01:52:10.333804+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "ecf80d40-3717-4333-bff6-708c724a5d23",
-            "title": "India's New Rules Led Meta to Remove 5.4 Million",
-            "keywords": [
-                "india",
-                "led",
-                "media",
-                "meta",
-                "million",
-                "new",
-                "post",
-                "remov",
-                "rul",
-                "social"
-            ],
-            "entity_signature": "IN:in:india:india's new",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "India's New Rules Led Meta to Remove 5.4 Million Social Media Posts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "392a1dee-0911-4db0-883e-fbaa8f80768f",
-            "title": "Thai police launch trafficking probe as 240",
-            "keywords": [
-                "foreigner",
-                "found",
-                "island",
-                "launch",
-                "polic",
-                "prob",
-                "thai",
-                "traffick"
-            ],
-            "entity_signature": "MY:TH:collective_faction:judicial & investigative bodies:judicial & investigative bodies (police)",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Thai police launch trafficking probe as 240 foreigners found on islands"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
             ]
         },
         {
@@ -545,217 +1802,6 @@
             ]
         },
         {
-            "arc_id": "fd25bce2-e4e7-4878-ba13-d0f4e5afd20d",
-            "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-            "keywords": [
-                "aged",
-                "die",
-                "egyptian",
-                "king",
-                "moham",
-                "mounir",
-                "pop"
-            ],
-            "entity_signature": "EG:aged 72:dies:eg",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "King of Egyptian pop Mohamed Mounir dies aged 72"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "ae3ccbec-52f1-4ed6-8f25-929ae3e87ccd",
-            "title": "Anglo American mine's toxic spill into Chilean",
-            "keywords": [
-                "american",
-                "anglo",
-                "chilean",
-                "creat",
-                "crisi",
-                "environmental",
-                "min",
-                "river",
-                "spill",
-                "toxic"
-            ],
-            "entity_signature": "CL:US:anglo american mine's toxic spill into chilean river:chile:cl",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Anglo American mine's toxic spill into Chilean river creates environmental crisis"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "2e1e4602-7575-45dc-a99b-d68d87949b6a",
-            "title": "UK man who raped wife in Pelicot-like case given",
-            "keywords": [
-                "cas",
-                "given",
-                "lif",
-                "lik",
-                "man",
-                "pelicot",
-                "rap",
-                "sentenc",
-                "wif"
-            ],
-            "entity_signature": "UK:judge:judicial & investigative bodies:judicial & investigative bodies (judge)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK man who raped wife in Pelicot-like case given life sentence"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "66be9954-08ea-4d6f-9dfd-42a285c232d0",
-            "title": "EU and UK agree to suspend tariffs on each",
-            "keywords": [
-                "agree",
-                "ev",
-                "export",
-                "suspend",
-                "tariff"
-            ],
-            "entity_signature": "CN:EU:UK:agree:china",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "EU and UK agree to suspend tariffs on each other's EV exports"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "380b4d70-e12e-4fe3-adab-5d56a810b650",
-            "title": "Polish authorities arrest four for alleged",
-            "keywords": [
-                "alleg",
-                "arrest",
-                "authoriti",
-                "behalf",
-                "four",
-                "polish",
-                "russia",
-                "sabotag"
-            ],
-            "entity_signature": "PL:RU:arrest:four:justice",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Polish authorities arrest four for alleged sabotage on behalf of Russia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "c3eca747-ecc8-4a24-a8a2-b28c150549d7",
-            "title": "Iran's Military Has Seized the Country's Oil",
-            "keywords": [
-                "countri",
-                "fund",
-                "iran",
-                "machin",
-                "militari",
-                "oil",
-                "seiz",
-                "war",
-                "wealth"
-            ],
-            "entity_signature": "IR:collective_faction:conflict:country's oil wealth",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran's Military Has Seized the Country's Oil Wealth to Fund a War Machine"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "7531e27e-aa91-48f3-b861-6fd6eab2064f",
-            "title": "Trump calls Taiwan chips 'made in China,' raising",
-            "keywords": [
-                "call",
-                "china",
-                "chip",
-                "mad",
-                "polici",
-                "ques",
-                "rais",
-                "taiwan",
-                "trump"
-            ],
-            "entity_signature": "CN:TW:US:Donald:Donald Trump",
-            "category": "National",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
             "arc_id": "98a8f988-ba06-4609-b1f0-2b4b4fc2f2c8",
             "title": "NEET aspirant, 19, dies at PMCH after alleged",
             "keywords": [
@@ -785,38 +1831,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "9dcfa27d-9715-454a-b50c-22a3eaa27025",
-            "title": "Atal Pension Yojana crosses 10 crore enrolments",
-            "keywords": [
-                "account",
-                "amount",
-                "appli",
-                "atal",
-                "benefit",
-                "check",
-                "cror",
-                "cross",
-                "enrol",
-                "open"
-            ],
-            "entity_signature": "IN:account:check who can apply, pension amount, benefits and steps:citizens",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Atal Pension Yojana crosses 10 crore enrolments; Check who can apply, pension amount, benefits and steps to open account"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
             ]
         },
         {
@@ -1008,37 +2022,6 @@
             ]
         },
         {
-            "arc_id": "0858db27-3f36-4807-9471-cc59f2ec75dc",
-            "title": "US Congress passes AI chip export restrictions in",
-            "keywords": [
-                "ai",
-                "chip",
-                "congress",
-                "export",
-                "nvidia",
-                "pass",
-                "restric",
-                "scandal",
-                "wak"
-            ],
-            "entity_signature": "CN:US:ai chip export restrictions:china:cn",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
             "arc_id": "6346bf6c-f1b9-4e7f-83be-1e290512dc59",
             "title": "Iran's Revolutionary Guards says they struck US",
             "keywords": [
@@ -1066,37 +2049,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Reuters"
-            ]
-        },
-        {
-            "arc_id": "c2980f98-3974-4f10-9d78-dcad6e984325",
-            "title": "Robots build solar farms as US solar power growth",
-            "keywords": [
-                "build",
-                "fac",
-                "farm",
-                "growth",
-                "labor",
-                "power",
-                "robot",
-                "shortag",
-                "solar"
-            ],
-            "entity_signature": "US:build:climate:robots",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Robots build solar farms as US solar power growth faces labor shortage"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Ars Technica"
             ]
         },
         {
@@ -1247,159 +2199,6 @@
             ]
         },
         {
-            "arc_id": "98ec7e4d-725b-4d2e-b15f-f04de986e08a",
-            "title": "Ukrainians in 'tormented city' see life upended",
-            "keywords": [
-                "citi",
-                "lif",
-                "russian",
-                "see",
-                "strik",
-                "torment",
-                "ukrainian",
-                "upend"
-            ],
-            "entity_signature": "RU:UA:ru:russia:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukrainians in 'tormented city' see life upended by Russian strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "457c33d9-7558-48b2-ad3a-34e7a00aee65",
-            "title": "Two polar bears killed in Iceland after rare",
-            "keywords": [
-                "bear",
-                "countri",
-                "iceland",
-                "kill",
-                "polar",
-                "rar",
-                "sight",
-                "two"
-            ],
-            "entity_signature": "europe regional stakeholders:iceland:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two polar bears killed in Iceland after rare sighting in country"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "beacee4f-d58f-4c0e-8a33-5061a1f15af5",
-            "title": "Israeli strikes in Gaza kill seven, health",
-            "keywords": [
-                "board",
-                "eisenkot",
-                "gaza",
-                "health",
-                "israeli",
-                "kill",
-                "meet",
-                "official",
-                "peac",
-                "say"
-            ],
-            "entity_signature": "IL:PS:collective_faction:diplomacy:gaza kill seven, health officials say,",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "6928ce8c-b2d6-4fd7-8d7a-064d7153edbc",
-            "title": "Hormuz ship attacks reach new weekly record",
-            "keywords": [
-                "attack",
-                "hormuz",
-                "new",
-                "reach",
-                "record",
-                "ship",
-                "weekli"
-            ],
-            "entity_signature": "attacks:hormuz ship:middle east regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hormuz ship attacks reach new weekly record"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "098c1fe7-11a6-414a-9894-6a5f506de9cc",
-            "title": "Beirut port blast judge issues new arrest",
-            "keywords": [
-                "arrest",
-                "beirut",
-                "blast",
-                "former",
-                "issu",
-                "judg",
-                "new",
-                "official",
-                "port",
-                "senior"
-            ],
-            "entity_signature": "LB:arrest:beirut port blast judge issues new:collective_faction",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beirut port blast judge issues new arrest warrants for former senior officials"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
             "arc_id": "0f9d3250-872a-474b-95d7-b99dc8a184d1",
             "title": "Iraq condemns drone strike amid suspicion of",
             "keywords": [
@@ -1460,185 +2259,6 @@
             ]
         },
         {
-            "arc_id": "dd644521-1525-401d-b0f8-6953039eed00",
-            "title": "Congress just made it harder to sell Nvidia chips",
-            "keywords": [
-                "bill",
-                "china",
-                "chip",
-                "congress",
-                "harder",
-                "just",
-                "mad",
-                "nvidia",
-                "sell"
-            ],
-            "entity_signature": "CN:US:china:cn:collective_faction",
-            "category": "National",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "7a18816b-1f09-4a20-bfae-94bf22c76c4e",
-            "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide",
-            "keywords": [
-                "carbon",
-                "death",
-                "ford",
-                "leak",
-                "link",
-                "monoxid",
-                "sued"
-            ],
-            "entity_signature": "2 deaths linked:civilians & impacted communities:civilians & impacted communities (families)",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "b6929c22-e297-4e27-a06e-06217a418357",
-            "title": "Microsoft CEO blasts AI labs for creating a",
-            "keywords": [
-                "ai",
-                "blast",
-                "cash",
-                "ceo",
-                "creat",
-                "crisi",
-                "cybersecur",
-                "lab",
-                "microsoft"
-            ],
-            "entity_signature": "Nadella:Satya:creating:cybersecurity crisis:leader",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "f137abb8-e6b6-4023-bdc8-67edb8cdf8c4",
-            "title": "The lawsuits are starting. When could we see more",
-            "keywords": [
-                "epstein",
-                "fil",
-                "lawsuit",
-                "see",
-                "start"
-            ],
-            "entity_signature": "Donald:Donald Trump:?:congress:files",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The lawsuits are starting. When could we see more Epstein files?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "6fc588f7-dda4-40d3-8bbb-54e9eeb5747f",
-            "title": "Linux 7.4 launches with HDMI 2.1 support for AMD",
-            "keywords": [
-                "amd",
-                "card",
-                "graphic",
-                "hdmi",
-                "launch",
-                "linux",
-                "support"
-            ],
-            "entity_signature": "hdmi 2.1 support:launches:linux 7.4",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "9d967dd3-1879-4d68-a0ce-3f9363bf4312",
-            "title": "The final images from NASA's Mars Odyssey orbiter",
-            "keywords": [
-                "crater",
-                "curios",
-                "explor",
-                "final",
-                "imag",
-                "includ",
-                "mar",
-                "nasa",
-                "odyssey",
-                "orbiter"
-            ],
-            "entity_signature": "explored:final images from nasa's mars odyssey orbiter include the crater curiosity:nasa",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-22T00:57:01.733532+00:00",
-            "last_seen": "2026-12-22T00:57:01.733532+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The final images from NASA's Mars Odyssey orbiter include the crater Curiosity explored"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
             "arc_id": "79eaaf25-d535-4a23-bfb0-57001c72d2ec",
             "title": "Union Home Secretary to take meeting of five",
             "keywords": [
@@ -1668,40 +2288,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "f784991d-f521-4056-af52-db08e2c15470",
-            "title": "US Senate passes export-control legislation amid",
-            "keywords": [
-                "amid",
-                "concern",
-                "control",
-                "export",
-                "legisla",
-                "nvidia",
-                "pass",
-                "senat"
-            ],
-            "entity_signature": "US:collective_faction:congress:export-control legislation",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-20T22:42:40.863482+00:00",
-            "last_seen": "2026-12-21T18:08:39.572123+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "US Senate passes export-control legislation amid Nvidia concerns",
-                "US Senate passes new chip export controls",
-                "US Senate passes export-control bill amid Nvidia concerns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters",
-                "TechCrunch",
-                "The Guardian"
             ]
         },
         {
@@ -2509,580 +3095,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Verge"
-            ]
-        },
-        {
-            "arc_id": "d1fa13a9-3823-4af9-8392-1a2a83994bb3",
-            "title": "After Food Stamp Cuts, Everyone Is Asking This",
-            "keywords": [
-                "ask",
-                "cut",
-                "everyon",
-                "food",
-                "grocer",
-                "help",
-                "stamp"
-            ],
-            "entity_signature": ", everyone is asking this grocer:after food stamp:cuts",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-20T15:04:29.582870+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "3de58271-7451-4b8d-8d27-916270ef202e",
-            "title": "Hochul Vetoes Plug-In Solar Bill Over Safety",
-            "keywords": [
-                "bill",
-                "concern",
-                "hochul",
-                "plug",
-                "safeti",
-                "solar",
-                "veto"
-            ],
-            "entity_signature": "climate:hochul:legislation",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-20T19:28:14.862335+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "6eb016e1-7641-4a2d-b62c-6c0e9b6a7329",
-            "title": "Shots fired at Hezbollah supporters in Beirut, at",
-            "keywords": [
-                "beirut",
-                "fir",
-                "hezbollah",
-                "kill",
-                "least",
-                "shot",
-                "supporter"
-            ],
-            "entity_signature": "LB:collective_faction:fired:fired at hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-20T22:42:40.863482+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Shots fired at Hezbollah supporters in Beirut, at least 1 killed"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "b42a388e-5c2d-4f10-b0d0-092ee4aaa791",
-            "title": "Struggling to restart an old habit? Sign up for",
-            "keywords": [
-                "guid",
-                "habit",
-                "kit",
-                "lif",
-                "old",
-                "restart",
-                "sign",
-                "struggl",
-                "try"
-            ],
-            "entity_signature": "north america regional stakeholders:sign:sovereign_stakeholder",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-20T22:42:40.863482+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "0ffb65c8-8104-4415-9c35-4bf14c2bdd18",
-            "title": "'Dune' director says 'there's no AI in the film'",
-            "keywords": [
-                "ai",
-                "director",
-                "dun",
-                "film"
-            ],
-            "entity_signature": "dune' director says 'there's no ai in the film:north america regional stakeholders:sovereign_stakeholder",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-20T22:42:40.863482+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Dune' director says 'there's no AI in the film'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "e98281e7-8919-4fea-88b0-cf3821ca10a7",
-            "title": "SpaceX delays Starship rocket launch after major",
-            "keywords": [
-                "attempt",
-                "delay",
-                "fresh",
-                "fuel",
-                "launch",
-                "leak",
-                "major",
-                "monday",
-                "plan",
-                "rocket"
-            ],
-            "entity_signature": "india regional stakeholders:launch:spacex",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-21T01:52:10.333804+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "SpaceX delays Starship rocket launch after major fuel leak, plans fresh attempt on Monday"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "502f4030-4026-4783-b5f8-f4b93f8ee03d",
-            "title": "Frankie Valli, the Four Seasons singer who",
-            "keywords": [
-                "aged",
-                "boy",
-                "die",
-                "four",
-                "franki",
-                "inspir",
-                "jersey",
-                "musical",
-                "season",
-                "singer"
-            ],
-            "entity_signature": "US:aged 92:dies:frankie valli, the four seasons singer who inspired jersey boys musical,",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "65c3ed20-6028-4e8a-9c90-f06ec2fe35a0",
-            "title": "Thailand rescues 240 migrants from island camps",
-            "keywords": [
-                "camp",
-                "human",
-                "island",
-                "migrant",
-                "prob",
-                "rescu",
-                "ring",
-                "thailand",
-                "traffick"
-            ],
-            "entity_signature": "TH:civilians & impacted communities:civilians & impacted communities (migrants):human trafficking ring",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Thailand rescues 240 migrants from island camps, probes human trafficking ring"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "f5d6232b-f027-4c52-9073-39d137e359d8",
-            "title": "'Extremely serious': Anglo American mine still",
-            "keywords": [
-                "american",
-                "anglo",
-                "chil",
-                "contaminat",
-                "extremeli",
-                "min",
-                "official",
-                "river",
-                "seriou",
-                "spill"
-            ],
-            "entity_signature": "CL:UK:US:chile:cl",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Extremely serious': Anglo American mine still spilling contaminated water into Chile river, official says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "25b56944-17ea-4c08-be80-dd61fe4535c5",
-            "title": "Man arrested after knifepoint robbery at Hong",
-            "keywords": [
-                "arrest",
-                "hong",
-                "jewelleri",
-                "knifepoint",
-                "kong",
-                "man",
-                "robberi",
-                "shop"
-            ],
-            "entity_signature": "arrested:asia-pacific regional stakeholders:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Man arrested after knifepoint robbery at Hong Kong jewellery shop"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "c917e70c-4ed8-4e29-af0c-9fd25ddd7c02",
-            "title": "US chip row damaged Singapore's reputation",
-            "keywords": [
-                "chip",
-                "damag",
-                "minister",
-                "reputa",
-                "row",
-                "singapor"
-            ],
-            "entity_signature": "SG:US:nvidia:sg:singapore",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US chip row damaged Singapore's reputation, minister says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "6c15e3ce-7aad-4724-b2f4-5ab52ff3a931",
-            "title": "Mainland Chinese applicants cry foul over HKU's",
-            "keywords": [
-                "admission",
-                "applicant",
-                "chines",
-                "cry",
-                "foul",
-                "hku",
-                "mainland",
-                "minut",
-                "onlin",
-                "test"
-            ],
-            "entity_signature": "CN:china:china sovereign authorities:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mainland Chinese applicants cry foul over HKU's 'last minute' online admission test"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "a96307d7-6a84-4ed3-b755-2b1e8caffc58",
-            "title": "Iran's security establishment is taking over",
-            "keywords": [
-                "cover",
-                "establish",
-                "iran",
-                "los",
-                "ration",
-                "secur",
-                "tak"
-            ],
-            "entity_signature": "IR:US:cover:ir:iran",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran's security establishment is taking over rationing and losing cover"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "b802e735-7de3-4dd8-a083-809fb822f2d5",
-            "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-            "keywords": [
-                "ai",
-                "astra",
-                "chat",
-                "forever",
-                "gpt",
-                "kill",
-                "privaci"
-            ],
-            "entity_signature": "has ai:killed:middle east regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Chat GPT-6.3 Astra: Has AI killed privacy forever?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "10009082-77c3-494e-80fe-8180cbd82bfc",
-            "title": "OpenAI says an experimental AI model unexpectedly",
-            "keywords": [
-                "ai",
-                "daughter",
-                "experimental",
-                "model",
-                "openai",
-                "poetri",
-                "train",
-                "unexpect",
-                "wrot"
-            ],
-            "entity_signature": "north america regional stakeholders:openai:openai says an experimental ai model unexpectedly trained a 'daughter' and wrote poetry",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "f5cbeb73-9a4e-491f-83d4-7f85d35b158e",
-            "title": "Frankie Valli, frontman of Four Seasons and",
-            "keywords": [
-                "behind",
-                "boy",
-                "die",
-                "four",
-                "franki",
-                "frontman",
-                "inspira",
-                "jersey",
-                "musical",
-                "season"
-            ],
-            "entity_signature": "92:dies:frankie valli, frontman of four seasons and inspiration behind jersey boys musical,",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "f110cbfa-f358-4769-bd4c-aa34894f9e4a",
-            "title": "U.K. Police Warn of 'Global Threat' of Drug Rape",
-            "keywords": [
-                "drug",
-                "global",
-                "network",
-                "polic",
-                "rap",
-                "threat",
-                "warn"
-            ],
-            "entity_signature": "UK:collective_faction:health:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "U.K. Police Warn of 'Global Threat' of Drug Rape Networks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "4157d028-3b55-41c0-bca8-1c8703e7403c",
-            "title": "Supreme Court refuses plea to end 32-week",
-            "keywords": [
-                "back",
-                "court",
-                "end",
-                "karnataka",
-                "order",
-                "plea",
-                "pregnanci",
-                "refus",
-                "suprem"
-            ],
-            "entity_signature": "backs:collective_faction:governance",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Supreme Court refuses plea to end 32-week pregnancy, backs Karnataka HC order"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "2513fbf2-e0c3-4c83-aa50-71ecbf00e087",
-            "title": "Four killed after speeding tipper hits",
-            "keywords": [
-                "autorickshaw",
-                "avanigadda",
-                "district",
-                "four",
-                "hit",
-                "kill",
-                "krishna",
-                "near",
-                "speed",
-                "tipper"
-            ],
-            "entity_signature": "four:india regional stakeholders:judicial & investigative bodies",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-21T08:28:24.369065+00:00",
-            "last_seen": "2026-12-21T08:28:24.369065+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Four killed after speeding tipper hits autorickshaw near Avanigadda in Krishna district"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
             ]
         }
     ],
