@@ -1,19 +1,20 @@
 {
-  "lastUpdated": "2026-12-24T01:41:48.692952+00:00",
+  "lastUpdated": "2026-12-24T08:21:55.764557+00:00",
   "total": 30,
   "episodes": [
     {
       "id": "tp_Ghu6Od2nCuA",
-      "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "podcast": "Lex Fridman Podcast",
       "channel": "Lex Fridman Podcast",
       "podcastLogo": "LF",
       "tier": "flagship",
       "guest": "",
       "topics": [
+        "Future of Work",
         "Artificial Intelligence"
       ],
-      "theme": "Explores strategic perspectives and key developments concerning anthropic & the future of ai: claude, claude code, programming & agents.",
+      "theme": "How organizations orchestrate hybrid teams composed of human knowledge workers and autonomous AI agents.",
       "imageUrl": "https://i.ytimg.com/vi/Ghu6Od2nCuA/maxresdefault.jpg",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
@@ -50,7 +51,7 @@
     },
     {
       "id": "tp_v1X9Fqs5a14",
-      "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money | Lex Fridman Podcast #505",
+      "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "podcast": "Lex Fridman Podcast",
       "channel": "Lex Fridman Podcast",
       "podcastLogo": "LF",
@@ -59,7 +60,7 @@
       "topics": [
         "Ideas & Culture"
       ],
-      "theme": "Explores strategic perspectives and key developments concerning gta 6, crime, jewel heists, prison, corrupt cops, mafia, miami & money.",
+      "theme": "Explores strategic perspectives and key developments concerning gta 6 and the biggest jewelry thief in us history.",
       "imageUrl": "https://i.ytimg.com/vi/v1X9Fqs5a14/maxresdefault.jpg",
       "thumbnail": "https://i.ytimg.com/vi/v1X9Fqs5a14/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
@@ -68,12 +69,12 @@
       "date": "1mo ago",
       "duration": "3:21:14",
       "views": "",
-      "category": "Ideas & Culture",
+      "category": "Philosophy & Ideas",
       "resonant_news": []
     },
     {
       "id": "tp_QtqM8g6kbTo",
-      "title": "What Will We Drive in 10 Years? | Actually Possible | TED",
+      "title": "Why Your Flying Car Will Be Electric | Actually Possible | TED",
       "podcast": "TED",
       "channel": "TED",
       "podcastLogo": "TED",
@@ -82,7 +83,7 @@
       "topics": [
         "Ideas & Culture"
       ],
-      "theme": "Explores strategic perspectives and key developments concerning what will we drive in 10 years?.",
+      "theme": "Explores strategic perspectives and key developments concerning why your flying car will be electric.",
       "imageUrl": "https://i.ytimg.com/vi/QtqM8g6kbTo/maxresdefault.jpg",
       "thumbnail": "https://i.ytimg.com/vi/QtqM8g6kbTo/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=QtqM8g6kbTo",
@@ -211,26 +212,7 @@
       "duration": "2:27:11",
       "views": "",
       "category": "Science & Health",
-      "resonant_news": [
-        {
-          "id": "npr-national-5-8463",
-          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-          "source": "NPR News",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-          "relevance": 0.215,
-          "resonance_score": 0.215
-        },
-        {
-          "id": "guardian-asia-5-2443",
-          "title": "China confirms first Mers virus cases since 2015, including one death",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-          "relevance": 0.213,
-          "resonance_score": 0.213
-        }
-      ]
+      "resonant_news": []
     },
     {
       "id": "tp_ik6DgIshP5w",
@@ -324,7 +306,16 @@
       "category": "Business & Economy",
       "resonant_news": [
         {
-          "id": "arstechnica-5-2907",
+          "id": "scmp-asia-1-8639",
+          "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+          "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+          "relevance": 0.414,
+          "resonance_score": 0.414
+        },
+        {
+          "id": "arstechnica-5-3457",
           "title": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\"",
           "source": "Ars Technica",
           "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
@@ -333,16 +324,25 @@
           "resonance_score": 0.22
         },
         {
-          "id": "ht-business-3-1856",
-          "title": "The year record exports couldn't fix China's broader economic troubles",
-          "source": "HT Business",
-          "link": "https://www.hindustantimes.com/business/the-year-record-exports-couldn-t-fix-china-s-broader-economic-troubles-101798009115878.html",
-          "url": "https://www.hindustantimes.com/business/the-year-record-exports-couldn-t-fix-china-s-broader-economic-troubles-101798009115878.html",
-          "relevance": 0.22,
-          "resonance_score": 0.22
+          "id": "npr-national-0-6214",
+          "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "relevance": 0.213,
+          "resonance_score": 0.213
         },
         {
-          "id": "ht-business-1-2497",
+          "id": "guardian-eu-1-9108",
+          "title": "Denmark's 'aggressive' green targets not holding back economy, says minister",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+          "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+          "relevance": 0.232,
+          "resonance_score": 0.232
+        },
+        {
+          "id": "ht-business-5-2754",
           "title": "Stock market holiday 2027: When is the stock market closed in 2027? Complete schedule for traders and investors",
           "source": "HT Business",
           "link": "https://www.hindustantimes.com/business/stock-market-holiday-2027-when-is-the-stock-market-closed-in-2027-complete-schedule-for-traders-and-investors-muhurat-trading-sensex-nifty-101798011271050.html",
@@ -399,34 +399,16 @@
       "category": "AI & Tech",
       "resonant_news": [
         {
-          "id": "aljazeera-4-1648",
-          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-          "relevance": 0.151,
-          "resonance_score": 0.151
-        },
-        {
-          "id": "guardian-eu-5-7941",
-          "title": "For two years Trump has bullied Europe – but as I learned in Washington DC, the worst may be over | Paul Taylor",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-has-bullied-europe-for-two-years-but-as-i-learned-in-washington-the-worst-may-be-over",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-has-bullied-europe-for-two-years-but-as-i-learned-in-washington-the-worst-may-be-over",
-          "relevance": 0.169,
-          "resonance_score": 0.169
-        },
-        {
-          "id": "scmp-asia-5-835",
+          "id": "guardian-eu-2-1342",
           "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-          "source": "SCMP",
-          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-          "relevance": 0.232,
-          "resonance_score": 0.232
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "relevance": 0.216,
+          "resonance_score": 0.216
         },
         {
-          "id": "theverge-0-8079",
+          "id": "theverge-0-5920",
           "title": "SpaceX says it deliberately slowed Starlink in Ukraine 'to prevent misuse'",
           "source": "The Verge",
           "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
@@ -435,16 +417,7 @@
           "resonance_score": 0.162
         },
         {
-          "id": "france24-eu-5-7114",
-          "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-          "source": "France 24",
-          "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-          "relevance": 0.15,
-          "resonance_score": 0.15
-        },
-        {
-          "id": "nyt-business-1-594",
+          "id": "nyt-business-1-2190",
           "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
           "source": "NYT Business",
           "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
@@ -453,7 +426,7 @@
           "resonance_score": 0.216
         },
         {
-          "id": "nyt-asia-0-595",
+          "id": "nyt-asia-0-1145",
           "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
           "source": "New York Times",
           "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
@@ -462,7 +435,16 @@
           "resonance_score": 0.15
         },
         {
-          "id": "nyt-world-0-956",
+          "id": "bbc-world-0-6567",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "relevance": 0.183,
+          "resonance_score": 0.183
+        },
+        {
+          "id": "nyt-world-0-7398",
           "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin's Sights",
           "source": "New York Times",
           "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
@@ -471,31 +453,22 @@
           "resonance_score": 0.307
         },
         {
-          "id": "bbc-world-0-3997",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-          "source": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "relevance": 0.186,
-          "resonance_score": 0.186
-        },
-        {
-          "id": "bbc-europe-0-4976",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "source": "BBC Europe",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "relevance": 0.15,
-          "resonance_score": 0.15
-        },
-        {
-          "id": "france24-eu-0-6893",
+          "id": "france24-eu-1-695",
           "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
           "source": "France 24",
           "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
           "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
           "relevance": 0.163,
           "resonance_score": 0.163
+        },
+        {
+          "id": "aljazeera-4-1496",
+          "title": "Why I find little comfort in the Christmas truce in Ukraine",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+          "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+          "relevance": 0.172,
+          "resonance_score": 0.172
         }
       ]
     },
@@ -522,7 +495,7 @@
       "category": "Ideas & Culture",
       "resonant_news": [
         {
-          "id": "nyt-asia-3-1232",
+          "id": "nyt-asia-3-4866",
           "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
           "source": "New York Times",
           "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
@@ -594,8 +567,8 @@
       "thumbnail": "https://i.ytimg.com/vi/UDGOgAEj9dU/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=UDGOgAEj9dU",
       "youtube_url": "https://www.youtube.com/watch?v=UDGOgAEj9dU",
-      "pubDate": "11h ago",
-      "date": "11h ago",
+      "pubDate": "17h ago",
+      "date": "17h ago",
       "duration": "46:52",
       "views": "",
       "category": "Ideas & Culture",
@@ -732,8 +705,8 @@
       "thumbnail": "https://i.ytimg.com/vi/NUzvdIJYpX8/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=NUzvdIJYpX8",
       "youtube_url": "https://www.youtube.com/watch?v=NUzvdIJYpX8",
-      "pubDate": "1h ago",
-      "date": "1h ago",
+      "pubDate": "8h ago",
+      "date": "8h ago",
       "duration": "58:00",
       "views": "",
       "category": "Ideas & Culture",
@@ -755,8 +728,8 @@
       "thumbnail": "https://i.ytimg.com/vi/Sjs3tigkFv0/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=Sjs3tigkFv0",
       "youtube_url": "https://www.youtube.com/watch?v=Sjs3tigkFv0",
-      "pubDate": "1h ago",
-      "date": "1h ago",
+      "pubDate": "8h ago",
+      "date": "8h ago",
       "duration": "6:27",
       "views": "",
       "category": "Ideas & Culture",
@@ -778,8 +751,8 @@
       "thumbnail": "https://i.ytimg.com/vi/Mgqlr6oa-sY/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=Mgqlr6oa-sY",
       "youtube_url": "https://www.youtube.com/watch?v=Mgqlr6oa-sY",
-      "pubDate": "1h ago",
-      "date": "1h ago",
+      "pubDate": "8h ago",
+      "date": "8h ago",
       "duration": "8:00",
       "views": "",
       "category": "Ideas & Culture",
@@ -801,12 +774,22 @@
       "thumbnail": "https://i.ytimg.com/vi/vLGPrz0l9gA/maxresdefault.jpg",
       "link": "https://www.youtube.com/watch?v=vLGPrz0l9gA",
       "youtube_url": "https://www.youtube.com/watch?v=vLGPrz0l9gA",
-      "pubDate": "8h ago",
-      "date": "8h ago",
+      "pubDate": "15h ago",
+      "date": "15h ago",
       "duration": "28:07",
       "views": "",
       "category": "AI & Tech",
-      "resonant_news": []
+      "resonant_news": [
+        {
+          "id": "scmp-asia-5-1680",
+          "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+          "relevance": 0.459,
+          "resonance_score": 0.459
+        }
+      ]
     },
     {
       "id": "tp_95x0IiTRPiY",
