@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-27T09:52:00.942489+00:00",
+    "last_updated": "2026-12-27T16:48:37.606370+00:00",
     "arcs": [
         {
             "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
@@ -21,8 +21,8 @@
                 "Europe"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 36,
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 37,
             "chapter_titles": [
                 "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
                 "Ukraine strikes Crimea bridge again",
@@ -59,7 +59,8 @@
                 "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
                 "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
                 "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-                "Poland and Finland report new Russian military airspace violations"
+                "Poland and Finland report new Russian military airspace violations",
+                "Russian attacks kill at least 12 across Ukraine"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.15,
@@ -71,6 +72,1314 @@
                 "New York Times",
                 "Reuters",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
+            "title": "Israeli military says it struck Hezbollah's chief",
+            "keywords": [
+                "chief",
+                "hezbollah",
+                "israeli",
+                "militari",
+                "struck"
+            ],
+            "entity_signature": "IL:collective_faction:geopolitics:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 13,
+            "chapter_titles": [
+                "Israeli military says it struck Hezbollah's chief of staff",
+                "Hezbollah's top military commander targeted in air strike, Israel says",
+                "Israel says it killed Hezbollah chief of staff in Lebanon",
+                "Israel says it targeted Hezbollah's chief of staff ‌in Lebanon",
+                "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+                "Hezbollah's top military commander killed in Israeli air strike",
+                "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+                "Hezbollah confirms death of chief of staff in Israeli strike",
+                "Israel Targets Senior Hezbollah Leader in Lebanon",
+                "Hezbollah commander killed near Beirut",
+                "Hezbollah holds funeral for commander killed in Israeli strike",
+                "Hezbollah says commander's killing by Israel will have 'dangerous consequences'",
+                "Israel kills Hezbollah military chief in major attack in Lebanon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "France 24",
+                "NPR News",
+                "New York Times",
+                "Reuters",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "b35b7c7c-9b20-430e-a39b-c67a396894ea",
+            "title": "Ex-PM Hasina to return to Bangladesh on Saturday",
+            "keywords": [
+                "aid",
+                "bangladesh",
+                "hasina",
+                "return",
+                "saturday"
+            ],
+            "entity_signature": "BD:IN:bangladesh:bangladesh sovereign authorities:bd",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 9,
+            "chapter_titles": [
+                "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+                "India-Bangladesh tensions simmer as Hasina signals bid to return",
+                "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+                "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+                "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+                "BSF on high alert ahead of Sheikh Hasina's proposed return to Bangladesh",
+                "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+                "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+                "Indian state promises security for Sheikh Hasina's planned Bangladesh return"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia",
+                "Hindustan Times",
+                "New York Times",
+                "Reuters",
+                "SCMP",
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "32bb619c-f585-491f-9636-39906599590d",
+            "title": "Polls open for Serbian presidential vote in wake",
+            "keywords": [
+                "blast",
+                "deadli",
+                "factori",
+                "open",
+                "poll",
+                "presidential",
+                "serbian",
+                "vot",
+                "wak"
+            ],
+            "entity_signature": "RS:election:governance:impacted_community",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T09:52:00.723463+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Polls open for Serbian presidential vote in wake of deadly factory blast",
+                "Serbia votes in presidential election in the wake of deadly factory blasts",
+                "Serbia votes for new president in wake of deadly arms factory blast",
+                "Serbia to hold presidential election"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "385c4748-d0fd-4961-ba27-0af02f919ceb",
+            "title": "UK Calls for Release of Jimmy Lai, the Hong Kong",
+            "keywords": [
+                "call",
+                "democraci",
+                "hong",
+                "jimmi",
+                "kong",
+                "lai",
+                "media",
+                "pro",
+                "releas",
+                "tycoon"
+            ],
+            "entity_signature": "UK:Ching-Te:Lai:justice:leader",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-23T15:32:46.511503+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+                "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+                "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia",
+                "New York Times",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5cbf53eb-faf6-491e-be51-4864ba580223",
+            "title": "Pope Leo laments 'darkness of wars' and warns of",
+            "keywords": [
+                "ai",
+                "christma",
+                "dark",
+                "lament",
+                "leo",
+                "messag",
+                "pop",
+                "risk",
+                "war"
+            ],
+            "entity_signature": "PS:UA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Pope Leo laments 'darkness of wars' and warns of AI risks in Christmas message",
+                "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+                "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe",
+                "NPR News",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9d84f6c2-8e76-42a0-97e5-6f9cd65d5313",
+            "title": "Musk's SpaceX says it restricted Starlink in",
+            "keywords": [
+                "dron",
+                "musk",
+                "restrict",
+                "spacex",
+                "starlink",
+                "ukrain",
+                "use"
+            ],
+            "entity_signature": "UA:Elon:Elon Musk:leader:musk's spacex says it restricted starlink in ukraine over drone use",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-24T08:21:55.238829+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+                "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.6,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "527594b4-79dd-44e1-b03d-c4df9157f5ca",
+            "title": "China warns of global economic chaos over US chip",
+            "keywords": [
+                "chao",
+                "china",
+                "chip",
+                "economic",
+                "global",
+                "law"
+            ],
+            "entity_signature": "CN:US:Donald:Donald Trump:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "China warns of global economic chaos over US chip law",
+                "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia",
+                "BBC News",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "8e13f87d-69f8-4053-a221-8d3e7a48e2c4",
+            "title": "Pakistan shuts down Al Jazeera operations over",
+            "keywords": [
+                "attack",
+                "barrick",
+                "coverag",
+                "jazeera",
+                "min",
+                "opera",
+                "pakistan",
+                "shut"
+            ],
+            "entity_signature": "PK:attack:conflict:coverage",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+                "Pakistan Shuts Down Al Jazeera's Islamabad Bureau"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.6,
+            "sources_involved": [
+                "New York Times",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "e49dfb44-63cd-4c23-b408-6af7c8503cba",
+            "title": "At least 21 killed in Cameroon crowd crush before",
+            "keywords": [
+                "cameroon",
+                "crowd",
+                "crush",
+                "french",
+                "kill",
+                "least",
+                "rapper",
+                "show"
+            ],
+            "entity_signature": "FR:at least 21:cameroon crowd crush:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "At least 21 killed in Cameroon crowd crush before French rapper's show",
+                "At Least 21 Killed in Crush Before French Rapper's Concert in Cameroon"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "New York Times",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "7f4a93b0-022b-42e1-ad10-cbf0e6b6a31c",
+            "title": "US homeland security orders Somali refugees to",
+            "keywords": [
+                "countri",
+                "deport",
+                "homeland",
+                "leav",
+                "order",
+                "refuge",
+                "secur",
+                "somali"
+            ],
+            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (refugees):impacted_community",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-23T01:13:07.910488+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US homeland security orders Somali refugees to leave country or be deported"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c19b1e2c-9ab5-4dff-b0bf-82a39ec395a2",
+            "title": "China reportedly considering rare earth export",
+            "keywords": [
+                "ai",
+                "ban",
+                "china",
+                "chip",
+                "consider",
+                "curb",
+                "earth",
+                "export",
+                "rar",
+                "report"
+            ],
+            "entity_signature": "CN:US:ban:china:china considering rare earth export",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-23T15:32:46.511503+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China reportedly considering rare earth export ban after US curbs on AI chips"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
+            "title": "Ex-Syrian military police chief sentenced to",
+            "keywords": [
+                "chief",
+                "death",
+                "militari",
+                "polic",
+                "prison",
+                "saydnaya",
+                "sentenc",
+                "syrian",
+                "tortur"
+            ],
+            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "e2a571d4-6b0f-4fd3-811d-45bf0f618eba",
+            "title": "Singapore police fatally shoot bus driver after",
+            "keywords": [
+                "bus",
+                "driver",
+                "expressway",
+                "fatalli",
+                "injur",
+                "peopl",
+                "polic",
+                "rampag",
+                "shoot",
+                "singapor"
+            ],
+            "entity_signature": "SG:bus driver:collective_faction:judicial & investigative bodies",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-24T08:21:55.238829+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "aaf59901-f3d7-4c0c-96b2-21d1df191d50",
+            "title": "Trump administration blocked from deporting",
+            "keywords": [
+                "administra",
+                "admitt",
+                "block",
+                "deport",
+                "immigrant",
+                "refuge",
+                "somali",
+                "trump"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:blocked:civilians & impacted communities",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "635b206c-d5e7-4ccc-b8dd-d9ab710ceffa",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "keywords": [
+                "bann",
+                "glass",
+                "meta",
+                "netherland",
+                "sal",
+                "smart"
+            ],
+            "entity_signature": "NL:banned:meta:netherlands",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sale of Meta smart glasses banned in Netherlands"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
+            "title": "Economic hardship bites as Nigeria's president",
+            "keywords": [
+                "bit",
+                "economic",
+                "elec",
+                "hardship",
+                "nigeria",
+                "pain",
+                "president",
+                "seek"
+            ],
+            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1bf371dc-b2f7-47b6-975e-f02554a2eece",
+            "title": "Finland accuses Russia of new airspace violation",
+            "keywords": [
+                "accus",
+                "airspac",
+                "finland",
+                "missil",
+                "new",
+                "russia",
+                "shoot",
+                "suspect",
+                "viola"
+            ],
+            "entity_signature": "FI:RU:conflict:down suspected missile:fi",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "e6f12c17-50db-4723-b9af-c15a6cc8de57",
+            "title": "'Hamilton' Says It's Not Being Allowed to Tour",
+            "keywords": [
+                "allow",
+                "china",
+                "hamilton",
+                "tour"
+            ],
+            "entity_signature": "CN:china:china sovereign authorities:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Hamilton' Says It's Not Being Allowed to Tour China"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "70b8d820-89be-4c1e-9195-e51f460babd8",
+            "title": "Al Jazeera network banned from operating in",
+            "keywords": [
+                "bann",
+                "jazeera",
+                "network",
+                "operat",
+                "pakistan"
+            ],
+            "entity_signature": "PK:al jazeera network:banned:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Al Jazeera network banned from operating in Pakistan"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "c0b0062d-edd4-4f63-a5bd-2ee616bf9cef",
+            "title": "One company says Congress just gave it a green",
+            "keywords": [
+                "compani",
+                "congress",
+                "deep",
+                "gav",
+                "green",
+                "just",
+                "light",
+                "min",
+                "one",
+                "sea"
+            ],
+            "entity_signature": "Donald:Donald Trump:congress:leader:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "One company says Congress just gave it a green light for deep-sea mining"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "3b2f5524-0b9a-46ee-9620-9131e0125cfc",
+            "title": "Europe finally builds world-class EVs — but will",
+            "keywords": [
+                "american",
+                "build",
+                "class",
+                "europ",
+                "evs",
+                "finalli",
+                "pay",
+                "pric",
+                "world"
+            ],
+            "entity_signature": "EU:US:builds:eu:europe finally",
+            "category": "Tech",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Europe finally builds world-class EVs — but will Americans pay the price?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "c1603e3e-5fe4-4bb1-a65f-24fbb03ac9c3",
+            "title": "UK warned immigration overhaul will leave country",
+            "keywords": [
+                "countri",
+                "europ",
+                "immigra",
+                "leav",
+                "overhaul",
+                "step"
+            ],
+            "entity_signature": "EU:UK:eu:european union:immigration overhaul will leave country 'out of step",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T19:33:36.413101+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK warned immigration overhaul will leave country 'out of step' with Europe"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "518bf5bc-2e4d-40ab-b930-f999283dcae9",
+            "title": "Study finds AI chatbots abandon safe medical",
+            "keywords": [
+                "abandon",
+                "advic",
+                "ai",
+                "back",
+                "chatbot",
+                "find",
+                "medical",
+                "push",
+                "saf",
+                "studi"
+            ],
+            "entity_signature": "back:north america regional stakeholders:science",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T19:33:36.413101+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Study finds AI chatbots abandon safe medical advice when users push back"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "e1e14114-f6df-4b87-aefd-1c31cb96b336",
+            "title": "An Arrest Is Made 56 Years After the Killing of a",
+            "keywords": [
+                "arrest",
+                "cheerleader",
+                "colorado",
+                "kill",
+                "mad"
+            ],
+            "entity_signature": "an:arrest:asia-pacific regional stakeholders",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-27T09:52:00.723463+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
+            "title": "Beirut flights to resume after street protests",
+            "keywords": [
+                "air",
+                "beirut",
+                "flight",
+                "protest",
+                "resum",
+                "stopp",
+                "street",
+                "travel"
+            ],
+            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T09:52:00.723463+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beirut flights to resume after street protests stopped air travel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "1155a849-0b95-485a-94f5-207eec92511e",
+            "title": "Ukraine strikes Russia using only domestic",
+            "keywords": [
+                "domestic",
+                "first",
+                "missil",
+                "russia",
+                "strik",
+                "ukrain",
+                "using",
+                "zelenskiy"
+            ],
+            "entity_signature": "RU:UA:ru:russia:russia using only domestic missiles",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "9ac5af00-5fd3-4c4c-8289-4b0712fae078",
+            "title": "Funeral taking place for Hezbollah commander",
+            "keywords": [
+                "commander",
+                "funeral",
+                "hezbollah",
+                "israeli",
+                "kill",
+                "plac",
+                "strik",
+                "tak"
+            ],
+            "entity_signature": "IL:collective_faction:commander:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Funeral taking place for Hezbollah commander killed in Israeli strike"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "887d6668-f753-484e-96ea-4ea2ca76df67",
+            "title": "Iran says it will continue nuclear activities",
+            "keywords": [
+                "activiti",
+                "continu",
+                "iran",
+                "nuclear",
+                "stronger"
+            ],
+            "entity_signature": "IR:geopolitics:ir:iran",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran says it will continue nuclear activities 'stronger than before'"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "01642207-7f49-43f2-9272-341c39edbb26",
+            "title": "Rail passengers in parts of UK urged not to",
+            "keywords": [
+                "busi",
+                "disrup",
+                "due",
+                "extremeli",
+                "part",
+                "passenger",
+                "rail",
+                "servic",
+                "travel"
+            ],
+            "entity_signature": "UK:civilians & impacted communities:civilians & impacted communities (passengers):impacted_community",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "6b5dcb69-dca7-43af-b1bc-a60cb1b518e1",
+            "title": "Israel's central bank governor says he will step",
+            "keywords": [
+                "bank",
+                "central",
+                "earli",
+                "governor",
+                "israel",
+                "march",
+                "step"
+            ],
+            "entity_signature": "IL:central bank:collective_faction:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's central bank governor says he will step down early in March"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "b5a55957-14c7-4a93-9014-367df8f49908",
+            "title": "Flat fire linked to electric hot-water bottle",
+            "keywords": [
+                "bottl",
+                "coupl",
+                "electric",
+                "fir",
+                "flat",
+                "hong",
+                "hospital",
+                "hot",
+                "kong",
+                "link"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:fire:flat",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Flat fire linked to electric hot-water bottle sends Hong Kong couple to hospital"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "d5766c00-44e0-412b-bd53-2c6fdbe15def",
+            "title": "Just 10 pull-ups? US Navy Seal's fitness test",
+            "keywords": [
+                "chines",
+                "fit",
+                "goe",
+                "just",
+                "media",
+                "navi",
+                "pull",
+                "seal",
+                "social",
+                "test"
+            ],
+            "entity_signature": "CN:US:china:cn:collective_faction",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Just 10 pull-ups? US Navy Seal's fitness test goes viral on Chinese social media"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "19639668-7d5e-4a5f-bdff-f4f4920e679c",
+            "title": "Hong Kong police investigate suspected cigar bar",
+            "keywords": [
+                "bar",
+                "burglari",
+                "central",
+                "cigar",
+                "hong",
+                "investigat",
+                "kong",
+                "polic",
+                "suspect"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:collective_faction:hong kong police",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hong Kong police investigate suspected cigar bar burglary in Central"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "09831274-1310-4f0e-9ae6-9125c9db05e3",
+            "title": "'No basis' to suggest majority in Northern",
+            "keywords": [
+                "basi",
+                "govern",
+                "ireland",
+                "leav",
+                "major",
+                "northern",
+                "suggest",
+                "union",
+                "wish"
+            ],
+            "entity_signature": "IE:UK:Harris:Kamala:ie",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'No basis' to suggest majority in Northern Ireland wish to leave union, says UK government"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ebd42821-8967-4d28-b252-0f43a3191c92",
+            "title": "Burnham vows to speed up efforts to hand frozen",
+            "keywords": [
+                "asset",
+                "burnham",
+                "effort",
+                "frozen",
+                "hand",
+                "kyiv",
+                "russian",
+                "spe"
+            ],
+            "entity_signature": "EU:RU:UA:burnham:conflict",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "744bb607-3264-472c-9adc-9cef4d4c5a8d",
+            "title": "Israel: Gadi Eisenkot holds emergency meeting",
+            "keywords": [
+                "eisenkot",
+                "emergenci",
+                "gadi",
+                "hold",
+                "israel",
+                "meet"
+            ],
+            "entity_signature": "IL:crisis:gadi eisenkot holds emergency:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel: Gadi Eisenkot holds emergency meeting"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "a5cc3717-6670-4cbf-a5df-ecedf35ce6ff",
+            "title": "Netanyahu-Led Unrest Poses Early Test for",
+            "keywords": [
+                "earli",
+                "govern",
+                "israel",
+                "led",
+                "netanyahu",
+                "new",
+                "pos",
+                "test",
+                "unrest"
+            ],
+            "entity_signature": "IL:Benjamin:Benjamin Netanyahu:conflict:geopolitics",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Netanyahu-Led Unrest Poses Early Test for Israel's New Government"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "4da60429-7ce8-4154-9c5e-ac58338d2948",
+            "title": "Get stronger in 2027. Sign up for our 5-day Guide",
+            "keywords": [
+                "build",
+                "day",
+                "get",
+                "guid",
+                "sign",
+                "strength",
+                "stronger"
+            ],
+            "entity_signature": "get stronger in 2027.:north america regional stakeholders:science",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "f99eabae-8362-472e-9927-c13c1ca5bbab",
+            "title": "Writers Facing a Shrinking TV Industry Find a New",
+            "keywords": [
+                "advertis",
+                "fac",
+                "find",
+                "hom",
+                "industri",
+                "new",
+                "shrink",
+                "writer"
+            ],
+            "entity_signature": "facing:north america regional stakeholders:shrinking tv industry find a new home",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Writers Facing a Shrinking TV Industry Find a New Home: Advertising"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "aaf0adb7-4aef-4b64-80f5-bc4ef056d660",
+            "title": "Newborn dumped in drain in Karimnagar, dies en",
+            "keywords": [
+                "die",
+                "drain",
+                "dump",
+                "hospital",
+                "karimnagar",
+                "mgm",
+                "newborn",
+                "rout",
+                "warangal"
+            ],
+            "entity_signature": "dies:en route:health",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Newborn dumped in drain in Karimnagar, dies en route to Warangal MGM Hospital"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "30471e15-80b6-4790-be2c-a49b2c963fe1",
+            "title": "NDRF identifies 3 more interconnected mines at",
+            "keywords": [
+                "blast",
+                "identifi",
+                "interconnect",
+                "meghalaya",
+                "min",
+                "ndrf",
+                "sit"
+            ],
+            "entity_signature": "3 more interconnected mines:identifies:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "NDRF identifies 3 more interconnected mines at Meghalaya blast site"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "bbefa2f0-0f0b-4e4d-bbd5-711e710d7d22",
+            "title": "Revanth targeting KTR's wife in oocyte case out",
+            "keywords": [
+                "brs",
+                "cas",
+                "jealousi",
+                "ktr",
+                "mlc",
+                "oocyt",
+                "political",
+                "revanth",
+                "target",
+                "wif"
+            ],
+            "entity_signature": "india regional stakeholders:ktr's wife:revanth",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-27T16:48:37.328075+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Revanth targeting KTR's wife in oocyte case out of political jealousy: BRS MLC"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
             ]
         },
         {
@@ -175,84 +1484,6 @@
             ]
         },
         {
-            "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
-            "title": "Israeli military says it struck Hezbollah's chief",
-            "keywords": [
-                "chief",
-                "hezbollah",
-                "israeli",
-                "militari",
-                "struck"
-            ],
-            "entity_signature": "IL:collective_faction:geopolitics:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 9,
-            "chapter_titles": [
-                "Israeli military says it struck Hezbollah's chief of staff",
-                "Hezbollah's top military commander targeted in air strike, Israel says",
-                "Israel says it killed Hezbollah chief of staff in Lebanon",
-                "Israel says it targeted Hezbollah's chief of staff ‌in Lebanon",
-                "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-                "Hezbollah's top military commander killed in Israeli air strike",
-                "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-                "Hezbollah confirms death of chief of staff in Israeli strike",
-                "Israel Targets Senior Hezbollah Leader in Lebanon"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News",
-                "France 24",
-                "New York Times",
-                "Reuters",
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "b35b7c7c-9b20-430e-a39b-c67a396894ea",
-            "title": "Ex-PM Hasina to return to Bangladesh on Saturday",
-            "keywords": [
-                "aid",
-                "bangladesh",
-                "hasina",
-                "return",
-                "saturday"
-            ],
-            "entity_signature": "BD:IN:bangladesh:bangladesh sovereign authorities:bd",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 8,
-            "chapter_titles": [
-                "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-                "India-Bangladesh tensions simmer as Hasina signals bid to return",
-                "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-                "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-                "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-                "BSF on high alert ahead of Sheikh Hasina's proposed return to Bangladesh",
-                "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-                "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "Hindustan Times",
-                "New York Times",
-                "SCMP",
-                "The Hindu"
-            ]
-        },
-        {
             "arc_id": "5fcb74ae-5229-4a3b-ac46-6caeaec2ee23",
             "title": "Israeli strikes leave widespread destruction",
             "keywords": [
@@ -288,139 +1519,6 @@
             ]
         },
         {
-            "arc_id": "385c4748-d0fd-4961-ba27-0af02f919ceb",
-            "title": "UK Calls for Release of Jimmy Lai, the Hong Kong",
-            "keywords": [
-                "call",
-                "democraci",
-                "hong",
-                "jimmi",
-                "kong",
-                "lai",
-                "media",
-                "pro",
-                "releas",
-                "tycoon"
-            ],
-            "entity_signature": "UK:Ching-Te:Lai:justice:leader",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-23T15:32:46.511503+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-                "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-                "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "New York Times",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "5cbf53eb-faf6-491e-be51-4864ba580223",
-            "title": "Pope Leo laments 'darkness of wars' and warns of",
-            "keywords": [
-                "ai",
-                "christma",
-                "dark",
-                "lament",
-                "leo",
-                "messag",
-                "pop",
-                "risk",
-                "war"
-            ],
-            "entity_signature": "PS:UA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Pope Leo laments 'darkness of wars' and warns of AI risks in Christmas message",
-                "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-                "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "NPR News",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "9d84f6c2-8e76-42a0-97e5-6f9cd65d5313",
-            "title": "Musk's SpaceX says it restricted Starlink in",
-            "keywords": [
-                "dron",
-                "musk",
-                "restrict",
-                "spacex",
-                "starlink",
-                "ukrain",
-                "use"
-            ],
-            "entity_signature": "UA:Elon:Elon Musk:leader:musk's spacex says it restricted starlink in ukraine over drone use",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-24T08:21:55.238829+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-                "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.6,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "527594b4-79dd-44e1-b03d-c4df9157f5ca",
-            "title": "China warns of global economic chaos over US chip",
-            "keywords": [
-                "chao",
-                "china",
-                "chip",
-                "economic",
-                "global",
-                "law"
-            ],
-            "entity_signature": "CN:US:Donald:Donald Trump:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "China warns of global economic chaos over US chip law",
-                "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "BBC News",
-                "NPR News"
-            ]
-        },
-        {
             "arc_id": "1c61bd9b-9000-40b8-bebd-b353245a957a",
             "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
             "keywords": [
@@ -448,38 +1546,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "8e13f87d-69f8-4053-a221-8d3e7a48e2c4",
-            "title": "Pakistan shuts down Al Jazeera operations over",
-            "keywords": [
-                "attack",
-                "barrick",
-                "coverag",
-                "jazeera",
-                "min",
-                "opera",
-                "pakistan",
-                "shut"
-            ],
-            "entity_signature": "PK:attack:conflict:coverage",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-                "Pakistan Shuts Down Al Jazeera's Islamabad Bureau"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.6,
-            "sources_involved": [
-                "New York Times",
-                "Reuters"
             ]
         },
         {
@@ -515,101 +1581,6 @@
             ]
         },
         {
-            "arc_id": "32bb619c-f585-491f-9636-39906599590d",
-            "title": "Polls open for Serbian presidential vote in wake",
-            "keywords": [
-                "blast",
-                "deadli",
-                "factori",
-                "open",
-                "poll",
-                "presidential",
-                "serbian",
-                "vot",
-                "wak"
-            ],
-            "entity_signature": "RS:election:governance:impacted_community",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Polls open for Serbian presidential vote in wake of deadly factory blast",
-                "Serbia votes in presidential election in the wake of deadly factory blasts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24",
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "7f4a93b0-022b-42e1-ad10-cbf0e6b6a31c",
-            "title": "US homeland security orders Somali refugees to",
-            "keywords": [
-                "countri",
-                "deport",
-                "homeland",
-                "leav",
-                "order",
-                "refuge",
-                "secur",
-                "somali"
-            ],
-            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (refugees):impacted_community",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-23T01:13:07.910488+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US homeland security orders Somali refugees to leave country or be deported"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c19b1e2c-9ab5-4dff-b0bf-82a39ec395a2",
-            "title": "China reportedly considering rare earth export",
-            "keywords": [
-                "ai",
-                "ban",
-                "china",
-                "chip",
-                "consider",
-                "curb",
-                "earth",
-                "export",
-                "rar",
-                "report"
-            ],
-            "entity_signature": "CN:US:ban:china:china considering rare earth export",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-23T15:32:46.511503+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China reportedly considering rare earth export ban after US curbs on AI chips"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
             "arc_id": "cebe17ce-aa7b-4ad5-9e58-b294c1b7d17f",
             "title": "New Zealand mayor vows to stop drinking at events",
             "keywords": [
@@ -640,127 +1611,6 @@
             ]
         },
         {
-            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
-            "title": "Ex-Syrian military police chief sentenced to",
-            "keywords": [
-                "chief",
-                "death",
-                "militari",
-                "polic",
-                "prison",
-                "saydnaya",
-                "sentenc",
-                "syrian",
-                "tortur"
-            ],
-            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "e2a571d4-6b0f-4fd3-811d-45bf0f618eba",
-            "title": "Singapore police fatally shoot bus driver after",
-            "keywords": [
-                "bus",
-                "driver",
-                "expressway",
-                "fatalli",
-                "injur",
-                "peopl",
-                "polic",
-                "rampag",
-                "shoot",
-                "singapor"
-            ],
-            "entity_signature": "SG:bus driver:collective_faction:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-24T08:21:55.238829+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "aaf59901-f3d7-4c0c-96b2-21d1df191d50",
-            "title": "Trump administration blocked from deporting",
-            "keywords": [
-                "administra",
-                "admitt",
-                "block",
-                "deport",
-                "immigrant",
-                "refuge",
-                "somali",
-                "trump"
-            ],
-            "entity_signature": "US:Donald:Donald Trump:blocked:civilians & impacted communities",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump administration blocked from deporting Somali immigrants admitted as refugees"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "635b206c-d5e7-4ccc-b8dd-d9ab710ceffa",
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "keywords": [
-                "bann",
-                "glass",
-                "meta",
-                "netherland",
-                "sal",
-                "smart"
-            ],
-            "entity_signature": "NL:banned:meta:netherlands",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sale of Meta smart glasses banned in Netherlands"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
             "arc_id": "75a06399-4aa2-4b35-92f7-9c895b74568c",
             "title": "Iranian Drones and U.S. Politics Test the Gulf's",
             "keywords": [
@@ -786,244 +1636,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
-            "title": "Economic hardship bites as Nigeria's president",
-            "keywords": [
-                "bit",
-                "economic",
-                "elec",
-                "hardship",
-                "nigeria",
-                "pain",
-                "president",
-                "seek"
-            ],
-            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "1bf371dc-b2f7-47b6-975e-f02554a2eece",
-            "title": "Finland accuses Russia of new airspace violation",
-            "keywords": [
-                "accus",
-                "airspac",
-                "finland",
-                "missil",
-                "new",
-                "russia",
-                "shoot",
-                "suspect",
-                "viola"
-            ],
-            "entity_signature": "FI:RU:conflict:down suspected missile:fi",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "e6f12c17-50db-4723-b9af-c15a6cc8de57",
-            "title": "'Hamilton' Says It's Not Being Allowed to Tour",
-            "keywords": [
-                "allow",
-                "china",
-                "hamilton",
-                "tour"
-            ],
-            "entity_signature": "CN:china:china sovereign authorities:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Hamilton' Says It's Not Being Allowed to Tour China"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "70b8d820-89be-4c1e-9195-e51f460babd8",
-            "title": "Al Jazeera network banned from operating in",
-            "keywords": [
-                "bann",
-                "jazeera",
-                "network",
-                "operat",
-                "pakistan"
-            ],
-            "entity_signature": "PK:al jazeera network:banned:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Al Jazeera network banned from operating in Pakistan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "c0b0062d-edd4-4f63-a5bd-2ee616bf9cef",
-            "title": "One company says Congress just gave it a green",
-            "keywords": [
-                "compani",
-                "congress",
-                "deep",
-                "gav",
-                "green",
-                "just",
-                "light",
-                "min",
-                "one",
-                "sea"
-            ],
-            "entity_signature": "Donald:Donald Trump:congress:leader:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "One company says Congress just gave it a green light for deep-sea mining"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "3b2f5524-0b9a-46ee-9620-9131e0125cfc",
-            "title": "Europe finally builds world-class EVs — but will",
-            "keywords": [
-                "american",
-                "build",
-                "class",
-                "europ",
-                "evs",
-                "finalli",
-                "pay",
-                "pric",
-                "world"
-            ],
-            "entity_signature": "EU:US:builds:eu:europe finally",
-            "category": "Tech",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Europe finally builds world-class EVs — but will Americans pay the price?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "c1603e3e-5fe4-4bb1-a65f-24fbb03ac9c3",
-            "title": "UK warned immigration overhaul will leave country",
-            "keywords": [
-                "countri",
-                "europ",
-                "immigra",
-                "leav",
-                "overhaul",
-                "step"
-            ],
-            "entity_signature": "EU:UK:eu:european union:immigration overhaul will leave country 'out of step",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T19:33:36.413101+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK warned immigration overhaul will leave country 'out of step' with Europe"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "518bf5bc-2e4d-40ab-b930-f999283dcae9",
-            "title": "Study finds AI chatbots abandon safe medical",
-            "keywords": [
-                "abandon",
-                "advic",
-                "ai",
-                "back",
-                "chatbot",
-                "find",
-                "medical",
-                "push",
-                "saf",
-                "studi"
-            ],
-            "entity_signature": "back:north america regional stakeholders:science",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T19:33:36.413101+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Study finds AI chatbots abandon safe medical advice when users push back"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -1146,33 +1758,6 @@
             ]
         },
         {
-            "arc_id": "e1e14114-f6df-4b87-aefd-1c31cb96b336",
-            "title": "An Arrest Is Made 56 Years After the Killing of a",
-            "keywords": [
-                "arrest",
-                "cheerleader",
-                "colorado",
-                "kill",
-                "mad"
-            ],
-            "entity_signature": "an:arrest:asia-pacific regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "d04b0deb-3488-4e68-af18-2584ff9a958f",
             "title": "As new property taxes roll out in UK, Hong Kong",
             "keywords": [
@@ -1292,36 +1877,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
-            "title": "Beirut flights to resume after street protests",
-            "keywords": [
-                "air",
-                "beirut",
-                "flight",
-                "protest",
-                "resum",
-                "stopp",
-                "street",
-                "travel"
-            ],
-            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-27T09:52:00.723463+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beirut flights to resume after street protests stopped air travel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
             ]
         },
         {
@@ -2628,563 +3183,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "8906b95a-4f1f-4c7a-88fb-24261f12d1fa",
-            "title": "Ranga Reddy district wins gold at State Senior",
-            "keywords": [
-                "baseball",
-                "championship",
-                "district",
-                "gold",
-                "ranga",
-                "reddi",
-                "senior",
-                "stat",
-                "win"
-            ],
-            "entity_signature": "gold:india regional stakeholders:ranga reddy district",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T19:33:36.413101+00:00",
-            "last_seen": "2026-12-26T19:33:36.413101+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ranga Reddy district wins gold at State Senior Baseball Championship"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "638bdf51-836e-4a6d-9d9e-db99f51ec43b",
-            "title": "Ousted Bangladeshi PM Hasina plans to return on",
-            "keywords": [
-                "bangladeshi",
-                "december",
-                "despit",
-                "hasina",
-                "oust",
-                "plan",
-                "return",
-                "risk"
-            ],
-            "entity_signature": "BD:bangladesh:bangladesh sovereign authorities:bd",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-                "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-                "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "0fff9e0b-3ea6-4091-9971-b2ef2363dd17",
-            "title": "Houthis and Yemen government trade blame after",
-            "keywords": [
-                "blam",
-                "govern",
-                "houthi",
-                "kill",
-                "strik",
-                "trad",
-                "yemen"
-            ],
-            "entity_signature": "SA:conflict:economics:economy",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-22T20:58:33.983935+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Houthis and Yemen government trade blame after strike kills 17"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "93ff59b0-a9f1-487c-8fb3-f95a554ac853",
-            "title": "King Charles III says technology must not",
-            "keywords": [
-                "annual",
-                "charl",
-                "christma",
-                "eclips",
-                "human",
-                "iii",
-                "king",
-                "messag",
-                "must",
-                "technologi"
-            ],
-            "entity_signature": "UK:king charles iii says technology must not 'eclipse' humanity in annual christmas message:sovereign_stakeholder:uk",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "King Charles III says technology must not 'eclipse' humanity in annual Christmas message"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 1.0,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "004f81c0-4760-4bd0-b9b8-9358bfe1e66c",
-            "title": "Faith leaders warn AI personhood would harm",
-            "keywords": [
-                "ai",
-                "faith",
-                "harm",
-                "leader",
-                "personhood",
-                "societi",
-                "warn"
-            ],
-            "entity_signature": "ai personhood would harm society:faith leaders:north america regional stakeholders",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T01:30:25.749565+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Faith leaders warn AI personhood would harm society"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "a5c63b66-f598-4281-8864-730e22fa297d",
-            "title": "Heavy rain and strong winds to disrupt Boxing Day",
-            "keywords": [
-                "box",
-                "day",
-                "disrupt",
-                "heavi",
-                "plan",
-                "rain",
-                "strong",
-                "wind"
-            ],
-            "entity_signature": "UK:heavy rain and strong winds to disrupt boxing day plans:sovereign_stakeholder:uk",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Heavy rain and strong winds to disrupt Boxing Day plans"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "27a1fa63-d433-413b-be02-c152fde9fcb5",
-            "title": "Hong Kong tourists face travel disruption as",
-            "keywords": [
-                "batter",
-                "decad",
-                "disrup",
-                "fac",
-                "hong",
-                "japan",
-                "kong",
-                "snow",
-                "tourist",
-                "travel"
-            ],
-            "entity_signature": "JP:face:hong kong tourists:japan",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hong Kong tourists face travel disruption as 'once-in-a-decade' snow batters Japan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "fa3a5642-b6a5-4263-89e8-ef19523af2b6",
-            "title": "China reportedly buys Russian Il-78MK-90A flying",
-            "keywords": [
-                "78mk",
-                "90a",
-                "air",
-                "buy",
-                "china",
-                "expand",
-                "fly",
-                "forc",
-                "pla",
-                "rang"
-            ],
-            "entity_signature": "CN:RU:air force:buys:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "fda0d279-4e34-44cb-b07e-f619cb56258f",
-            "title": "Kim Jong Un opens new ski resort aimed at",
-            "keywords": [
-                "aim",
-                "boost",
-                "jong",
-                "kim",
-                "korea",
-                "new",
-                "north",
-                "open",
-                "resort",
-                "ski"
-            ],
-            "entity_signature": "CN:KP:Jong:Kim:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "f24b1649-869f-4d3b-afdf-8ebfde05a908",
-            "title": "Iraq tightens security across Baghdad as",
-            "keywords": [
-                "across",
-                "back",
-                "baghdad",
-                "fighter",
-                "iran",
-                "iraq",
-                "issu",
-                "secur",
-                "threat",
-                "tighten"
-            ],
-            "entity_signature": "IR:US:as iran-backed fighters:backed:collective_faction",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iraq tightens security across Baghdad as Iran-backed fighters issue threats"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "364300f7-10c1-4da3-bd01-f6dde7e807f8",
-            "title": "CM Omar Abdullah urges people to avoid",
-            "keywords": [
-                "abdullah",
-                "amid",
-                "avoid",
-                "heavi",
-                "omar",
-                "peopl",
-                "rain",
-                "snowfall",
-                "travel",
-                "unnecessari"
-            ],
-            "entity_signature": "civilians & impacted communities:civilians & impacted communities (passengers):cm omar abdullah",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "CM Omar Abdullah urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "61edc3b4-1d24-4e19-82d9-09217cbcb0b1",
-            "title": "Uncertainty over Nimisha Priya's fate resurfaces",
-            "keywords": [
-                "blood",
-                "deal",
-                "famili",
-                "fat",
-                "money",
-                "nimisha",
-                "priya",
-                "reject",
-                "resurfac",
-                "uncertainti"
-            ],
-            "entity_signature": "IN:diplomacy:in:india",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Uncertainty over Nimisha Priya's fate resurfaces as Yemeni family rejects reports of blood money deal"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "b6d21095-9b97-4b9e-9223-ea278f4ed4cf",
-            "title": "Amritpal Singh granted custody parole to attend",
-            "keywords": [
-                "amritpal",
-                "attend",
-                "ban",
-                "communica",
-                "custodi",
-                "grant",
-                "parlia",
-                "parol",
-                "session",
-                "singh"
-            ],
-            "entity_signature": "amritpal singh granted custody parole to attend parliament session under strict communication:ban:collective_faction",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Amritpal Singh granted custody parole to attend Parliament session under strict communication ban"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Indian Express"
-            ]
-        },
-        {
-            "arc_id": "7d398cd7-0cca-480e-9f7a-db665e68c4cf",
-            "title": "Two Kochi youths arrested after video of alleged",
-            "keywords": [
-                "alleg",
-                "arrest",
-                "drink",
-                "goe",
-                "kochi",
-                "rid",
-                "two",
-                "viral",
-                "youth"
-            ],
-            "entity_signature": "arrested:india regional stakeholders:syntactic_subject",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T15:04:36.690323+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two Kochi youths arrested after video of alleged drinking while riding goes viral"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "6b87a48e-7245-49f2-b654-dd1d354ad53b",
-            "title": "Japan's 'reckless' military build-up draws attack",
-            "keywords": [
-                "attack",
-                "build",
-                "draw",
-                "japan",
-                "korea",
-                "militari",
-                "north",
-                "reckless",
-                "warn"
-            ],
-            "entity_signature": "JP:KP:-up draws attack warning:build:collective_faction",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-23T01:13:07.910488+00:00",
-            "last_seen": "2026-12-26T08:13:51.033851+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Japan's 'reckless' military build-up draws attack warning from North Korea",
-                "North Korea accuses Japan of escalating tensions with 'reckless' military buildup"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "1f09c194-f17a-4c36-af62-6444b6f095c9",
-            "title": "Qatar, Sitting on Its Own Massive Reservoir of",
-            "keywords": [
-                "america",
-                "buy",
-                "gas",
-                "massiv",
-                "qatar",
-                "reservoir",
-                "sitt"
-            ],
-            "entity_signature": "US:america:buying:conflict",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T08:13:51.033851+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "9352b02a-f8b3-4f67-b9c7-104c82b2c41e",
-            "title": "Indonesia denies planning to buy S-400 air",
-            "keywords": [
-                "air",
-                "buy",
-                "defenc",
-                "deni",
-                "indonesia",
-                "plann",
-                "turkey"
-            ],
-            "entity_signature": "ID:TR:buy:id:indonesia",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T08:13:51.033851+00:00",
-            "last_seen": "2026-12-26T08:13:51.033851+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Indonesia denies planning to buy S-400 air defence from Turkey"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "9f5c713f-25e2-4e11-97ff-eceda84d1686",
-            "title": "Unlicensed betting sponsors to be banned from",
-            "keywords": [
-                "bann",
-                "bett",
-                "leagu",
-                "premier",
-                "sponsor",
-                "unlicens"
-            ],
-            "entity_signature": "UK:banned:premier league:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T08:13:51.033851+00:00",
-            "last_seen": "2026-12-26T08:13:51.033851+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Unlicensed betting sponsors to be banned from Premier League"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
             ]
         }
     ],
