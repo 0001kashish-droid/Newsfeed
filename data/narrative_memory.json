@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-26T23:24:50.548974+00:00",
+    "last_updated": "2026-12-27T02:43:42.146704+00:00",
     "arcs": [
         {
             "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
@@ -21,7 +21,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 36,
             "chapter_titles": [
                 "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
@@ -92,7 +92,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-23T07:39:46.265479+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 22,
             "chapter_titles": [
                 "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -148,8 +148,8 @@
                 "Middle East"
             ],
             "first_seen": "2026-12-23T07:39:46.265479+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 10,
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 11,
             "chapter_titles": [
                 "Hezbollah supporters block many roads in Lebanon's Beirut",
                 "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
@@ -160,7 +160,8 @@
                 "Hezbollah protests hit airport again after Christmas pause in Beirut",
                 "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
                 "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-                "Beirut suspends all flights as protests block roads again after Christmas pause"
+                "Beirut suspends all flights as protests block roads again after Christmas pause",
+                "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
@@ -191,7 +192,7 @@
                 "North America"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 7,
             "chapter_titles": [
                 "A new generation of conservatives face an uncertain future after Trump",
@@ -227,7 +228,7 @@
                 "Global"
             ],
             "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 7,
             "chapter_titles": [
                 "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
@@ -265,7 +266,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 5,
             "chapter_titles": [
                 "Finland says object it shot down was likely to have been a Russian cruise missile",
@@ -282,6 +283,40 @@
                 "Reuters",
                 "SCMP",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
+            "title": "Israeli military says it struck Hezbollah's chief",
+            "keywords": [
+                "chief",
+                "hezbollah",
+                "israeli",
+                "militari",
+                "struck"
+            ],
+            "entity_signature": "IL:collective_faction:geopolitics:hezbollah",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 5,
+            "chapter_titles": [
+                "Israeli military says it struck Hezbollah's chief of staff",
+                "Hezbollah's top military commander targeted in air strike, Israel says",
+                "Israel says it killed Hezbollah chief of staff in Lebanon",
+                "Israel says it targeted Hezbollah's chief of staff ‌in Lebanon",
+                "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "Reuters",
+                "SCMP"
             ]
         },
         {
@@ -303,7 +338,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 4,
             "chapter_titles": [
                 "King Charles warns AI must not eclipse humanity in Christmas message",
@@ -321,36 +356,38 @@
             ]
         },
         {
-            "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
-            "title": "Israeli military says it struck Hezbollah's chief",
+            "arc_id": "5fcb74ae-5229-4a3b-ac46-6caeaec2ee23",
+            "title": "Israeli strikes leave widespread destruction",
             "keywords": [
-                "chief",
-                "hezbollah",
+                "across",
+                "destruc",
+                "gaza",
                 "israeli",
-                "militari",
-                "struck"
+                "leav",
+                "strik",
+                "widespread"
             ],
-            "entity_signature": "IL:collective_faction:geopolitics:hezbollah",
+            "entity_signature": "IL:PS:il:israel:israeli",
             "category": "World",
             "regions": [
                 "Middle East"
             ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "first_seen": "2026-12-25T21:26:41.657178+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 4,
             "chapter_titles": [
-                "Israeli military says it struck Hezbollah's chief of staff",
-                "Hezbollah's top military commander targeted in air strike, Israel says",
-                "Israel says it killed Hezbollah chief of staff in Lebanon",
-                "Israel says it targeted Hezbollah's chief of staff ‌in Lebanon"
+                "Israeli strikes leave widespread destruction across Gaza",
+                "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+                "Israeli strikes on Gaza kill at least 11, including child",
+                "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera",
-                "BBC News",
-                "Reuters",
-                "SCMP"
+                "France 24",
+                "NPR News",
+                "Reuters"
             ]
         },
         {
@@ -374,7 +411,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-23T15:32:46.511503+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
@@ -409,7 +446,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "Pope Leo laments 'darkness of wars' and warns of AI risks in Christmas message",
@@ -425,36 +462,1003 @@
             ]
         },
         {
-            "arc_id": "5fcb74ae-5229-4a3b-ac46-6caeaec2ee23",
-            "title": "Israeli strikes leave widespread destruction",
+            "arc_id": "9d84f6c2-8e76-42a0-97e5-6f9cd65d5313",
+            "title": "Musk's SpaceX says it restricted Starlink in",
             "keywords": [
-                "across",
-                "destruc",
-                "gaza",
-                "israeli",
-                "leav",
-                "strik",
-                "widespread"
+                "dron",
+                "musk",
+                "restrict",
+                "spacex",
+                "starlink",
+                "ukrain",
+                "use"
             ],
-            "entity_signature": "IL:PS:il:israel:israeli",
+            "entity_signature": "UA:Elon:Elon Musk:leader:musk's spacex says it restricted starlink in ukraine over drone use",
             "category": "World",
             "regions": [
-                "Middle East"
+                "Europe"
             ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 3,
+            "first_seen": "2026-12-24T08:21:55.238829+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
             "chapter_titles": [
-                "Israeli strikes leave widespread destruction across Gaza",
-                "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-                "Israeli strikes on Gaza kill at least 11, including child"
+                "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+                "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.6,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "b1d7a181-00a7-4d7c-825c-33fb80bec7de",
+            "title": "Japan agrees record $10 bln in US troop hosting",
+            "keywords": [
+                "agre",
+                "bln",
+                "host",
+                "japan",
+                "pay",
+                "record",
+                "troop"
+            ],
+            "entity_signature": "JP:US:agrees:collective_faction:in us troop",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-25T08:38:51.436725+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Japan agrees record $10 bln in US troop hosting payment",
+                "Japan Will Pay 50 Percent More for U.S. Troop Presence"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "527594b4-79dd-44e1-b03d-c4df9157f5ca",
+            "title": "China warns of global economic chaos over US chip",
+            "keywords": [
+                "chao",
+                "china",
+                "chip",
+                "economic",
+                "global",
+                "law"
+            ],
+            "entity_signature": "CN:US:Donald:Donald Trump:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "China warns of global economic chaos over US chip law",
+                "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
             "sources_involved": [
-                "Al Jazeera",
-                "France 24",
+                "BBC Asia",
+                "BBC News",
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "1c61bd9b-9000-40b8-bebd-b353245a957a",
+            "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+            "keywords": [
+                "ceas",
+                "end",
+                "fir",
+                "hammer",
+                "kyiv",
+                "minut",
+                "russia"
+            ],
+            "entity_signature": "RU:UA:Donald:Donald Trump:ends",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T08:13:51.033851+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+                "Russia Hammers Kyiv After Christmas Cease-Fire Ends"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "8e13f87d-69f8-4053-a221-8d3e7a48e2c4",
+            "title": "Pakistan shuts down Al Jazeera operations over",
+            "keywords": [
+                "attack",
+                "barrick",
+                "coverag",
+                "jazeera",
+                "min",
+                "opera",
+                "pakistan",
+                "shut"
+            ],
+            "entity_signature": "PK:attack:conflict:coverage",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+                "Pakistan Shuts Down Al Jazeera's Islamabad Bureau"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.6,
+            "sources_involved": [
+                "New York Times",
                 "Reuters"
+            ]
+        },
+        {
+            "arc_id": "f8b36a2c-91f7-4b5a-a762-b14318d67463",
+            "title": "Iraq militia warns residents near US embassy to",
+            "keywords": [
+                "away",
+                "baghdad",
+                "embassi",
+                "iraq",
+                "militia",
+                "mov",
+                "near",
+                "resident",
+                "secur",
+                "tighten"
+            ],
+            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (residents):collective_faction",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+                "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "7f4a93b0-022b-42e1-ad10-cbf0e6b6a31c",
+            "title": "US homeland security orders Somali refugees to",
+            "keywords": [
+                "countri",
+                "deport",
+                "homeland",
+                "leav",
+                "order",
+                "refuge",
+                "secur",
+                "somali"
+            ],
+            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (refugees):impacted_community",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-23T01:13:07.910488+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US homeland security orders Somali refugees to leave country or be deported"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c19b1e2c-9ab5-4dff-b0bf-82a39ec395a2",
+            "title": "China reportedly considering rare earth export",
+            "keywords": [
+                "ai",
+                "ban",
+                "china",
+                "chip",
+                "consider",
+                "curb",
+                "earth",
+                "export",
+                "rar",
+                "report"
+            ],
+            "entity_signature": "CN:US:ban:china:china considering rare earth export",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-23T15:32:46.511503+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China reportedly considering rare earth export ban after US curbs on AI chips"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "cebe17ce-aa7b-4ad5-9e58-b294c1b7d17f",
+            "title": "New Zealand mayor vows to stop drinking at events",
+            "keywords": [
+                "drink",
+                "event",
+                "journalist",
+                "mayor",
+                "new",
+                "stop",
+                "threaten",
+                "zealand"
+            ],
+            "entity_signature": "NZ:new zealand:new zealand mayor:nz",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-23T15:32:46.511503+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Zealand mayor vows to stop drinking at events after threatening journalist"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
+            "title": "Ex-Syrian military police chief sentenced to",
+            "keywords": [
+                "chief",
+                "death",
+                "militari",
+                "polic",
+                "prison",
+                "saydnaya",
+                "sentenc",
+                "syrian",
+                "tortur"
+            ],
+            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "e2a571d4-6b0f-4fd3-811d-45bf0f618eba",
+            "title": "Singapore police fatally shoot bus driver after",
+            "keywords": [
+                "bus",
+                "driver",
+                "expressway",
+                "fatalli",
+                "injur",
+                "peopl",
+                "polic",
+                "rampag",
+                "shoot",
+                "singapor"
+            ],
+            "entity_signature": "SG:bus driver:collective_faction:judicial & investigative bodies",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-24T08:21:55.238829+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.3,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "aaf59901-f3d7-4c0c-96b2-21d1df191d50",
+            "title": "Trump administration blocked from deporting",
+            "keywords": [
+                "administra",
+                "admitt",
+                "block",
+                "deport",
+                "immigrant",
+                "refuge",
+                "somali",
+                "trump"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:blocked:civilians & impacted communities",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "64fb9fc0-b9fa-49f7-839c-0ec0d013df5c",
+            "title": "Indian financial markets closed on December 25",
+            "keywords": [
+                "clos",
+                "december",
+                "financial",
+                "indian",
+                "market",
+                "monday",
+                "resum",
+                "trad"
+            ],
+            "entity_signature": "IN:economics:in:india",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-25T08:38:51.436725+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Indian financial markets closed on December 25, trading to resume on Monday"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "635b206c-d5e7-4ccc-b8dd-d9ab710ceffa",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "keywords": [
+                "bann",
+                "glass",
+                "meta",
+                "netherland",
+                "sal",
+                "smart"
+            ],
+            "entity_signature": "NL:banned:meta:netherlands",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sale of Meta smart glasses banned in Netherlands"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "75a06399-4aa2-4b35-92f7-9c895b74568c",
+            "title": "Iranian Drones and U.S. Politics Test the Gulf's",
+            "keywords": [
+                "ambi",
+                "dron",
+                "gulf",
+                "iranian",
+                "politic",
+                "test"
+            ],
+            "entity_signature": "IR:US:conflict:geopolitics:gulf's a.i. ambitions",
+            "category": "Business",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-25T16:16:31.081089+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iranian Drones and U.S. Politics Test the Gulf's A.I. Ambitions"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
+            "title": "Economic hardship bites as Nigeria's president",
+            "keywords": [
+                "bit",
+                "economic",
+                "elec",
+                "hardship",
+                "nigeria",
+                "pain",
+                "president",
+                "seek"
+            ],
+            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1bf371dc-b2f7-47b6-975e-f02554a2eece",
+            "title": "Finland accuses Russia of new airspace violation",
+            "keywords": [
+                "accus",
+                "airspac",
+                "finland",
+                "missil",
+                "new",
+                "russia",
+                "shoot",
+                "suspect",
+                "viola"
+            ],
+            "entity_signature": "FI:RU:conflict:down suspected missile:fi",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "e6f12c17-50db-4723-b9af-c15a6cc8de57",
+            "title": "'Hamilton' Says It's Not Being Allowed to Tour",
+            "keywords": [
+                "allow",
+                "china",
+                "hamilton",
+                "tour"
+            ],
+            "entity_signature": "CN:china:china sovereign authorities:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Hamilton' Says It's Not Being Allowed to Tour China"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "70b8d820-89be-4c1e-9195-e51f460babd8",
+            "title": "Al Jazeera network banned from operating in",
+            "keywords": [
+                "bann",
+                "jazeera",
+                "network",
+                "operat",
+                "pakistan"
+            ],
+            "entity_signature": "PK:al jazeera network:banned:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Al Jazeera network banned from operating in Pakistan"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "c0b0062d-edd4-4f63-a5bd-2ee616bf9cef",
+            "title": "One company says Congress just gave it a green",
+            "keywords": [
+                "compani",
+                "congress",
+                "deep",
+                "gav",
+                "green",
+                "just",
+                "light",
+                "min",
+                "one",
+                "sea"
+            ],
+            "entity_signature": "Donald:Donald Trump:congress:leader:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "One company says Congress just gave it a green light for deep-sea mining"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "3b2f5524-0b9a-46ee-9620-9131e0125cfc",
+            "title": "Europe finally builds world-class EVs — but will",
+            "keywords": [
+                "american",
+                "build",
+                "class",
+                "europ",
+                "evs",
+                "finalli",
+                "pay",
+                "pric",
+                "world"
+            ],
+            "entity_signature": "EU:US:builds:eu:europe finally",
+            "category": "Tech",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Europe finally builds world-class EVs — but will Americans pay the price?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "607c9cc0-3baa-4495-83c5-2178bbdecda3",
+            "title": "Boko Haram attack kills dozens of Chadian soldiers",
+            "keywords": [
+                "attack",
+                "boko",
+                "chadian",
+                "dozen",
+                "haram",
+                "kill",
+                "soldier"
+            ],
+            "entity_signature": "NG:attack:boko haram:collective_faction",
+            "category": "National",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Boko Haram attack kills dozens of Chadian soldiers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "c1603e3e-5fe4-4bb1-a65f-24fbb03ac9c3",
+            "title": "UK warned immigration overhaul will leave country",
+            "keywords": [
+                "countri",
+                "europ",
+                "immigra",
+                "leav",
+                "overhaul",
+                "step"
+            ],
+            "entity_signature": "EU:UK:eu:european union:immigration overhaul will leave country 'out of step",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T19:33:36.413101+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UK warned immigration overhaul will leave country 'out of step' with Europe"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "518bf5bc-2e4d-40ab-b930-f999283dcae9",
+            "title": "Study finds AI chatbots abandon safe medical",
+            "keywords": [
+                "abandon",
+                "advic",
+                "ai",
+                "back",
+                "chatbot",
+                "find",
+                "medical",
+                "push",
+                "saf",
+                "studi"
+            ],
+            "entity_signature": "back:north america regional stakeholders:science",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T19:33:36.413101+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Study finds AI chatbots abandon safe medical advice when users push back"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "5e16c71d-cb4c-481e-97fe-26c645673755",
+            "title": "Poland says Russian drone crashed on its territory",
+            "keywords": [
+                "crash",
+                "dron",
+                "poland",
+                "russian",
+                "territori"
+            ],
+            "entity_signature": "PL:RU:army:geopolitics:military command / armed forces",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Poland says Russian drone crashed on its territory"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "Reuters",
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "21969ea7-dce7-4ca7-9798-20052aca0f61",
+            "title": "US ambassador says Cuba's regime is 'shaky' as",
+            "keywords": [
+                "activ",
+                "ambassador",
+                "atten",
+                "cuba",
+                "draw",
+                "militari",
+                "regim",
+                "shaki"
+            ],
+            "entity_signature": "CU:US:ambassador:collective_faction:cu",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "49ea5028-d5e7-404c-9248-ba911861bbfc",
+            "title": "'Sanjeevani' to provide health cover to 5.3 crore",
+            "keywords": [
+                "cover",
+                "cror",
+                "health",
+                "kumar",
+                "minister",
+                "peopl",
+                "provid",
+                "sanjeevani",
+                "satya",
+                "yadav"
+            ],
+            "entity_signature": "india regional stakeholders:sanjeevani' to provide health cover to 5.3 crore people, says minister satya kumar yadav:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-26T23:24:50.177099+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Sanjeevani' to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "1766ee43-418e-4233-9c79-cf85e516cf58",
+            "title": "China delivery rider adopts lost dog, makes it",
+            "keywords": [
+                "adopt",
+                "back",
+                "china",
+                "deliveri",
+                "demand",
+                "dog",
+                "lost",
+                "mak",
+                "owner",
+                "pet"
+            ],
+            "entity_signature": "CN:china:china delivery rider adopts:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "36cc68ca-066c-4ae3-8ad3-f2677e071b38",
+            "title": "Arab bus driver attacked by group of yeshiva Jews",
+            "keywords": [
+                "arab",
+                "attack",
+                "bus",
+                "driver",
+                "group",
+                "jew",
+                "yeshiva"
+            ],
+            "entity_signature": "IL:arab bus driver:attacked:group of yeshiva jews",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Arab bus driver attacked by group of yeshiva Jews"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "30eba3c7-6b7c-4ac4-8506-4527d90f46f4",
+            "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+            "keywords": [
+                "bound",
+                "cuba",
+                "dominican",
+                "fuel",
+                "republic",
+                "seiz",
+                "ship"
+            ],
+            "entity_signature": "CU:US:cu:cuba:cuba-bound fuel shipment",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Dominican Republic seizes Cuba-bound fuel shipment"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "63aeac88-de9d-4c64-a175-77715fcb63c7",
+            "title": "9 pilgrims, including 2 children, killed in SUV",
+            "keywords": [
+                "bengaluru",
+                "children",
+                "crash",
+                "highway",
+                "includ",
+                "kill",
+                "mysuru",
+                "pilgrim",
+                "suv"
+            ],
+            "entity_signature": "9 pilgrims, including 2 children,:children:civilians & impacted communities",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "9 pilgrims, including 2 children, killed in SUV crash on Bengaluru-Mysuru highway"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "d364b5f8-389b-4d6d-bfa7-033e93d14d01",
+            "title": "3 who died while saving lives, 6-yr-old who",
+            "keywords": [
+                "among",
+                "award",
+                "died",
+                "elbru",
+                "honour",
+                "kid",
+                "liv",
+                "old",
+                "sav",
+                "scal"
+            ],
+            "entity_signature": "3 who:children:civilians & impacted communities",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "3 who died while saving lives, 6-yr-old who scaled Mt Elbrus among 22 awarded top kids' honour"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "149ccef8-ee9a-441b-8524-5c5a2981e94b",
+            "title": "'Prompts visible, dates mismatch': HC fines",
+            "keywords": [
+                "ai",
+                "dat",
+                "fin",
+                "generat",
+                "lawyer",
+                "mismatch",
+                "plea",
+                "prompt",
+                "visibl"
+            ],
+            "entity_signature": "court:fines:governance",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-27T02:43:41.769579+00:00",
+            "last_seen": "2026-12-27T02:43:41.769579+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Prompts visible, dates mismatch': HC fines lawyer ₹10,000 for plea generated by AI"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
             ]
         },
         {
@@ -490,195 +1494,6 @@
             ]
         },
         {
-            "arc_id": "9d84f6c2-8e76-42a0-97e5-6f9cd65d5313",
-            "title": "Musk's SpaceX says it restricted Starlink in",
-            "keywords": [
-                "dron",
-                "musk",
-                "restrict",
-                "spacex",
-                "starlink",
-                "ukrain",
-                "use"
-            ],
-            "entity_signature": "UA:Elon:Elon Musk:leader:musk's spacex says it restricted starlink in ukraine over drone use",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-24T08:21:55.238829+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-                "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.6,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "b1d7a181-00a7-4d7c-825c-33fb80bec7de",
-            "title": "Japan agrees record $10 bln in US troop hosting",
-            "keywords": [
-                "agre",
-                "bln",
-                "host",
-                "japan",
-                "pay",
-                "record",
-                "troop"
-            ],
-            "entity_signature": "JP:US:agrees:collective_faction:in us troop",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-25T08:38:51.436725+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Japan agrees record $10 bln in US troop hosting payment",
-                "Japan Will Pay 50 Percent More for U.S. Troop Presence"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "527594b4-79dd-44e1-b03d-c4df9157f5ca",
-            "title": "China warns of global economic chaos over US chip",
-            "keywords": [
-                "chao",
-                "china",
-                "chip",
-                "economic",
-                "global",
-                "law"
-            ],
-            "entity_signature": "CN:US:Donald:Donald Trump:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "China warns of global economic chaos over US chip law",
-                "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "BBC News",
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "1c61bd9b-9000-40b8-bebd-b353245a957a",
-            "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-            "keywords": [
-                "ceas",
-                "end",
-                "fir",
-                "hammer",
-                "kyiv",
-                "minut",
-                "russia"
-            ],
-            "entity_signature": "RU:UA:Donald:Donald Trump:ends",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T08:13:51.033851+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-                "Russia Hammers Kyiv After Christmas Cease-Fire Ends"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "8e13f87d-69f8-4053-a221-8d3e7a48e2c4",
-            "title": "Pakistan shuts down Al Jazeera operations over",
-            "keywords": [
-                "attack",
-                "barrick",
-                "coverag",
-                "jazeera",
-                "min",
-                "opera",
-                "pakistan",
-                "shut"
-            ],
-            "entity_signature": "PK:attack:conflict:coverage",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-                "Pakistan Shuts Down Al Jazeera's Islamabad Bureau"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.6,
-            "sources_involved": [
-                "New York Times",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "f8b36a2c-91f7-4b5a-a762-b14318d67463",
-            "title": "Iraq militia warns residents near US embassy to",
-            "keywords": [
-                "away",
-                "baghdad",
-                "embassi",
-                "iraq",
-                "militia",
-                "mov",
-                "near",
-                "resident",
-                "secur",
-                "tighten"
-            ],
-            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (residents):collective_faction",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
-                "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times",
-                "Reuters"
-            ]
-        },
-        {
             "arc_id": "63b0350c-d6d0-496b-ac57-5c79337fadb7",
             "title": "Israeli attacks on Gaza kill at least four",
             "keywords": [
@@ -709,543 +1524,6 @@
             "sources_involved": [
                 "Al Jazeera",
                 "NPR News"
-            ]
-        },
-        {
-            "arc_id": "7f4a93b0-022b-42e1-ad10-cbf0e6b6a31c",
-            "title": "US homeland security orders Somali refugees to",
-            "keywords": [
-                "countri",
-                "deport",
-                "homeland",
-                "leav",
-                "order",
-                "refuge",
-                "secur",
-                "somali"
-            ],
-            "entity_signature": "US:civilians & impacted communities:civilians & impacted communities (refugees):impacted_community",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-23T01:13:07.910488+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US homeland security orders Somali refugees to leave country or be deported"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c19b1e2c-9ab5-4dff-b0bf-82a39ec395a2",
-            "title": "China reportedly considering rare earth export",
-            "keywords": [
-                "ai",
-                "ban",
-                "china",
-                "chip",
-                "consider",
-                "curb",
-                "earth",
-                "export",
-                "rar",
-                "report"
-            ],
-            "entity_signature": "CN:US:ban:china:china considering rare earth export",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-23T15:32:46.511503+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China reportedly considering rare earth export ban after US curbs on AI chips"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "cebe17ce-aa7b-4ad5-9e58-b294c1b7d17f",
-            "title": "New Zealand mayor vows to stop drinking at events",
-            "keywords": [
-                "drink",
-                "event",
-                "journalist",
-                "mayor",
-                "new",
-                "stop",
-                "threaten",
-                "zealand"
-            ],
-            "entity_signature": "NZ:new zealand:new zealand mayor:nz",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-23T15:32:46.511503+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Zealand mayor vows to stop drinking at events after threatening journalist"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
-            "title": "Ex-Syrian military police chief sentenced to",
-            "keywords": [
-                "chief",
-                "death",
-                "militari",
-                "polic",
-                "prison",
-                "saydnaya",
-                "sentenc",
-                "syrian",
-                "tortur"
-            ],
-            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "e2a571d4-6b0f-4fd3-811d-45bf0f618eba",
-            "title": "Singapore police fatally shoot bus driver after",
-            "keywords": [
-                "bus",
-                "driver",
-                "expressway",
-                "fatalli",
-                "injur",
-                "peopl",
-                "polic",
-                "rampag",
-                "shoot",
-                "singapor"
-            ],
-            "entity_signature": "SG:bus driver:collective_faction:judicial & investigative bodies",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-24T08:21:55.238829+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "aaf59901-f3d7-4c0c-96b2-21d1df191d50",
-            "title": "Trump administration blocked from deporting",
-            "keywords": [
-                "administra",
-                "admitt",
-                "block",
-                "deport",
-                "immigrant",
-                "refuge",
-                "somali",
-                "trump"
-            ],
-            "entity_signature": "US:Donald:Donald Trump:blocked:civilians & impacted communities",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump administration blocked from deporting Somali immigrants admitted as refugees"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "64fb9fc0-b9fa-49f7-839c-0ec0d013df5c",
-            "title": "Indian financial markets closed on December 25",
-            "keywords": [
-                "clos",
-                "december",
-                "financial",
-                "indian",
-                "market",
-                "monday",
-                "resum",
-                "trad"
-            ],
-            "entity_signature": "IN:economics:in:india",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-25T08:38:51.436725+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Indian financial markets closed on December 25, trading to resume on Monday"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "635b206c-d5e7-4ccc-b8dd-d9ab710ceffa",
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "keywords": [
-                "bann",
-                "glass",
-                "meta",
-                "netherland",
-                "sal",
-                "smart"
-            ],
-            "entity_signature": "NL:banned:meta:netherlands",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sale of Meta smart glasses banned in Netherlands"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "75a06399-4aa2-4b35-92f7-9c895b74568c",
-            "title": "Iranian Drones and U.S. Politics Test the Gulf's",
-            "keywords": [
-                "ambi",
-                "dron",
-                "gulf",
-                "iranian",
-                "politic",
-                "test"
-            ],
-            "entity_signature": "IR:US:conflict:geopolitics:gulf's a.i. ambitions",
-            "category": "Business",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iranian Drones and U.S. Politics Test the Gulf's A.I. Ambitions"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
-            "title": "Economic hardship bites as Nigeria's president",
-            "keywords": [
-                "bit",
-                "economic",
-                "elec",
-                "hardship",
-                "nigeria",
-                "pain",
-                "president",
-                "seek"
-            ],
-            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "1bf371dc-b2f7-47b6-975e-f02554a2eece",
-            "title": "Finland accuses Russia of new airspace violation",
-            "keywords": [
-                "accus",
-                "airspac",
-                "finland",
-                "missil",
-                "new",
-                "russia",
-                "shoot",
-                "suspect",
-                "viola"
-            ],
-            "entity_signature": "FI:RU:conflict:down suspected missile:fi",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "e6f12c17-50db-4723-b9af-c15a6cc8de57",
-            "title": "'Hamilton' Says It's Not Being Allowed to Tour",
-            "keywords": [
-                "allow",
-                "china",
-                "hamilton",
-                "tour"
-            ],
-            "entity_signature": "CN:china:china sovereign authorities:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Hamilton' Says It's Not Being Allowed to Tour China"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "70b8d820-89be-4c1e-9195-e51f460babd8",
-            "title": "Al Jazeera network banned from operating in",
-            "keywords": [
-                "bann",
-                "jazeera",
-                "network",
-                "operat",
-                "pakistan"
-            ],
-            "entity_signature": "PK:al jazeera network:banned:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Al Jazeera network banned from operating in Pakistan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "c0b0062d-edd4-4f63-a5bd-2ee616bf9cef",
-            "title": "One company says Congress just gave it a green",
-            "keywords": [
-                "compani",
-                "congress",
-                "deep",
-                "gav",
-                "green",
-                "just",
-                "light",
-                "min",
-                "one",
-                "sea"
-            ],
-            "entity_signature": "Donald:Donald Trump:congress:leader:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "One company says Congress just gave it a green light for deep-sea mining"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "3b2f5524-0b9a-46ee-9620-9131e0125cfc",
-            "title": "Europe finally builds world-class EVs — but will",
-            "keywords": [
-                "american",
-                "build",
-                "class",
-                "europ",
-                "evs",
-                "finalli",
-                "pay",
-                "pric",
-                "world"
-            ],
-            "entity_signature": "EU:US:builds:eu:europe finally",
-            "category": "Tech",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Europe finally builds world-class EVs — but will Americans pay the price?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "607c9cc0-3baa-4495-83c5-2178bbdecda3",
-            "title": "Boko Haram attack kills dozens of Chadian soldiers",
-            "keywords": [
-                "attack",
-                "boko",
-                "chadian",
-                "dozen",
-                "haram",
-                "kill",
-                "soldier"
-            ],
-            "entity_signature": "NG:attack:boko haram:collective_faction",
-            "category": "National",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Boko Haram attack kills dozens of Chadian soldiers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "c1603e3e-5fe4-4bb1-a65f-24fbb03ac9c3",
-            "title": "UK warned immigration overhaul will leave country",
-            "keywords": [
-                "countri",
-                "europ",
-                "immigra",
-                "leav",
-                "overhaul",
-                "step"
-            ],
-            "entity_signature": "EU:UK:eu:european union:immigration overhaul will leave country 'out of step",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T19:33:36.413101+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "UK warned immigration overhaul will leave country 'out of step' with Europe"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "518bf5bc-2e4d-40ab-b930-f999283dcae9",
-            "title": "Study finds AI chatbots abandon safe medical",
-            "keywords": [
-                "abandon",
-                "advic",
-                "ai",
-                "back",
-                "chatbot",
-                "find",
-                "medical",
-                "push",
-                "saf",
-                "studi"
-            ],
-            "entity_signature": "back:north america regional stakeholders:science",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T19:33:36.413101+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Study finds AI chatbots abandon safe medical advice when users push back"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -1406,63 +1684,6 @@
             ]
         },
         {
-            "arc_id": "5e16c71d-cb4c-481e-97fe-26c645673755",
-            "title": "Poland says Russian drone crashed on its territory",
-            "keywords": [
-                "crash",
-                "dron",
-                "poland",
-                "russian",
-                "territori"
-            ],
-            "entity_signature": "PL:RU:army:geopolitics:military command / armed forces",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Poland says Russian drone crashed on its territory"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "21969ea7-dce7-4ca7-9798-20052aca0f61",
-            "title": "US ambassador says Cuba's regime is 'shaky' as",
-            "keywords": [
-                "activ",
-                "ambassador",
-                "atten",
-                "cuba",
-                "draw",
-                "militari",
-                "regim",
-                "shaki"
-            ],
-            "entity_signature": "CU:US:ambassador:collective_faction:cu",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
             "arc_id": "cf846a2b-6018-4765-898e-6cb916a06aa8",
             "title": "Israel's new PM warns against incitement as",
             "keywords": [
@@ -1577,38 +1798,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "49ea5028-d5e7-404c-9248-ba911861bbfc",
-            "title": "'Sanjeevani' to provide health cover to 5.3 crore",
-            "keywords": [
-                "cover",
-                "cror",
-                "health",
-                "kumar",
-                "minister",
-                "peopl",
-                "provid",
-                "sanjeevani",
-                "satya",
-                "yadav"
-            ],
-            "entity_signature": "india regional stakeholders:sanjeevani' to provide health cover to 5.3 crore people, says minister satya kumar yadav:sovereign_stakeholder",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-26T23:24:50.177099+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Sanjeevani' to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
             ]
         },
         {
@@ -2990,190 +3179,6 @@
             "peak_velocity": 0.4,
             "sources_involved": [
                 "Indian Express",
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "fd25bce2-e4e7-4878-ba13-d0f4e5afd20d",
-            "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-            "keywords": [
-                "aged",
-                "die",
-                "egyptian",
-                "king",
-                "moham",
-                "mounir",
-                "pop"
-            ],
-            "entity_signature": "EG:aged 72:dies:eg",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "King of Egyptian pop Mohamed Mounir dies aged 72"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "4ec969e3-9baa-4c9c-8b1e-b10a5401084c",
-            "title": "Nifty, Sensex open flat ahead of Christmas amid",
-            "keywords": [
-                "activ",
-                "ahead",
-                "amid",
-                "bond",
-                "christma",
-                "elevat",
-                "fii",
-                "flat",
-                "nifti",
-                "open"
-            ],
-            "entity_signature": "US:flat ahead of christmas:nifty, sensex:open",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-24T08:21:55.238829+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Nifty, Sensex open flat ahead of Christmas amid subdued FII activity, elevated US bond yields"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "e65c3845-5fb1-49f8-8d24-80b92d720fd8",
-            "title": "Serbia's presidential frontrunner says blast",
-            "keywords": [
-                "blam",
-                "blast",
-                "caus",
-                "frontrunner",
-                "presidential",
-                "russia",
-                "serbia",
-                "soon",
-                "unknown"
-            ],
-            "entity_signature": "RS:RU:rs:ru:russia",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "659f3e07-e6b0-40f7-96dd-d1066157c2c6",
-            "title": "Iran-backed Iraq militia says it attacked US base",
-            "keywords": [
-                "attack",
-                "back",
-                "bas",
-                "iran",
-                "iraq",
-                "kuwait",
-                "militia"
-            ],
-            "entity_signature": "IR:US:backed:collective_faction:insurgent / rebel factions",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran-backed Iraq militia says it attacked US base in Kuwait"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "4c9b8e9a-10d5-4fad-8559-6467acc52130",
-            "title": "Mehbooba says Kashmir's apple, walnut industry",
-            "keywords": [
-                "altar",
-                "appl",
-                "geo",
-                "industri",
-                "kashmir",
-                "mehbooba",
-                "politic",
-                "sacrific",
-                "walnut"
-            ],
-            "entity_signature": "apple:india regional stakeholders:mehbooba says kashmir's apple, walnut industry 'cannot be sacrificed at altar of geo-politics",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Mehbooba says Kashmir's apple, walnut industry 'cannot be sacrificed at altar of geo-politics'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "1ab2b1a3-9f6b-4a73-999f-aeae5a7c7fd2",
-            "title": "Energy Efficiency Services Limited, APEPDCL",
-            "keywords": [
-                "andhra",
-                "apepdcl",
-                "batteri",
-                "efficienci",
-                "energi",
-                "explor",
-                "limit",
-                "pradesh",
-                "project",
-                "servic"
-            ],
-            "entity_signature": "energy efficiency services limited, apepdcl:explore:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-25T21:26:41.657178+00:00",
-            "last_seen": "2026-12-26T01:30:25.749565+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
                 "The Hindu"
             ]
         }
