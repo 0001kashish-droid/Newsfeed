@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29T23:52:05.471520+00:00",
+    "last_updated": "2026-12-30T05:11:30.391637+00:00",
     "arcs": [
         {
             "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
@@ -21,8 +21,8 @@
                 "Europe"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 44,
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 45,
             "chapter_titles": [
                 "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
                 "Ukraine strikes Crimea bridge again",
@@ -67,7 +67,8 @@
                 "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
                 "Russia and Ukraine set to swap 1,400 more POWs",
                 "Russian attack on Ukraine kills three people",
-                "Zelenskyy warns Russia planning significant New Year's Eve missile attack"
+                "Zelenskyy warns Russia planning significant New Year's Eve missile attack",
+                "Russian missile attack hits Kyiv hours before New Year ceasefire"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.15,
@@ -101,7 +102,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-23T07:39:46.265479+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 26,
             "chapter_titles": [
                 "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -144,6 +145,55 @@
             ]
         },
         {
+            "arc_id": "203a8726-c1a5-44fe-9c29-cd545bdb051e",
+            "title": "Trump Says U.S. Has Launched Military Strike on",
+            "keywords": [
+                "cuba",
+                "launch",
+                "militari",
+                "strik",
+                "trump"
+            ],
+            "entity_signature": "CU:US:Donald:Donald Trump:conflict",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-28T08:45:09.794747+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 16,
+            "chapter_titles": [
+                "Trump Says U.S. Has Launched Military Strike on Cuba",
+                "Trump Claims Cuba Poses 'Direct' Threat as He Seeks to Justify Attack",
+                "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+                "Trump's Cuba strikes trigger global backlash",
+                "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+                "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+                "Trump Claims U.S. Faced 'Direct' Threat While Warning Cuba's Leaders",
+                "Cuba vows defiance after U.S. military strikes",
+                "Cuba shows war is lame duck Trump's hallmark – despite what US voters want",
+                "What Russia thinks of US strikes on Cuba",
+                "Why is Trump doubling down on the Monroe Doctrine now?",
+                "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+                "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+                "North Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty'",
+                "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+                "Trump says Rubio holding daily talks with Cuba after US strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Europe",
+                "BBC News",
+                "NPR News",
+                "New York Times",
+                "Reuters",
+                "SCMP",
+                "The Guardian"
+            ]
+        },
+        {
             "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
             "title": "Israeli military says it struck Hezbollah's chief",
             "keywords": [
@@ -159,7 +209,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 15,
             "chapter_titles": [
                 "Israeli military says it struck Hezbollah's chief of staff",
@@ -191,95 +241,6 @@
             ]
         },
         {
-            "arc_id": "203a8726-c1a5-44fe-9c29-cd545bdb051e",
-            "title": "Trump Says U.S. Has Launched Military Strike on",
-            "keywords": [
-                "cuba",
-                "launch",
-                "militari",
-                "strik",
-                "trump"
-            ],
-            "entity_signature": "CU:US:Donald:Donald Trump:conflict",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 14,
-            "chapter_titles": [
-                "Trump Says U.S. Has Launched Military Strike on Cuba",
-                "Trump Claims Cuba Poses 'Direct' Threat as He Seeks to Justify Attack",
-                "Cuba strikes spur Democrats to seek limits on Trump's war powers",
-                "Trump's Cuba strikes trigger global backlash",
-                "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-                "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-                "Trump Claims U.S. Faced 'Direct' Threat While Warning Cuba's Leaders",
-                "Cuba vows defiance after U.S. military strikes",
-                "Cuba shows war is lame duck Trump's hallmark – despite what US voters want",
-                "What Russia thinks of US strikes on Cuba",
-                "Why is Trump doubling down on the Monroe Doctrine now?",
-                "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-                "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-                "North Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.7,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Europe",
-                "NPR News",
-                "New York Times",
-                "Reuters",
-                "SCMP",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "b35b7c7c-9b20-430e-a39b-c67a396894ea",
-            "title": "Ex-PM Hasina to return to Bangladesh on Saturday",
-            "keywords": [
-                "aid",
-                "bangladesh",
-                "hasina",
-                "return",
-                "saturday"
-            ],
-            "entity_signature": "BD:IN:bangladesh:bangladesh sovereign authorities:bd",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 12,
-            "chapter_titles": [
-                "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-                "India-Bangladesh tensions simmer as Hasina signals bid to return",
-                "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-                "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-                "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-                "BSF on high alert ahead of Sheikh Hasina's proposed return to Bangladesh",
-                "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-                "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-                "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
-                "Bangladesh's Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-                "Sheikh Hasina's failed return threatens India's Bangladesh reset",
-                "Deaths rise to 17 from Bangladesh unrest over Hasina's failed return"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia",
-                "Hindustan Times",
-                "New York Times",
-                "Reuters",
-                "SCMP",
-                "The Hindu"
-            ]
-        },
-        {
             "arc_id": "32bb619c-f585-491f-9636-39906599590d",
             "title": "Polls open for Serbian presidential vote in wake",
             "keywords": [
@@ -299,7 +260,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 10,
             "chapter_titles": [
                 "Polls open for Serbian presidential vote in wake of deadly factory blast",
@@ -343,7 +304,7 @@
                 "Global"
             ],
             "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 5,
             "chapter_titles": [
                 "Cuba calls for emergency meeting of UN Security Council after US strikes",
@@ -379,7 +340,7 @@
                 "Asia-Pacific"
             ],
             "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 4,
             "chapter_titles": [
                 "Megaspeed now faces criminal charges in Singapore",
@@ -415,7 +376,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "At least 21 killed in Cameroon crowd crush before French rapper's show",
@@ -448,7 +409,7 @@
                 "Asia-Pacific"
             ],
             "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "Taiwan Rejects Trump's Claim that Island is Part of China",
@@ -480,7 +441,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 2,
             "chapter_titles": [
                 "Funeral taking place for Hezbollah commander killed in Israeli strike",
@@ -512,7 +473,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
             "chapter_count": 2,
             "chapter_titles": [
                 "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
@@ -523,6 +484,1291 @@
             "sources_involved": [
                 "Al Jazeera",
                 "France 24"
+            ]
+        },
+        {
+            "arc_id": "90be97be-4c43-4d40-b43b-001e1f00e7a7",
+            "title": "Turkey : Building collapses onto highway",
+            "keywords": [
+                "build",
+                "collaps",
+                "highway",
+                "onto",
+                "turkey"
+            ],
+            "entity_signature": "TR:building:collapses onto highway:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Turkey : Building collapses onto highway",
+                "Turkey: Building collapses onto highway"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "64caa323-5671-4be8-bd13-9623335a379c",
+            "title": "Dozens Killed in Saudi Strikes on Red Sea Port",
+            "keywords": [
+                "citi",
+                "dozen",
+                "houthi",
+                "kill",
+                "port",
+                "red",
+                "saudi",
+                "say",
+                "sea",
+                "strik"
+            ],
+            "entity_signature": "IR:SA:collective_faction:dozens:houthis",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+                "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
+            "title": "Ex-Syrian military police chief sentenced to",
+            "keywords": [
+                "chief",
+                "death",
+                "militari",
+                "polic",
+                "prison",
+                "saydnaya",
+                "sentenc",
+                "syrian",
+                "tortur"
+            ],
+            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
+            "title": "Economic hardship bites as Nigeria's president",
+            "keywords": [
+                "bit",
+                "economic",
+                "elec",
+                "hardship",
+                "nigeria",
+                "pain",
+                "president",
+                "seek"
+            ],
+            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-26T15:04:36.690323+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
+            "title": "Beirut flights to resume after street protests",
+            "keywords": [
+                "air",
+                "beirut",
+                "flight",
+                "protest",
+                "resum",
+                "stopp",
+                "street",
+                "travel"
+            ],
+            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T09:52:00.723463+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beirut flights to resume after street protests stopped air travel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "09831274-1310-4f0e-9ae6-9125c9db05e3",
+            "title": "'No basis' to suggest majority in Northern",
+            "keywords": [
+                "basi",
+                "govern",
+                "ireland",
+                "leav",
+                "major",
+                "northern",
+                "suggest",
+                "union",
+                "wish"
+            ],
+            "entity_signature": "IE:UK:Harris:Kamala:ie",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'No basis' to suggest majority in Northern Ireland wish to leave union, says UK government"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "d0d1db79-2cdf-4fc7-a4ad-b3b910d865b6",
+            "title": "Extreme snowfall kills at least nine in Kashmir",
+            "keywords": [
+                "extrem",
+                "kashmir",
+                "kill",
+                "least",
+                "nin",
+                "region",
+                "snowfall"
+            ],
+            "entity_signature": "JP:extreme snowfall:japan:jp",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Extreme snowfall kills at least nine in Kashmir region"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "5652bd29-592b-44dc-aeeb-3049e6ca1c41",
+            "title": "Choking fires, deadly heat and devastating",
+            "keywords": [
+                "chok",
+                "deadli",
+                "devastat",
+                "extrem",
+                "fir",
+                "flood",
+                "heat",
+                "weather"
+            ],
+            "entity_signature": ", deadly heat and devastating floods:choking:climate",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
+            "title": "No, Israel isn't getting ready to ban Christianity",
+            "keywords": [
+                "ban",
+                "christian",
+                "gett",
+                "isn",
+                "israel",
+                "readi"
+            ],
+            "entity_signature": "IL:ban:christianity:facebook",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "No, Israel isn't getting ready to ban Christianity"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "a684fcd4-ad35-4e5d-a3b4-930d2e762b9d",
+            "title": "Israel's Eisenkot orders task force to tackle",
+            "keywords": [
+                "anti",
+                "arrest",
+                "eisenkot",
+                "forc",
+                "govt",
+                "israel",
+                "order",
+                "riot",
+                "tackl",
+                "task"
+            ],
+            "entity_signature": "IL:arrested:during anti-govt riots:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
+            "title": "Death toll in Gaza Strip reaches 75,000, health",
+            "keywords": [
+                "death",
+                "gaza",
+                "health",
+                "ministri",
+                "reach",
+                "strip",
+                "toll"
+            ],
+            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T02:46:38.085909+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Death toll in Gaza Strip reaches 75,000, health ministry says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "63862141-b13c-4db5-946e-cec4a120f0a4",
+            "title": "No immediate plan for further military action in",
+            "keywords": [
+                "action",
+                "eisenkot",
+                "immediat",
+                "iran",
+                "meet",
+                "militari",
+                "plan",
+                "trump"
+            ],
+            "entity_signature": "IL:IR:US:Donald:Donald Trump",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T02:46:38.085909+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "64f990fe-eb0c-4ace-b668-0efa7560e72c",
+            "title": "Poland's Tusk warns of Russian attempts to divide",
+            "keywords": [
+                "airspac",
+                "attempt",
+                "divid",
+                "nato",
+                "poland",
+                "russian",
+                "tusk",
+                "viola"
+            ],
+            "entity_signature": "EU:PL:RU:eu:european union",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "40741098-cd58-4758-8add-e22d3587ede8",
+            "title": "Ukrainian pilot among four killed in plane crash",
+            "keywords": [
+                "airport",
+                "among",
+                "crash",
+                "four",
+                "kill",
+                "near",
+                "nigerian",
+                "pilot",
+                "plan",
+                "ukrainian"
+            ],
+            "entity_signature": "NG:UA:civilians & impacted communities:civilians & impacted communities (survivor):economy",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Ukrainian pilot among four killed in plane crash near Nigerian airport"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "6affba58-9e54-4467-b980-dbfa0ba229a7",
+            "title": "Cuba Strike Threatens Key U.S. Oil and Gas",
+            "keywords": [
+                "cuba",
+                "gas",
+                "key",
+                "oil",
+                "rout",
+                "shipp",
+                "strik",
+                "threaten"
+            ],
+            "entity_signature": "CU:US:analysts:conflict:cu",
+            "category": "Business",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "cb3f2854-83cf-4a30-8d91-bedf8ed3340b",
+            "title": "Many Cubans Worry More About Daily Survival Than",
+            "keywords": [
+                "attack",
+                "cuban",
+                "daili",
+                "mani",
+                "survival",
+                "worri"
+            ],
+            "entity_signature": "CU:US:attacks:cu:cuba",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-29T18:15:03.166168+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Many Cubans Worry More About Daily Survival Than Further Attacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "4d7af9da-bc76-4348-9790-8b0b21e97f09",
+            "title": "Australian rules player Impey dies in boat",
+            "keywords": [
+                "accident",
+                "australian",
+                "boat",
+                "die",
+                "impey",
+                "player",
+                "rul"
+            ],
+            "entity_signature": "AU:au:australia:australian",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Australian rules player Impey dies in boat accident"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "4db7796c-7b3a-41d1-8711-ad2f794db918",
+            "title": "'Stop being a bully': Americans protest overnight",
+            "keywords": [
+                "american",
+                "bulli",
+                "cuba",
+                "overnight",
+                "protest",
+                "stop",
+                "strik"
+            ],
+            "entity_signature": "CU:US:americans protest overnight st cuba:cu:cuba",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "'Stop being a bully': Americans protest overnight against Cuba strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC US"
+            ]
+        },
+        {
+            "arc_id": "8cea259b-5a88-483a-a436-87db1201a5fe",
+            "title": "Report says New Jersey organ transplant",
+            "keywords": [
+                "jersey",
+                "new",
+                "organ",
+                "organize",
+                "patient",
+                "practic",
+                "put",
+                "report",
+                "risk",
+                "transplant"
+            ],
+            "entity_signature": "health:north america regional stakeholders:report says new jersey organ transplant organization's practices put patients at risk",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Report says New Jersey organ transplant organization's practices put patients at risk"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "bd5be25f-15c2-4c31-9a83-c1474577870c",
+            "title": "Trump's strikes on Cuba put key energy shipping",
+            "keywords": [
+                "cuba",
+                "energi",
+                "key",
+                "put",
+                "risk",
+                "rout",
+                "shipp",
+                "strik",
+                "trump"
+            ],
+            "entity_signature": "CU:Donald:Donald Trump:cu:cuba",
+            "category": "Tech",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump's strikes on Cuba put key energy shipping routes at risk"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "3467fb8c-e959-4c10-b4ba-ad6eccf41d62",
+            "title": "XPeng CEO says humanoid robots could become more",
+            "keywords": [
+                "becom",
+                "car",
+                "ceo",
+                "humanoid",
+                "profitabl",
+                "robot",
+                "xpeng"
+            ],
+            "entity_signature": "north america regional stakeholders:sovereign_stakeholder:xpeng ceo says humanoid robots could become more profitable than its cars",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-29T23:52:04.962017+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "XPeng CEO says humanoid robots could become more profitable than its cars"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "8f32be92-8027-4ae5-84e2-35c43d1539f0",
+            "title": "Cuba backlash at UN meeting puts distance between",
+            "keywords": [
+                "alli",
+                "backlash",
+                "cuba",
+                "distanc",
+                "european",
+                "meet",
+                "put"
+            ],
+            "entity_signature": "CU:EU:US:crisis:cu",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Cuba backlash at UN meeting puts distance between US and European allies"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "347b4f9a-65ab-471d-8580-c8fd4bf8b5ed",
+            "title": "Cubans tell of anxiety and fears over what could",
+            "keywords": [
+                "anxieti",
+                "cuban",
+                "fear",
+                "follow",
+                "strik",
+                "tell"
+            ],
+            "entity_signature": "CU:US:conflict:cu:cuba",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Cubans tell of anxiety and fears over what could follow US strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "1aed73e2-7f91-478f-bb47-0fc7983adeb7",
+            "title": "Oil prices dip despite fresh Houthi strikes on",
+            "keywords": [
+                "despit",
+                "dip",
+                "energi",
+                "faciliti",
+                "fresh",
+                "houthi",
+                "oil",
+                "pric",
+                "saudi",
+                "strik"
+            ],
+            "entity_signature": "SA:houthi:insurgent / rebel factions:insurgent / rebel factions (houthi)",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "369f09a4-9cde-4ae0-afb4-0b9d4ad13fe4",
+            "title": "AI allegations against award-winning writer",
+            "keywords": [
+                "ai",
+                "allega",
+                "award",
+                "literari",
+                "magazin",
+                "prompt",
+                "remov",
+                "stori",
+                "winn",
+                "writer"
+            ],
+            "entity_signature": "ai allegations st award-:asia-pacific regional stakeholders:syntactic_subject",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "AI allegations against award-winning writer prompt literary magazine to remove stories"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "cc1372aa-069f-4b8b-9d1e-32ec410e4372",
+            "title": "Hong Kong's fine for ex-HKMA chief's fintech",
+            "keywords": [
+                "ambi",
+                "chief",
+                "fin",
+                "fintech",
+                "firm",
+                "hkma",
+                "hong",
+                "kong",
+                "stablecoin",
+                "start"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:economics:ex-hkma chief's fintech start-up thwarts firm's stablecoin ambitions",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hong Kong's fine for ex-HKMA chief's fintech start-up thwarts firm's stablecoin ambitions"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "7032e1bd-7e79-4f85-8c0b-4d22b4135afb",
+            "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North",
+            "keywords": [
+                "cuba",
+                "deploy",
+                "jong",
+                "kim",
+                "korea",
+                "long",
+                "missil",
+                "north",
+                "rang",
+                "strik"
+            ],
+            "entity_signature": "CU:KP:US:Jong:Kim",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "b7283b52-518b-4332-bab5-c889cd56c772",
+            "title": "Kowloon Tong station partly closed over",
+            "keywords": [
+                "bomb",
+                "call",
+                "clos",
+                "kowloon",
+                "luggag",
+                "partli",
+                "squad",
+                "sta",
+                "suspiciou",
+                "tong"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:bomb:conflict",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Kowloon Tong station partly closed over suspicious luggage, bomb squad called"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "99d5d653-0f4b-48fa-9150-fdc10bd178af",
+            "title": "The lives Hong Kong lost in 2026",
+            "keywords": [
+                "hong",
+                "kong",
+                "liv",
+                "lost"
+            ],
+            "entity_signature": "2026:advocates:asia-pacific regional stakeholders",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The lives Hong Kong lost in 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "1b6fbd74-a227-4381-b6a5-9defa6664a66",
+            "title": "China builds and tests maglev car designed to",
+            "keywords": [
+                "200km",
+                "build",
+                "car",
+                "china",
+                "design",
+                "maglev",
+                "moon",
+                "reach",
+                "surfac",
+                "test"
+            ],
+            "entity_signature": "CN:and tests maglev car designed:builds:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China builds and tests maglev car designed to reach 200km/h on the moon's surface"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "dfbc36d3-9a89-437c-8c67-be549f51d654",
+            "title": "Philomena Lee, whose search for her son inspired",
+            "keywords": [
+                "aged",
+                "die",
+                "film",
+                "inspir",
+                "lee",
+                "nominat",
+                "oscar",
+                "philomena",
+                "search",
+                "son"
+            ],
+            "entity_signature": "IE:aged 93:dies:ie",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "1e4aa9f7-a09f-40a1-936b-ba29f6cefcbc",
+            "title": "North Korea stole record $7bn in crypto in 2026",
+            "keywords": [
+                "7bn",
+                "agenci",
+                "crypto",
+                "korea",
+                "north",
+                "record",
+                "seoul",
+                "spy",
+                "stol"
+            ],
+            "entity_signature": "KP:KR:kp:kr:north korea",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "9d63e0a5-45fb-43d0-9433-6529c5eca04f",
+            "title": "At least 41 killed in truck crash in central",
+            "keywords": [
+                "central",
+                "crash",
+                "kill",
+                "least",
+                "nigeria",
+                "truck"
+            ],
+            "entity_signature": "NG:at least 41:economy:killed",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "At least 41 killed in truck crash in central Nigeria"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "cc893d14-934f-473f-885a-7cba257c3ae0",
+            "title": "Nigerian presidential candidate pledges to",
+            "keywords": [
+                "candidat",
+                "fuel",
+                "nigerian",
+                "pledg",
+                "presidential",
+                "restor",
+                "subsidi"
+            ],
+            "entity_signature": "NG:election:judicial & investigative bodies:judicial & investigative bodies (police)",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Nigerian presidential candidate pledges to restore fuel subsidies"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "65e695a1-aacb-4c18-84e0-f4290acb781e",
+            "title": "Meta has been selling a sunny story about AI, but",
+            "keywords": [
+                "ai",
+                "chief",
+                "different",
+                "meta",
+                "officer",
+                "paint",
+                "pictur",
+                "privat",
+                "sell",
+                "stori"
+            ],
+            "entity_signature": "meta:meta has been:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "TechCrunch"
+            ]
+        },
+        {
+            "arc_id": "277cb801-9183-4f66-a49b-2ad4665065c6",
+            "title": "UN Condemns U.S. Strikes while Miami cheers",
+            "keywords": [
+                "cheer",
+                "condemn",
+                "miami",
+                "strik"
+            ],
+            "entity_signature": "CU:US:cu:cuba:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "UN Condemns U.S. Strikes while Miami cheers"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "ee5fcfd0-8474-46eb-91da-6033eb51fcbd",
+            "title": "Texas Landowners push back against the Trump",
+            "keywords": [
+                "administra",
+                "back",
+                "border",
+                "landowner",
+                "plan",
+                "push",
+                "texa",
+                "trump",
+                "wall"
+            ],
+            "entity_signature": "Donald:Donald Trump:back:leader:north america regional stakeholders",
+            "category": "National",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Texas Landowners push back against the Trump administration's border wall plans"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "12f74cf9-0250-441a-94e2-d692dfa39e02",
+            "title": "DSS seeks action over threat to Karnataka Home",
+            "keywords": [
+                "action",
+                "bas",
+                "dss",
+                "hom",
+                "karnataka",
+                "kharg",
+                "mangaluru",
+                "minister",
+                "person",
+                "priyank"
+            ],
+            "entity_signature": "action:dss:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "DSS seeks action over threat to Karnataka Home Minister Priyank Kharge by Mangaluru-based person"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "c5d1de4e-db01-40fc-8c65-64979d4741f2",
+            "title": "PM Modi targets Opposition over 'lies' during",
+            "keywords": [
+                "debat",
+                "lie",
+                "modi",
+                "opposi",
+                "parlia",
+                "target",
+                "tribal",
+                "welfar"
+            ],
+            "entity_signature": "Modi:Narendra:india regional stakeholders:leader:opposition",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "PM Modi targets Opposition over 'lies' during tribal welfare debate in Parliament"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "10b989fe-496d-434a-8fed-3fd6d5a8ea78",
+            "title": "Bombay HC upholds life sentence handed down to",
+            "keywords": [
+                "bombay",
+                "granddaughter",
+                "hand",
+                "impregnat",
+                "lif",
+                "man",
+                "old",
+                "rap",
+                "sentenc",
+                "uphold"
+            ],
+            "entity_signature": "bombay hc upholds life:court:governance",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Bombay HC upholds life sentence handed down to man for raping, impregnating 12-year-old granddaughter"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "e7efe8c3-3992-46c1-a1dc-c8e9549e33a8",
+            "title": "Pentagon report points to Beijing's support to",
+            "keywords": [
+                "attack",
+                "beij",
+                "pahalgam",
+                "pakistan",
+                "pentagon",
+                "point",
+                "post",
+                "report",
+                "support",
+                "tension"
+            ],
+            "entity_signature": "CN:PK:attack:china:china sovereign authorities",
+            "category": "National",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-30T05:11:30.135482+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Pentagon report points to Beijing's support to Pakistan during post-Pahalgam attack tension"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "b35b7c7c-9b20-430e-a39b-c67a396894ea",
+            "title": "Ex-PM Hasina to return to Bangladesh on Saturday",
+            "keywords": [
+                "aid",
+                "bangladesh",
+                "hasina",
+                "return",
+                "saturday"
+            ],
+            "entity_signature": "BD:IN:bangladesh:bangladesh sovereign authorities:bd",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-23T21:05:59.148852+00:00",
+            "last_seen": "2026-12-29T23:52:04.962017+00:00",
+            "chapter_count": 12,
+            "chapter_titles": [
+                "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+                "India-Bangladesh tensions simmer as Hasina signals bid to return",
+                "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+                "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+                "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+                "BSF on high alert ahead of Sheikh Hasina's proposed return to Bangladesh",
+                "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+                "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+                "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+                "Bangladesh's Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+                "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+                "Deaths rise to 17 from Bangladesh unrest over Hasina's failed return"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia",
+                "Hindustan Times",
+                "New York Times",
+                "Reuters",
+                "SCMP",
+                "The Hindu"
             ]
         },
         {
@@ -583,156 +1829,6 @@
             "sources_involved": [
                 "Al Jazeera",
                 "SCMP"
-            ]
-        },
-        {
-            "arc_id": "90be97be-4c43-4d40-b43b-001e1f00e7a7",
-            "title": "Turkey : Building collapses onto highway",
-            "keywords": [
-                "build",
-                "collaps",
-                "highway",
-                "onto",
-                "turkey"
-            ],
-            "entity_signature": "TR:building:collapses onto highway:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Turkey : Building collapses onto highway",
-                "Turkey: Building collapses onto highway"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
-            "title": "Ex-Syrian military police chief sentenced to",
-            "keywords": [
-                "chief",
-                "death",
-                "militari",
-                "polic",
-                "prison",
-                "saydnaya",
-                "sentenc",
-                "syrian",
-                "tortur"
-            ],
-            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
-            "title": "Economic hardship bites as Nigeria's president",
-            "keywords": [
-                "bit",
-                "economic",
-                "elec",
-                "hardship",
-                "nigeria",
-                "pain",
-                "president",
-                "seek"
-            ],
-            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
-            "title": "Beirut flights to resume after street protests",
-            "keywords": [
-                "air",
-                "beirut",
-                "flight",
-                "protest",
-                "resum",
-                "stopp",
-                "street",
-                "travel"
-            ],
-            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beirut flights to resume after street protests stopped air travel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "09831274-1310-4f0e-9ae6-9125c9db05e3",
-            "title": "'No basis' to suggest majority in Northern",
-            "keywords": [
-                "basi",
-                "govern",
-                "ireland",
-                "leav",
-                "major",
-                "northern",
-                "suggest",
-                "union",
-                "wish"
-            ],
-            "entity_signature": "IE:UK:Harris:Kamala:ie",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'No basis' to suggest majority in Northern Ireland wish to leave union, says UK government"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -797,125 +1893,6 @@
             ]
         },
         {
-            "arc_id": "d0d1db79-2cdf-4fc7-a4ad-b3b910d865b6",
-            "title": "Extreme snowfall kills at least nine in Kashmir",
-            "keywords": [
-                "extrem",
-                "kashmir",
-                "kill",
-                "least",
-                "nin",
-                "region",
-                "snowfall"
-            ],
-            "entity_signature": "JP:extreme snowfall:japan:jp",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Extreme snowfall kills at least nine in Kashmir region"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "5652bd29-592b-44dc-aeeb-3049e6ca1c41",
-            "title": "Choking fires, deadly heat and devastating",
-            "keywords": [
-                "chok",
-                "deadli",
-                "devastat",
-                "extrem",
-                "fir",
-                "flood",
-                "heat",
-                "weather"
-            ],
-            "entity_signature": ", deadly heat and devastating floods:choking:climate",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
-            "title": "No, Israel isn't getting ready to ban Christianity",
-            "keywords": [
-                "ban",
-                "christian",
-                "gett",
-                "isn",
-                "israel",
-                "readi"
-            ],
-            "entity_signature": "IL:ban:christianity:facebook",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No, Israel isn't getting ready to ban Christianity"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "a684fcd4-ad35-4e5d-a3b4-930d2e762b9d",
-            "title": "Israel's Eisenkot orders task force to tackle",
-            "keywords": [
-                "anti",
-                "arrest",
-                "eisenkot",
-                "forc",
-                "govt",
-                "israel",
-                "order",
-                "riot",
-                "tackl",
-                "task"
-            ],
-            "entity_signature": "IL:arrested:during anti-govt riots:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "479a6e89-8be4-4c3d-ae9e-d2717bab467f",
             "title": "Thousands rally in Europe against US strikes on",
             "keywords": [
@@ -940,65 +1917,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
-            "title": "Death toll in Gaza Strip reaches 75,000, health",
-            "keywords": [
-                "death",
-                "gaza",
-                "health",
-                "ministri",
-                "reach",
-                "strip",
-                "toll"
-            ],
-            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Death toll in Gaza Strip reaches 75,000, health ministry says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "63862141-b13c-4db5-946e-cec4a120f0a4",
-            "title": "No immediate plan for further military action in",
-            "keywords": [
-                "action",
-                "eisenkot",
-                "immediat",
-                "iran",
-                "meet",
-                "militari",
-                "plan",
-                "trump"
-            ],
-            "entity_signature": "IL:IR:US:Donald:Donald Trump",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
             ]
         },
         {
@@ -1030,158 +1948,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "HT Business"
-            ]
-        },
-        {
-            "arc_id": "64f990fe-eb0c-4ace-b668-0efa7560e72c",
-            "title": "Poland's Tusk warns of Russian attempts to divide",
-            "keywords": [
-                "airspac",
-                "attempt",
-                "divid",
-                "nato",
-                "poland",
-                "russian",
-                "tusk",
-                "viola"
-            ],
-            "entity_signature": "EU:PL:RU:eu:european union",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "40741098-cd58-4758-8add-e22d3587ede8",
-            "title": "Ukrainian pilot among four killed in plane crash",
-            "keywords": [
-                "airport",
-                "among",
-                "crash",
-                "four",
-                "kill",
-                "near",
-                "nigerian",
-                "pilot",
-                "plan",
-                "ukrainian"
-            ],
-            "entity_signature": "NG:UA:civilians & impacted communities:civilians & impacted communities (survivor):economy",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukrainian pilot among four killed in plane crash near Nigerian airport"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "6affba58-9e54-4467-b980-dbfa0ba229a7",
-            "title": "Cuba Strike Threatens Key U.S. Oil and Gas",
-            "keywords": [
-                "cuba",
-                "gas",
-                "key",
-                "oil",
-                "rout",
-                "shipp",
-                "strik",
-                "threaten"
-            ],
-            "entity_signature": "CU:US:analysts:conflict:cu",
-            "category": "Business",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "cb3f2854-83cf-4a30-8d91-bedf8ed3340b",
-            "title": "Many Cubans Worry More About Daily Survival Than",
-            "keywords": [
-                "attack",
-                "cuban",
-                "daili",
-                "mani",
-                "survival",
-                "worri"
-            ],
-            "entity_signature": "CU:US:attacks:cu:cuba",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Many Cubans Worry More About Daily Survival Than Further Attacks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "64caa323-5671-4be8-bd13-9623335a379c",
-            "title": "Dozens Killed in Saudi Strikes on Red Sea Port",
-            "keywords": [
-                "citi",
-                "dozen",
-                "houthi",
-                "kill",
-                "port",
-                "red",
-                "saudi",
-                "say",
-                "sea",
-                "strik"
-            ],
-            "entity_signature": "IR:SA:collective_faction:dozens:houthis",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -1337,35 +2103,6 @@
             ]
         },
         {
-            "arc_id": "4d7af9da-bc76-4348-9790-8b0b21e97f09",
-            "title": "Australian rules player Impey dies in boat",
-            "keywords": [
-                "accident",
-                "australian",
-                "boat",
-                "die",
-                "impey",
-                "player",
-                "rul"
-            ],
-            "entity_signature": "AU:au:australia:australian",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Australian rules player Impey dies in boat accident"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
             "arc_id": "03a1e7c5-f00c-442c-96ee-ef45336c9640",
             "title": "US Congress talked tough on China but passed few",
             "keywords": [
@@ -1483,127 +2220,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "4db7796c-7b3a-41d1-8711-ad2f794db918",
-            "title": "'Stop being a bully': Americans protest overnight",
-            "keywords": [
-                "american",
-                "bulli",
-                "cuba",
-                "overnight",
-                "protest",
-                "stop",
-                "strik"
-            ],
-            "entity_signature": "CU:US:americans protest overnight st cuba:cu:cuba",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Stop being a bully': Americans protest overnight against Cuba strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC US"
-            ]
-        },
-        {
-            "arc_id": "8cea259b-5a88-483a-a436-87db1201a5fe",
-            "title": "Report says New Jersey organ transplant",
-            "keywords": [
-                "jersey",
-                "new",
-                "organ",
-                "organize",
-                "patient",
-                "practic",
-                "put",
-                "report",
-                "risk",
-                "transplant"
-            ],
-            "entity_signature": "health:north america regional stakeholders:report says new jersey organ transplant organization's practices put patients at risk",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Report says New Jersey organ transplant organization's practices put patients at risk"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "bd5be25f-15c2-4c31-9a83-c1474577870c",
-            "title": "Trump's strikes on Cuba put key energy shipping",
-            "keywords": [
-                "cuba",
-                "energi",
-                "key",
-                "put",
-                "risk",
-                "rout",
-                "shipp",
-                "strik",
-                "trump"
-            ],
-            "entity_signature": "CU:Donald:Donald Trump:cu:cuba",
-            "category": "Tech",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump's strikes on Cuba put key energy shipping routes at risk"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "3467fb8c-e959-4c10-b4ba-ad6eccf41d62",
-            "title": "XPeng CEO says humanoid robots could become more",
-            "keywords": [
-                "becom",
-                "car",
-                "ceo",
-                "humanoid",
-                "profitabl",
-                "robot",
-                "xpeng"
-            ],
-            "entity_signature": "north america regional stakeholders:sovereign_stakeholder:xpeng ceo says humanoid robots could become more profitable than its cars",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-29T23:52:04.962017+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "XPeng CEO says humanoid robots could become more profitable than its cars"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
             ]
         },
         {
@@ -2575,616 +3191,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Reuters"
-            ]
-        },
-        {
-            "arc_id": "9c741927-1dfc-4fdd-88e8-3594655fb403",
-            "title": "German rescuers race to find six in rubble of",
-            "keywords": [
-                "build",
-                "collaps",
-                "find",
-                "german",
-                "rac",
-                "rescuer",
-                "rubbl",
-                "six"
-            ],
-            "entity_signature": "DE:building:de:german rescuers race to find six in rubble of collapsed",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "German rescuers race to find six in rubble of collapsed building"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "c6835ae9-a87b-418f-b30e-67e610bf903a",
-            "title": "K-pop star Rain faces calls to cancel Myanmar",
-            "keywords": [
-                "avoid",
-                "call",
-                "cancel",
-                "fac",
-                "myanmar",
-                "pop",
-                "propaganda",
-                "rain",
-                "show",
-                "star"
-            ],
-            "entity_signature": "KR:MM:calls:conflict:faces",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "K-pop star Rain faces calls to cancel Myanmar show, avoid being a 'propaganda tool'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "4c23d8c6-17e7-47a6-aaa9-4271ca65cd9f",
-            "title": "Air China's Cuba flight remains on track despite",
-            "keywords": [
-                "air",
-                "china",
-                "cuba",
-                "despit",
-                "flight",
-                "remain",
-                "strik",
-                "tak",
-                "track"
-            ],
-            "entity_signature": "CN:CU:US:. will it take off?:air china's cuba flight remains on track despite us",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Air China's Cuba flight remains on track despite US strikes. Will it take off?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "18eb9d7c-a434-4a50-a31c-ea3afc7774d2",
-            "title": "CUHK launches AI platform to boost gut health",
-            "keywords": [
-                "ai",
-                "better",
-                "boost",
-                "cuhk",
-                "find",
-                "gut",
-                "health",
-                "launch",
-                "platform",
-                "probiotic"
-            ],
-            "entity_signature": "ai platform:asia-pacific regional stakeholders:cuhk",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "CUHK launches AI platform to boost gut health research and find better probiotics"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "1692d8fc-1525-4a99-a0c0-5042e5f06267",
-            "title": "Repeat offender jailed 10 weeks over HK$10,000",
-            "keywords": [
-                "court",
-                "fir",
-                "fuk",
-                "jail",
-                "offender",
-                "relief",
-                "repeat",
-                "scam",
-                "wang"
-            ],
-            "entity_signature": "US:collective_faction:court:crisis",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Repeat offender jailed 10 weeks over HK$10,000 Wang Fuk Court fire relief scam"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "82d67413-4551-4be8-8bd6-267244a2f0d9",
-            "title": "Russia and Ukraine set to swap hundreds more",
-            "keywords": [
-                "hundr",
-                "lawmaker",
-                "moscow",
-                "pow",
-                "russia",
-                "set",
-                "swap",
-                "ukrain"
-            ],
-            "entity_signature": "RU:UA:US:conflict:geopolitics",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "d42a4f30-afba-45b7-b27b-9553a4cb37eb",
-            "title": "Iran officials denounce US attack on Cuba, warn",
-            "keywords": [
-                "attack",
-                "cuba",
-                "denounc",
-                "iran",
-                "official",
-                "peac",
-                "threat",
-                "urgent",
-                "warn"
-            ],
-            "entity_signature": "CU:IR:US:attack:collective_faction",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran officials denounce US attack on Cuba, warn of 'urgent threat' to peace"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "8383bc11-c377-4f75-8182-303d3bbc6d8b",
-            "title": "Seven killed as ethnic violence flares in India's",
-            "keywords": [
-                "ethnic",
-                "flar",
-                "india",
-                "kill",
-                "manipur",
-                "seven",
-                "violenc"
-            ],
-            "entity_signature": "IN:as ethnic violence flares:in:india",
-            "category": "World",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Seven killed as ethnic violence flares in India's Manipur"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "a8190314-edf3-4619-8eb6-66d922226673",
-            "title": "Salva Kiir seeks to extend 15-year rule in South",
-            "keywords": [
-                "elec",
-                "extend",
-                "kiir",
-                "rul",
-                "salva",
-                "seek",
-                "south",
-                "sudan"
-            ],
-            "entity_signature": "election:extend 15-year rule:middle east regional stakeholders",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Salva Kiir seeks to extend 15-year rule in South Sudan election"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "e75d8434-eff6-4f9d-ad41-8afbeee39a91",
-            "title": "Why well-timed Polymarket trades on Cuban strikes",
-            "keywords": [
-                "cuban",
-                "insider",
-                "polymarket",
-                "rais",
-                "strik",
-                "suspicion",
-                "tim",
-                "trad",
-                "well"
-            ],
-            "entity_signature": "CU:US:analyst:climate:conflict",
-            "category": "National",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News"
-            ]
-        },
-        {
-            "arc_id": "ae4f89b5-6758-4843-bd61-e96a42743411",
-            "title": "Left parties, student groups protest alleged U.S",
-            "keywords": [
-                "alleg",
-                "attack",
-                "cuba",
-                "delhi",
-                "detain",
-                "group",
-                "left",
-                "murti",
-                "parti",
-                "protest"
-            ],
-            "entity_signature": "CU:US:attack:civic activists / protesters:civic activists / protesters (protesters)",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Left parties, student groups protest alleged U.S. attack on Cuba at Delhi's Teen Murti, several detained"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "0e423490-4bf9-4dfd-89a0-d921116c3885",
-            "title": "How Chinese Carmakers Are Avoiding Europe's",
-            "keywords": [
-                "avoid",
-                "build",
-                "carmaker",
-                "chines",
-                "europ",
-                "evs",
-                "spain",
-                "tariff"
-            ],
-            "entity_signature": "CN:ES:EU:building:china",
-            "category": "Business",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "631867cf-af8e-43d6-a852-f69336e0313e",
-            "title": "Plea in SC challenges Madras HC order striking",
-            "keywords": [
-                "challeng",
-                "christian",
-                "fisher",
-                "madra",
-                "order",
-                "plea",
-                "quota",
-                "strik"
-            ],
-            "entity_signature": "down quota:india regional stakeholders:plea in sc challenges madras hc order",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-29T10:29:22.802228+00:00",
-            "last_seen": "2026-12-29T10:29:22.802228+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Plea in SC challenges Madras HC order striking down quota for Christian fishers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "5cbf53eb-faf6-491e-be51-4864ba580223",
-            "title": "Pope Leo laments 'darkness of wars' and warns of",
-            "keywords": [
-                "ai",
-                "christma",
-                "dark",
-                "lament",
-                "leo",
-                "messag",
-                "pop",
-                "risk",
-                "war"
-            ],
-            "entity_signature": "PS:UA:civilian:civilians & impacted communities:civilians & impacted communities (civilian)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-25T16:16:31.081089+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Pope Leo laments 'darkness of wars' and warns of AI risks in Christmas message",
-                "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-                "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe",
-                "NPR News",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "16d2ccbd-8486-48c0-9e90-545675e8bb1f",
-            "title": "Sensex drops over 100 points, Nifty down 70",
-            "keywords": [
-                "drop",
-                "market",
-                "nifti",
-                "open",
-                "point",
-                "red",
-                "sensex"
-            ],
-            "entity_signature": "india regional stakeholders:open:red",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sensex drops over 100 points, Nifty down 70 points as markets open in red"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "fabd5c08-6a9f-4212-b078-38628c6cd535",
-            "title": "'It's bombs, not thunder': Cubans at home and",
-            "keywords": [
-                "abroad",
-                "bomb",
-                "cuban",
-                "hom",
-                "react",
-                "thunder"
-            ],
-            "entity_signature": "CU:US:, not thunder:bombs:citizens",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'It's bombs, not thunder': Cubans at home and abroad react"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "f0ac04a9-1205-4383-b95e-d5521f0d773b",
-            "title": "US judge closes Musk, Tesla fund created through",
-            "keywords": [
-                "clos",
-                "creat",
-                "fund",
-                "judg",
-                "musk",
-                "sec",
-                "settle",
-                "tesla"
-            ],
-            "entity_signature": "US:Elon:Elon Musk:created:judge",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "US judge closes Musk, Tesla fund created through SEC settlement"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "53f2f501-475a-4e7c-ab2e-c8fa45c03fd6",
-            "title": "Cross-party MPs urge Burnham to condemn US strike",
-            "keywords": [
-                "burnham",
-                "condemn",
-                "cross",
-                "cuba",
-                "mps",
-                "parti",
-                "strik",
-                "urg"
-            ],
-            "entity_signature": "CU:US:burnham:conflict:cross-party mps",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cross-party MPs urge Burnham to condemn US strike on Cuba"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "af35172f-6ba0-48bc-a1cc-823101060294",
-            "title": "China teacher slammed for offering make-up exams",
-            "keywords": [
-                "china",
-                "donor",
-                "exam",
-                "exchang",
-                "mak",
-                "offer",
-                "organ",
-                "sign",
-                "slamm",
-                "teacher"
-            ],
-            "entity_signature": "CN:-ups:china:china sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "China teacher slammed for offering make-up exams in exchange for organ donor sign-ups"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "f5c9c855-5339-4492-8043-b962313825d5",
-            "title": "Southern Australia warned of 'catastrophic'",
-            "keywords": [
-                "australia",
-                "bushfir",
-                "catastrophic",
-                "risk",
-                "southern"
-            ],
-            "entity_signature": "AU:au:australia:of 'catastrophic' bushfire risk",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-29T02:46:38.085909+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Southern Australia warned of 'catastrophic' bushfire risk"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
             ]
         }
     ],
