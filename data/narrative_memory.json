@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T01:13:43.222919+00:00",
+    "last_updated": "2026-12-31T08:22:04.678646+00:00",
     "arcs": [
         {
             "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
@@ -21,7 +21,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
             "chapter_count": 54,
             "chapter_titles": [
                 "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
@@ -111,8 +111,8 @@
                 "Europe"
             ],
             "first_seen": "2026-12-23T07:39:46.265479+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 30,
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 32,
             "chapter_titles": [
                 "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
                 "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
@@ -143,7 +143,9 @@
                 "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
                 "Ukrainians hope for respite as two-day ceasefire due to begin",
                 "Ukrainians hope for respite ahead of new year ceasefire",
-                "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+                "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+                "New year ceasefire between Russia and Ukraine appears to be holding",
+                "Ceasefire in effect between Ukraine and Russia as US monitors"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
@@ -155,6 +157,95 @@
                 "NPR News",
                 "SCMP",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "203a8726-c1a5-44fe-9c29-cd545bdb051e",
+            "title": "Trump Says U.S. Has Launched Military Strike on",
+            "keywords": [
+                "cuba",
+                "launch",
+                "militari",
+                "strik",
+                "trump"
+            ],
+            "entity_signature": "CU:US:Donald:Donald Trump:conflict",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-28T08:45:09.794747+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 21,
+            "chapter_titles": [
+                "Trump Says U.S. Has Launched Military Strike on Cuba",
+                "Trump Claims Cuba Poses 'Direct' Threat as He Seeks to Justify Attack",
+                "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+                "Trump's Cuba strikes trigger global backlash",
+                "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+                "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+                "Trump Claims U.S. Faced 'Direct' Threat While Warning Cuba's Leaders",
+                "Cuba vows defiance after U.S. military strikes",
+                "Cuba shows war is lame duck Trump's hallmark – despite what US voters want",
+                "What Russia thinks of US strikes on Cuba",
+                "Why is Trump doubling down on the Monroe Doctrine now?",
+                "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+                "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+                "North Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty'",
+                "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+                "Trump says Rubio holding daily talks with Cuba after US strikes",
+                "Trump says US talking to Cuba 'on daily basis' after strikes",
+                "How people in Cuba feel after US strikes",
+                "Five moments that defined the U.S.-Cuba relationship",
+                "Trump promises a 'free Cuba' at meeting of Latin American allies",
+                "Cuban president vows never to surrender as US urges Americans to consider leaving island"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC Europe",
+                "BBC News",
+                "BBC US",
+                "NPR News",
+                "New York Times",
+                "Reuters",
+                "SCMP",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "347b4f9a-65ab-471d-8580-c8fd4bf8b5ed",
+            "title": "Cubans tell of anxiety and fears over what could",
+            "keywords": [
+                "anxieti",
+                "cuban",
+                "fear",
+                "follow",
+                "strik",
+                "tell"
+            ],
+            "entity_signature": "CU:US:conflict:cu:cuba",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 4,
+            "chapter_titles": [
+                "Cubans tell of anxiety and fears over what could follow US strikes",
+                "On the ground in Cuba after US strikes",
+                "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+                "Who can hold the US accountable for the Havana strike?"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Al Jazeera",
+                "BBC News",
+                "BBC US",
+                "New York Times"
             ]
         },
         {
@@ -176,7 +267,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "At least 21 killed in Cameroon crowd crush before French rapper's show",
@@ -189,6 +280,1512 @@
                 "New York Times",
                 "SCMP",
                 "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "9ac5af00-5fd3-4c4c-8289-4b0712fae078",
+            "title": "Funeral taking place for Hezbollah commander",
+            "keywords": [
+                "commander",
+                "funeral",
+                "hezbollah",
+                "israeli",
+                "kill",
+                "plac",
+                "strik",
+                "tak"
+            ],
+            "entity_signature": "IL:collective_faction:commander:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Funeral taking place for Hezbollah commander killed in Israeli strike",
+                "Funeral held for Hezbollah commander killed in Israeli strike"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "BBC Middle East",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "369f09a4-9cde-4ae0-afb4-0b9d4ad13fe4",
+            "title": "AI allegations against award-winning writer",
+            "keywords": [
+                "ai",
+                "allega",
+                "award",
+                "literari",
+                "magazin",
+                "prompt",
+                "remov",
+                "stori",
+                "winn",
+                "writer"
+            ],
+            "entity_signature": "ai allegations st award-:asia-pacific regional stakeholders:syntactic_subject",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "AI allegations against award-winning writer prompt literary magazine to remove stories",
+                "AI allegations against award-winning Australian writer prompt magazine to remove stories"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "ccd0965d-85a7-4645-981c-0eb02d383017",
+            "title": "UAE orders trial of flydubai co-pilot over",
+            "keywords": [
+                "crash",
+                "flydubai",
+                "israel",
+                "order",
+                "pilot",
+                "plan",
+                "suicid",
+                "trial",
+                "uae"
+            ],
+            "entity_signature": "IL:economy:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+                "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "5eed8318-56a2-4f4f-a0bf-27537fa2900c",
+            "title": "Trump signs legislation to ban Chinese cars from",
+            "keywords": [
+                "ban",
+                "car",
+                "chines",
+                "legisla",
+                "market",
+                "sign",
+                "trump"
+            ],
+            "entity_signature": "CN:US:Donald:Donald Trump:china",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Trump signs legislation to ban Chinese cars from US market",
+                "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "BBC News",
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "7a3e1bcd-36c7-40fb-b4d9-50fc6c59e7b4",
+            "title": "Tour bus cliff crash kills 23 tourists in eastern",
+            "keywords": [
+                "bus",
+                "cliff",
+                "crash",
+                "eastern",
+                "kill",
+                "tour",
+                "tourist",
+                "turkey"
+            ],
+            "entity_signature": "TR:23 tourists:economy:kills",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+                "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
+            "title": "Beirut flights to resume after street protests",
+            "keywords": [
+                "air",
+                "beirut",
+                "flight",
+                "protest",
+                "resum",
+                "stopp",
+                "street",
+                "travel"
+            ],
+            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-27T09:52:00.723463+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Beirut flights to resume after street protests stopped air travel"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
+            "title": "No, Israel isn't getting ready to ban Christianity",
+            "keywords": [
+                "ban",
+                "christian",
+                "gett",
+                "isn",
+                "israel",
+                "readi"
+            ],
+            "entity_signature": "IL:ban:christianity:facebook",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "No, Israel isn't getting ready to ban Christianity"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "a684fcd4-ad35-4e5d-a3b4-930d2e762b9d",
+            "title": "Israel's Eisenkot orders task force to tackle",
+            "keywords": [
+                "anti",
+                "arrest",
+                "eisenkot",
+                "forc",
+                "govt",
+                "israel",
+                "order",
+                "riot",
+                "tackl",
+                "task"
+            ],
+            "entity_signature": "IL:arrested:during anti-govt riots:il",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
+            "title": "Death toll in Gaza Strip reaches 75,000, health",
+            "keywords": [
+                "death",
+                "gaza",
+                "health",
+                "ministri",
+                "reach",
+                "strip",
+                "toll"
+            ],
+            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T02:46:38.085909+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Death toll in Gaza Strip reaches 75,000, health ministry says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "d4cf10fd-2234-4fe6-8e67-6cf34a18f47f",
+            "title": "New UK-funded French task force to target small",
+            "keywords": [
+                "boat",
+                "cross",
+                "forc",
+                "french",
+                "fund",
+                "new",
+                "remot",
+                "small",
+                "spot",
+                "target"
+            ],
+            "entity_signature": "FR:UK:fr:france:new uk-funded french task force",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New UK-funded French task force to target small boat crossings from remote spots"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe",
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "73835137-85cc-464a-85c5-7b2976a3c483",
+            "title": "Record sightings, fatal attacks, brutal culls",
+            "keywords": [
+                "attack",
+                "bear",
+                "brutal",
+                "cull",
+                "fatal",
+                "record",
+                "sight"
+            ],
+            "entity_signature": ", brutal culls:asia-pacific regional stakeholders:attacks",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c06e255d-14df-4d74-96f3-3ed298f9cb36",
+            "title": "Oliver Tree, Michelle DuBarry and Other Key",
+            "keywords": [
+                "died",
+                "dubarri",
+                "figur",
+                "key",
+                "michell",
+                "oliver",
+                "tree"
+            ],
+            "entity_signature": "2026:asia-pacific regional stakeholders:died",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "7112e2d7-f38b-4c25-ab44-4fa6bbfb0c1f",
+            "title": "Dune: Part Three gets China release despite row",
+            "keywords": [
+                "china",
+                "dalai",
+                "despit",
+                "dun",
+                "get",
+                "lama",
+                "part",
+                "releas",
+                "remark",
+                "row"
+            ],
+            "entity_signature": "CN:china:cn:despite row",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Dune: Part Three gets China release despite row over Dalai Lama remarks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "08d1f8c1-43e9-4913-beef-8676d681b7ed",
+            "title": "Corsican crime figure shot dead in French Riviera",
+            "keywords": [
+                "corsican",
+                "crim",
+                "dead",
+                "figur",
+                "french",
+                "riviera",
+                "shot"
+            ],
+            "entity_signature": "FR:corsican crime figure:dead:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Corsican crime figure shot dead in French Riviera"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "ef147437-54c6-47f1-a86d-29fead0aaa2d",
+            "title": "Resident investigated after eight killed in",
+            "keywords": [
+                "build",
+                "collaps",
+                "eight",
+                "german",
+                "investigat",
+                "kill",
+                "resident"
+            ],
+            "entity_signature": "DE:civilians & impacted communities:civilians & impacted communities (resident):crisis",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Resident investigated after eight killed in German building collapse"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "219995a3-dd02-4dfc-975f-4a376428346f",
+            "title": "Britons detained in Iran sign joint letter by",
+            "keywords": [
+                "appeal",
+                "briton",
+                "detain",
+                "european",
+                "help",
+                "iran",
+                "joint",
+                "letter",
+                "sign"
+            ],
+            "entity_signature": "IR:britons detained in iran:ir:iran",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Britons detained in Iran sign joint letter by Europeans appealing for help"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "5369561f-afd1-4fd4-a4ae-c631eaf61b5f",
+            "title": "Two women killed by intercepted Houthi missile",
+            "keywords": [
+                "debri",
+                "houthi",
+                "intercept",
+                "kill",
+                "missil",
+                "official",
+                "riyadh",
+                "say",
+                "two",
+                "women"
+            ],
+            "entity_signature": "IR:SA:by intercepted houthi:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "00788b41-1d04-4f52-953a-6ec340a4f1af",
+            "title": "His Gamble Helped Beat Back Heroin, but Potent",
+            "keywords": [
+                "back",
+                "beat",
+                "chang",
+                "drug",
+                "gambl",
+                "help",
+                "heroin",
+                "new",
+                "potent",
+                "stak"
+            ],
+            "entity_signature": "PT:back:heroin, but potent new drugs have changed the stakes:his gamble helped beat",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "8eadc8ed-6124-424f-b1f7-2350cbbb42fc",
+            "title": "SEBI tightens property transaction rules for",
+            "keywords": [
+                "contact",
+                "deal",
+                "employe",
+                "mandat",
+                "nod",
+                "official",
+                "prior",
+                "properti",
+                "rul",
+                "sebi"
+            ],
+            "entity_signature": "collective_faction:dealings with official:employees, mandates prior nod",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "SEBI tightens property transaction rules for employees, mandates prior nod for dealings with official contacts"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "74be206e-3298-4f1d-a682-57d84ece0783",
+            "title": "Vance and Rubio navigate 2028 election tightrope",
+            "keywords": [
+                "attack",
+                "cuba",
+                "elec",
+                "navigat",
+                "rubio",
+                "tightrop",
+                "vanc"
+            ],
+            "entity_signature": "CU:Donald:Donald Trump:attack:conflict",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Vance and Rubio navigate 2028 election tightrope after Cuba attack"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC News",
+                "BBC US"
+            ]
+        },
+        {
+            "arc_id": "60004af2-28e4-447c-a0de-641b3db8d49d",
+            "title": "Chinese Intelligence Used WilmerHale Lawyer to",
+            "keywords": [
+                "chines",
+                "diplomat",
+                "intelligenc",
+                "lawyer",
+                "sex",
+                "target",
+                "used",
+                "wilmerhal"
+            ],
+            "entity_signature": "CN:US:china:chinese intelligence used wilmerhale lawyer:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "4e977345-c30c-4cfb-b780-6eca776c3164",
+            "title": "German police charge man with murder after fire",
+            "keywords": [
+                "apart",
+                "charg",
+                "collaps",
+                "fir",
+                "german",
+                "man",
+                "murder",
+                "polic",
+                "trigger"
+            ],
+            "entity_signature": "DE:collective_faction:crisis:de",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "German police charge man with murder after fire triggers apartment collapse"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "119d05e3-e026-43b5-b830-2b1cacd77e2b",
+            "title": "Trump signs ban on prediction market gambling",
+            "keywords": [
+                "ban",
+                "death",
+                "gambl",
+                "involv",
+                "market",
+                "predic",
+                "sign",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "Donald:Donald Trump:ban:commission:conflict",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump signs ban on prediction market gambling involving war and death"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "d17773a9-bbeb-4b7f-9385-20056176def7",
+            "title": "Google's Gemini AI code breach is being",
+            "keywords": [
+                "ai",
+                "breach",
+                "cod",
+                "fbi",
+                "gemini",
+                "googl",
+                "investigat"
+            ],
+            "entity_signature": "by the fbi:collective_faction:fbi",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Google's Gemini AI code breach is being investigated by the FBI"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "1071d3dd-a458-4896-b723-17a029902df4",
+            "title": "FlyDubai Pilot Faces Trial on Terrorism Charges",
+            "keywords": [
+                "attack",
+                "aviv",
+                "charg",
+                "fac",
+                "flight",
+                "flydubai",
+                "pilot",
+                "tel",
+                "terrorism",
+                "trial"
+            ],
+            "entity_signature": "IL:conflict:faces:flydubai pilot",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.5,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "40e1a5ca-fcdb-4be3-8f77-d7bc0515708a",
+            "title": "New Dune film to be released in China despite",
+            "keywords": [
+                "cancella",
+                "china",
+                "despit",
+                "dun",
+                "film",
+                "new",
+                "premier",
+                "releas"
+            ],
+            "entity_signature": "CN:china:china despite cancellation of premiere:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Dune film to be released in China despite cancellation of premiere"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "1679c36c-7b84-469b-90ef-824f43bbd5bf",
+            "title": "The EPA won't pull the plug on its online archive",
+            "keywords": [
+                "archiv",
+                "epa",
+                "just",
+                "onlin",
+                "plug",
+                "pull",
+                "won",
+                "yet"
+            ],
+            "entity_signature": "collective_faction:epa:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The EPA won't pull the plug on its online archive just yet"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "d2a312f6-be14-4243-a1c1-87b726f36047",
+            "title": "Hyundai and Kia to Pay $80 Million Settlement",
+            "keywords": [
+                "engin",
+                "fir",
+                "hyundai",
+                "kia",
+                "million",
+                "pay",
+                "pron",
+                "settle"
+            ],
+            "entity_signature": "-prone engines:fire:hyundai and kia to pay $80 million settlement over",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "57741f8f-cca2-4a58-8ebd-2aa778b904de",
+            "title": "A Cyberattack on Ecuador Raises Fears of a",
+            "keywords": [
+                "cyberattack",
+                "ecuador",
+                "fear",
+                "futur",
+                "hack",
+                "rais",
+                "turbulent"
+            ],
+            "entity_signature": "cyberattack on ecuador:economy:fears of a turbulent future of hacks",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "b5fe40d0-f77f-42a7-a037-3643c1f2f002",
+            "title": "Trump's Cuba strikes open new chapter with no",
+            "keywords": [
+                "chapter",
+                "clear",
+                "cuba",
+                "endgam",
+                "new",
+                "open",
+                "strik",
+                "trump"
+            ],
+            "entity_signature": "CU:Donald:Donald Trump:cu:cuba",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump's Cuba strikes open new chapter with no clear endgame"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "02f43a5c-5170-436e-a5fc-293eb03a7eac",
+            "title": "US embassy says Americans in Cuba should consider",
+            "keywords": [
+                "american",
+                "consider",
+                "cuba",
+                "depart",
+                "embassi",
+                "island"
+            ],
+            "entity_signature": "CU:US:cu:cuba:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "US embassy says Americans in Cuba should consider departing the island"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "aa120b22-5587-4edc-98cf-476d72d5ce26",
+            "title": "Woolworths says cyber-attack cost the Australian",
+            "keywords": [
+                "647m",
+                "attack",
+                "australian",
+                "cost",
+                "cyber",
+                "giant",
+                "supermarket",
+                "woolworth"
+            ],
+            "entity_signature": "AU:attack:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "844465f7-431d-4e9e-95d5-7c1b8649fec1",
+            "title": "Islamabad tries to go 'cashless' as Pakistan",
+            "keywords": [
+                "cashless",
+                "digital",
+                "fac",
+                "islamabad",
+                "issu",
+                "pakistan",
+                "pay",
+                "tri"
+            ],
+            "entity_signature": "PK:digital payment issues:faces:islamabad tries to go 'cashless' as pakistan",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "45a2d40d-aa65-4991-92b8-9a0d4dc59056",
+            "title": "Legco weighs probe as lawmaker Johnny Ng's links",
+            "keywords": [
+                "deepen",
+                "johnni",
+                "landslid",
+                "lawmaker",
+                "legco",
+                "link",
+                "owner",
+                "prob",
+                "sit",
+                "weigh"
+            ],
+            "entity_signature": "asia-pacific regional stakeholders:justice:legco",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Legco weighs probe as lawmaker Johnny Ng's links to landslide site owner deepen"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "a0adb0da-3044-4c97-bad1-8d274a34577d",
+            "title": "China's new anti-spy rules target AI and drones",
+            "keywords": [
+                "ai",
+                "anti",
+                "asset",
+                "china",
+                "codifi",
+                "dron",
+                "financial",
+                "inspect",
+                "new",
+                "power"
+            ],
+            "entity_signature": "CN:china:china's new anti-spy:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "China's new anti-spy rules target AI and drones, codify powers to inspect financial assets"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "02d91ad7-ed4c-4124-ac6d-75ea71930afc",
+            "title": "Crans-Montana survivors, loved ones brace for",
+            "keywords": [
+                "anniversari",
+                "brac",
+                "cran",
+                "fir",
+                "first",
+                "lov",
+                "montana",
+                "one",
+                "survivor",
+                "tragedi"
+            ],
+            "entity_signature": "CH:ch:civilians & impacted communities:civilians & impacted communities (survivors)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "053c07cf-0af0-49e4-bb40-32fc714b070d",
+            "title": "Al Jazeera mourns cameraman Eltayib Hassan killed",
+            "keywords": [
+                "cameraman",
+                "eltayib",
+                "hassan",
+                "jazeera",
+                "kill",
+                "mourn",
+                "strik",
+                "sudan"
+            ],
+            "entity_signature": "al jazeera mourns cameraman eltayib hassan:conflict:killed",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "9692a106-3cb7-45bc-8e19-a91bd4dc9f60",
+            "title": "Heaviest snowfall in decades kills at least 25",
+            "keywords": [
+                "decad",
+                "heaviest",
+                "kashmir",
+                "kill",
+                "least",
+                "peopl",
+                "snowfall"
+            ],
+            "entity_signature": "IN:army:heaviest snowfall in decades:impacted_community",
+            "category": "World",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Heaviest snowfall in decades kills at least 25 people in Kashmir"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "810e98a3-48a5-4fa7-ba64-ab5d65506bab",
+            "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on",
+            "keywords": [
+                "airlin",
+                "ask",
+                "brazilian",
+                "impos",
+                "jet",
+                "tariff",
+                "trump"
+            ],
+            "entity_signature": "BR:US:Donald:Donald Trump:br",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "7bd29b17-e46f-44c2-a013-4a5f42bc01eb",
+            "title": "Asian stocks fall, oil gains as Trump weighs Iran",
+            "keywords": [
+                "asian",
+                "fall",
+                "gain",
+                "iran",
+                "oil",
+                "stock",
+                "strik",
+                "trump",
+                "weigh"
+            ],
+            "entity_signature": "IR:Donald:Donald Trump:asian stocks fall, oil gains as trump:economics",
+            "category": "Business",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Asian stocks fall, oil gains as Trump weighs Iran strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "6f57c522-6641-4166-9c1a-7b1448bf9f40",
+            "title": "Jammu and Kashmir avalanche live: Massive",
+            "keywords": [
+                "area",
+                "avalanch",
+                "bandipora",
+                "district",
+                "fear",
+                "gurez",
+                "jammu",
+                "kashmir",
+                "massiv",
+                "several"
+            ],
+            "entity_signature": "gurez area of bandipora district, several feared trapped:india regional stakeholders:massive avalanche",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Jammu and Kashmir avalanche live: Massive avalanche strikes Gurez area of Bandipora district, several feared trapped"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "0f5a650a-6846-4df6-b3e0-7352371dea8d",
+            "title": "Jammu and Kashmir avalanche LIVE: 28 killed, 63",
+            "keywords": [
+                "area",
+                "avalanch",
+                "gurez",
+                "jammu",
+                "kashmir",
+                "kill",
+                "massiv",
+                "miss",
+                "strik"
+            ],
+            "entity_signature": ", 63 missing as massive avalanche strikes gurez area:28:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "bad99e8a-9ce0-45d2-86ed-33f6f8f26a63",
+            "title": "Karnataka Congress plans statewide protests over",
+            "keywords": [
+                "centr",
+                "congress",
+                "drought",
+                "karnataka",
+                "plan",
+                "protest",
+                "relief",
+                "statewid"
+            ],
+            "entity_signature": "congress:india regional stakeholders:karnataka congress plans statewide protests over centre's drought relief",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Karnataka Congress plans statewide protests over Centre's drought relief"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "5e978b51-0030-4e7c-96ff-f6d5d19b18e5",
+            "title": "Maharashtra FDA suspends licences of 39 food",
+            "keywords": [
+                "action",
+                "among",
+                "blinkit",
+                "burger",
+                "establish",
+                "fac",
+                "fda",
+                "food",
+                "king",
+                "licenc"
+            ],
+            "entity_signature": "action:burger king, zepto, blinkit outlets among those:collective_faction",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "d07cdd0c-4348-4f3f-a97f-2ccc9bd2b6e7",
+            "title": "Delhi Traffic Police lists heavy footfall spots",
+            "keywords": [
+                "around",
+                "connaught",
+                "delhi",
+                "eve",
+                "footfall",
+                "heavi",
+                "list",
+                "new",
+                "plac",
+                "polic"
+            ],
+            "entity_signature": "announces:collective_faction:delhi traffic police",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Delhi Traffic Police lists heavy footfall spots, announces restrictions around Connaught Place on New Year's Eve"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "09855e09-7467-457b-9328-5871705ccd1c",
+            "title": "Massive avalanche hits Jammu and Kashmir's Gurez",
+            "keywords": [
+                "abdullah",
+                "avalanch",
+                "gurez",
+                "hit",
+                "jammu",
+                "kashmir",
+                "massiv",
+                "near",
+                "omar",
+                "toll"
+            ],
+            "entity_signature": "india regional stakeholders:massive avalanche hits jammu and kashmir's gurez, cm omar abdullah says toll could be near 60:sovereign_stakeholder",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Massive avalanche hits Jammu and Kashmir's Gurez, CM Omar Abdullah says toll could be near 60"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "f15a203f-a298-405d-a6b1-9fa83e47c0a8",
+            "title": "Hyderabad NY Eve restrictions | Hussain Sagar",
+            "keywords": [
+                "basi",
+                "clos",
+                "eve",
+                "expressway",
+                "flyover",
+                "hussain",
+                "hyderabad",
+                "need",
+                "open",
+                "pvnr"
+            ],
+            "entity_signature": "hyderabad ny eve restrictions | hussain sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, pvnr expressway:india regional stakeholders:open",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hyderabad NY Eve restrictions | Hussain Sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, PVNR Expressway open"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "5d898aa4-a703-4e27-889e-4716dd7cb391",
+            "title": "On-duty CRPF head constable hit by moving train",
+            "keywords": [
+                "constabl",
+                "crpf",
+                "delhi",
+                "die",
+                "duti",
+                "head",
+                "hit",
+                "hospital",
+                "mov",
+                "train"
+            ],
+            "entity_signature": "dies:health:hospital",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "On-duty CRPF head constable hit by moving train in Delhi, dies in hospital"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Hindustan Times"
+            ]
+        },
+        {
+            "arc_id": "8c9b9d70-aa02-4bf4-a7c0-41768be9935f",
+            "title": "Sabarimala pilgrim killed in wild elephant attack",
+            "keywords": [
+                "attack",
+                "elephant",
+                "forest",
+                "kill",
+                "pilgrim",
+                "rout",
+                "sabarimala",
+                "wild"
+            ],
+            "entity_signature": "conflict:india regional stakeholders:killed",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2026-12-31T08:22:04.422665+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Sabarimala pilgrim killed in wild elephant attack on forest route"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
             ]
         },
         {
@@ -220,38 +1817,6 @@
             "peak_velocity": 0.5,
             "sources_involved": [
                 "New York Times"
-            ]
-        },
-        {
-            "arc_id": "9ac5af00-5fd3-4c4c-8289-4b0712fae078",
-            "title": "Funeral taking place for Hezbollah commander",
-            "keywords": [
-                "commander",
-                "funeral",
-                "hezbollah",
-                "israeli",
-                "kill",
-                "plac",
-                "strik",
-                "tak"
-            ],
-            "entity_signature": "IL:collective_faction:commander:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Funeral taking place for Hezbollah commander killed in Israeli strike",
-                "Funeral held for Hezbollah commander killed in Israeli strike"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.7,
-            "sources_involved": [
-                "BBC Middle East",
-                "BBC News"
             ]
         },
         {
@@ -287,39 +1852,6 @@
             ]
         },
         {
-            "arc_id": "369f09a4-9cde-4ae0-afb4-0b9d4ad13fe4",
-            "title": "AI allegations against award-winning writer",
-            "keywords": [
-                "ai",
-                "allega",
-                "award",
-                "literari",
-                "magazin",
-                "prompt",
-                "remov",
-                "stori",
-                "winn",
-                "writer"
-            ],
-            "entity_signature": "ai allegations st award-:asia-pacific regional stakeholders:syntactic_subject",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "AI allegations against award-winning writer prompt literary magazine to remove stories",
-                "AI allegations against award-winning Australian writer prompt magazine to remove stories"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
             "arc_id": "46641e46-6877-496e-8149-e8be6d4074b5",
             "title": "Turkey says its Russian S-400 defence systems",
             "keywords": [
@@ -346,39 +1878,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "France 24",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "ccd0965d-85a7-4645-981c-0eb02d383017",
-            "title": "UAE orders trial of flydubai co-pilot over",
-            "keywords": [
-                "crash",
-                "flydubai",
-                "israel",
-                "order",
-                "pilot",
-                "plan",
-                "suicid",
-                "trial",
-                "uae"
-            ],
-            "entity_signature": "IL:economy:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
-                "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East",
                 "Reuters"
             ]
         },
@@ -417,36 +1916,6 @@
             ]
         },
         {
-            "arc_id": "347b4f9a-65ab-471d-8580-c8fd4bf8b5ed",
-            "title": "Cubans tell of anxiety and fears over what could",
-            "keywords": [
-                "anxieti",
-                "cuban",
-                "fear",
-                "follow",
-                "strik",
-                "tell"
-            ],
-            "entity_signature": "CU:US:conflict:cu:cuba",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Cubans tell of anxiety and fears over what could follow US strikes",
-                "On the ground in Cuba after US strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC News",
-                "BBC US"
-            ]
-        },
-        {
             "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
             "title": "Economic hardship bites as Nigeria's president",
             "keywords": [
@@ -477,125 +1946,6 @@
             ]
         },
         {
-            "arc_id": "e2cfca00-b1bd-43c4-bb21-c6cb8cd924f3",
-            "title": "Beirut flights to resume after street protests",
-            "keywords": [
-                "air",
-                "beirut",
-                "flight",
-                "protest",
-                "resum",
-                "stopp",
-                "street",
-                "travel"
-            ],
-            "entity_signature": "LB:beirut flights:hezbollah:insurgent / rebel factions",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-27T09:52:00.723463+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Beirut flights to resume after street protests stopped air travel"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
-            "title": "No, Israel isn't getting ready to ban Christianity",
-            "keywords": [
-                "ban",
-                "christian",
-                "gett",
-                "isn",
-                "israel",
-                "readi"
-            ],
-            "entity_signature": "IL:ban:christianity:facebook",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No, Israel isn't getting ready to ban Christianity"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "a684fcd4-ad35-4e5d-a3b4-930d2e762b9d",
-            "title": "Israel's Eisenkot orders task force to tackle",
-            "keywords": [
-                "anti",
-                "arrest",
-                "eisenkot",
-                "forc",
-                "govt",
-                "israel",
-                "order",
-                "riot",
-                "tackl",
-                "task"
-            ],
-            "entity_signature": "IL:arrested:during anti-govt riots:il",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
-            "title": "Death toll in Gaza Strip reaches 75,000, health",
-            "keywords": [
-                "death",
-                "gaza",
-                "health",
-                "ministri",
-                "reach",
-                "strip",
-                "toll"
-            ],
-            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Death toll in Gaza Strip reaches 75,000, health ministry says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "7032e1bd-7e79-4f85-8c0b-4d22b4135afb",
             "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North",
             "keywords": [
@@ -620,374 +1970,6 @@
             "chapter_count": 1,
             "chapter_titles": [
                 "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "d4cf10fd-2234-4fe6-8e67-6cf34a18f47f",
-            "title": "New UK-funded French task force to target small",
-            "keywords": [
-                "boat",
-                "cross",
-                "forc",
-                "french",
-                "fund",
-                "new",
-                "remot",
-                "small",
-                "spot",
-                "target"
-            ],
-            "entity_signature": "FR:UK:fr:france:new uk-funded french task force",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New UK-funded French task force to target small boat crossings from remote spots"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "BBC News"
-            ]
-        },
-        {
-            "arc_id": "73835137-85cc-464a-85c5-7b2976a3c483",
-            "title": "Record sightings, fatal attacks, brutal culls",
-            "keywords": [
-                "attack",
-                "bear",
-                "brutal",
-                "cull",
-                "fatal",
-                "record",
-                "sight"
-            ],
-            "entity_signature": ", brutal culls:asia-pacific regional stakeholders:attacks",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c06e255d-14df-4d74-96f3-3ed298f9cb36",
-            "title": "Oliver Tree, Michelle DuBarry and Other Key",
-            "keywords": [
-                "died",
-                "dubarri",
-                "figur",
-                "key",
-                "michell",
-                "oliver",
-                "tree"
-            ],
-            "entity_signature": "2026:asia-pacific regional stakeholders:died",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "7112e2d7-f38b-4c25-ab44-4fa6bbfb0c1f",
-            "title": "Dune: Part Three gets China release despite row",
-            "keywords": [
-                "china",
-                "dalai",
-                "despit",
-                "dun",
-                "get",
-                "lama",
-                "part",
-                "releas",
-                "remark",
-                "row"
-            ],
-            "entity_signature": "CN:china:cn:despite row",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Dune: Part Three gets China release despite row over Dalai Lama remarks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "08d1f8c1-43e9-4913-beef-8676d681b7ed",
-            "title": "Corsican crime figure shot dead in French Riviera",
-            "keywords": [
-                "corsican",
-                "crim",
-                "dead",
-                "figur",
-                "french",
-                "riviera",
-                "shot"
-            ],
-            "entity_signature": "FR:corsican crime figure:dead:fr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Corsican crime figure shot dead in French Riviera"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "ef147437-54c6-47f1-a86d-29fead0aaa2d",
-            "title": "Resident investigated after eight killed in",
-            "keywords": [
-                "build",
-                "collaps",
-                "eight",
-                "german",
-                "investigat",
-                "kill",
-                "resident"
-            ],
-            "entity_signature": "DE:civilians & impacted communities:civilians & impacted communities (resident):crisis",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Resident investigated after eight killed in German building collapse"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "219995a3-dd02-4dfc-975f-4a376428346f",
-            "title": "Britons detained in Iran sign joint letter by",
-            "keywords": [
-                "appeal",
-                "briton",
-                "detain",
-                "european",
-                "help",
-                "iran",
-                "joint",
-                "letter",
-                "sign"
-            ],
-            "entity_signature": "IR:britons detained in iran:ir:iran",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Britons detained in Iran sign joint letter by Europeans appealing for help"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "5369561f-afd1-4fd4-a4ae-c631eaf61b5f",
-            "title": "Two women killed by intercepted Houthi missile",
-            "keywords": [
-                "debri",
-                "houthi",
-                "intercept",
-                "kill",
-                "missil",
-                "official",
-                "riyadh",
-                "say",
-                "two",
-                "women"
-            ],
-            "entity_signature": "IR:SA:by intercepted houthi:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "00788b41-1d04-4f52-953a-6ec340a4f1af",
-            "title": "His Gamble Helped Beat Back Heroin, but Potent",
-            "keywords": [
-                "back",
-                "beat",
-                "chang",
-                "drug",
-                "gambl",
-                "help",
-                "heroin",
-                "new",
-                "potent",
-                "stak"
-            ],
-            "entity_signature": "PT:back:heroin, but potent new drugs have changed the stakes:his gamble helped beat",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "8eadc8ed-6124-424f-b1f7-2350cbbb42fc",
-            "title": "SEBI tightens property transaction rules for",
-            "keywords": [
-                "contact",
-                "deal",
-                "employe",
-                "mandat",
-                "nod",
-                "official",
-                "prior",
-                "properti",
-                "rul",
-                "sebi"
-            ],
-            "entity_signature": "collective_faction:dealings with official:employees, mandates prior nod",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "SEBI tightens property transaction rules for employees, mandates prior nod for dealings with official contacts"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "74be206e-3298-4f1d-a682-57d84ece0783",
-            "title": "Vance and Rubio navigate 2028 election tightrope",
-            "keywords": [
-                "attack",
-                "cuba",
-                "elec",
-                "navigat",
-                "rubio",
-                "tightrop",
-                "vanc"
-            ],
-            "entity_signature": "CU:Donald:Donald Trump:attack:conflict",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Vance and Rubio navigate 2028 election tightrope after Cuba attack"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News",
-                "BBC US"
-            ]
-        },
-        {
-            "arc_id": "60004af2-28e4-447c-a0de-641b3db8d49d",
-            "title": "Chinese Intelligence Used WilmerHale Lawyer to",
-            "keywords": [
-                "chines",
-                "diplomat",
-                "intelligenc",
-                "lawyer",
-                "sex",
-                "target",
-                "used",
-                "wilmerhal"
-            ],
-            "entity_signature": "CN:US:china:chinese intelligence used wilmerhale lawyer:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
@@ -1024,129 +2006,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "4e977345-c30c-4cfb-b780-6eca776c3164",
-            "title": "German police charge man with murder after fire",
-            "keywords": [
-                "apart",
-                "charg",
-                "collaps",
-                "fir",
-                "german",
-                "man",
-                "murder",
-                "polic",
-                "trigger"
-            ],
-            "entity_signature": "DE:collective_faction:crisis:de",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "German police charge man with murder after fire triggers apartment collapse"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "119d05e3-e026-43b5-b830-2b1cacd77e2b",
-            "title": "Trump signs ban on prediction market gambling",
-            "keywords": [
-                "ban",
-                "death",
-                "gambl",
-                "involv",
-                "market",
-                "predic",
-                "sign",
-                "trump",
-                "war"
-            ],
-            "entity_signature": "Donald:Donald Trump:ban:commission:conflict",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump signs ban on prediction market gambling involving war and death"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "d17773a9-bbeb-4b7f-9385-20056176def7",
-            "title": "Google's Gemini AI code breach is being",
-            "keywords": [
-                "ai",
-                "breach",
-                "cod",
-                "fbi",
-                "gemini",
-                "googl",
-                "investigat"
-            ],
-            "entity_signature": "by the fbi:collective_faction:fbi",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Google's Gemini AI code breach is being investigated by the FBI"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "1071d3dd-a458-4896-b723-17a029902df4",
-            "title": "FlyDubai Pilot Faces Trial on Terrorism Charges",
-            "keywords": [
-                "attack",
-                "aviv",
-                "charg",
-                "fac",
-                "flight",
-                "flydubai",
-                "pilot",
-                "tel",
-                "terrorism",
-                "trial"
-            ],
-            "entity_signature": "IL:conflict:faces:flydubai pilot",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "New York Times"
             ]
         },
         {
@@ -1370,36 +2229,6 @@
             ]
         },
         {
-            "arc_id": "40e1a5ca-fcdb-4be3-8f77-d7bc0515708a",
-            "title": "New Dune film to be released in China despite",
-            "keywords": [
-                "cancella",
-                "china",
-                "despit",
-                "dun",
-                "film",
-                "new",
-                "premier",
-                "releas"
-            ],
-            "entity_signature": "CN:china:china despite cancellation of premiere:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Dune film to be released in China despite cancellation of premiere"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
             "arc_id": "01c42b1d-3b82-43dc-966b-b21f06e91632",
             "title": "US companies and 3 countries were main winners",
             "keywords": [
@@ -1552,95 +2381,6 @@
             ]
         },
         {
-            "arc_id": "1679c36c-7b84-469b-90ef-824f43bbd5bf",
-            "title": "The EPA won't pull the plug on its online archive",
-            "keywords": [
-                "archiv",
-                "epa",
-                "just",
-                "onlin",
-                "plug",
-                "pull",
-                "won",
-                "yet"
-            ],
-            "entity_signature": "collective_faction:epa:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The EPA won't pull the plug on its online archive just yet"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "d2a312f6-be14-4243-a1c1-87b726f36047",
-            "title": "Hyundai and Kia to Pay $80 Million Settlement",
-            "keywords": [
-                "engin",
-                "fir",
-                "hyundai",
-                "kia",
-                "million",
-                "pay",
-                "pron",
-                "settle"
-            ],
-            "entity_signature": "-prone engines:fire:hyundai and kia to pay $80 million settlement over",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "57741f8f-cca2-4a58-8ebd-2aa778b904de",
-            "title": "A Cyberattack on Ecuador Raises Fears of a",
-            "keywords": [
-                "cyberattack",
-                "ecuador",
-                "fear",
-                "futur",
-                "hack",
-                "rais",
-                "turbulent"
-            ],
-            "entity_signature": "cyberattack on ecuador:economy:fears of a turbulent future of hacks",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "6f3e5dbd-c50b-415d-bd94-7ed9f1f92c0e",
             "title": "Telangana HC to pronounce orders in Shailima's",
             "keywords": [
@@ -1700,60 +2440,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "203a8726-c1a5-44fe-9c29-cd545bdb051e",
-            "title": "Trump Says U.S. Has Launched Military Strike on",
-            "keywords": [
-                "cuba",
-                "launch",
-                "militari",
-                "strik",
-                "trump"
-            ],
-            "entity_signature": "CU:US:Donald:Donald Trump:conflict",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-30T20:22:26.054171+00:00",
-            "chapter_count": 20,
-            "chapter_titles": [
-                "Trump Says U.S. Has Launched Military Strike on Cuba",
-                "Trump Claims Cuba Poses 'Direct' Threat as He Seeks to Justify Attack",
-                "Cuba strikes spur Democrats to seek limits on Trump's war powers",
-                "Trump's Cuba strikes trigger global backlash",
-                "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-                "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-                "Trump Claims U.S. Faced 'Direct' Threat While Warning Cuba's Leaders",
-                "Cuba vows defiance after U.S. military strikes",
-                "Cuba shows war is lame duck Trump's hallmark – despite what US voters want",
-                "What Russia thinks of US strikes on Cuba",
-                "Why is Trump doubling down on the Monroe Doctrine now?",
-                "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-                "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-                "North Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty'",
-                "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-                "Trump says Rubio holding daily talks with Cuba after US strikes",
-                "Trump says US talking to Cuba 'on daily basis' after strikes",
-                "How people in Cuba feel after US strikes",
-                "Five moments that defined the U.S.-Cuba relationship",
-                "Trump promises a 'free Cuba' at meeting of Latin American allies"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.7,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC Europe",
-                "BBC News",
-                "BBC US",
-                "NPR News",
-                "New York Times",
-                "Reuters",
-                "SCMP",
-                "The Guardian"
             ]
         },
         {
@@ -2528,706 +3214,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "France 24"
-            ]
-        },
-        {
-            "arc_id": "40741098-cd58-4758-8add-e22d3587ede8",
-            "title": "Ukrainian pilot among four killed in plane crash",
-            "keywords": [
-                "airport",
-                "among",
-                "crash",
-                "four",
-                "kill",
-                "near",
-                "nigerian",
-                "pilot",
-                "plan",
-                "ukrainian"
-            ],
-            "entity_signature": "NG:UA:civilians & impacted communities:civilians & impacted communities (survivor):economy",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ukrainian pilot among four killed in plane crash near Nigerian airport"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "6affba58-9e54-4467-b980-dbfa0ba229a7",
-            "title": "Cuba Strike Threatens Key U.S. Oil and Gas",
-            "keywords": [
-                "cuba",
-                "gas",
-                "key",
-                "oil",
-                "rout",
-                "shipp",
-                "strik",
-                "threaten"
-            ],
-            "entity_signature": "CU:US:analysts:conflict:cu",
-            "category": "Business",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "bd5be25f-15c2-4c31-9a83-c1474577870c",
-            "title": "Trump's strikes on Cuba put key energy shipping",
-            "keywords": [
-                "cuba",
-                "energi",
-                "key",
-                "put",
-                "risk",
-                "rout",
-                "shipp",
-                "strik",
-                "trump"
-            ],
-            "entity_signature": "CU:Donald:Donald Trump:cu:cuba",
-            "category": "Tech",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump's strikes on Cuba put key energy shipping routes at risk"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "3467fb8c-e959-4c10-b4ba-ad6eccf41d62",
-            "title": "XPeng CEO says humanoid robots could become more",
-            "keywords": [
-                "becom",
-                "car",
-                "ceo",
-                "humanoid",
-                "profitabl",
-                "robot",
-                "xpeng"
-            ],
-            "entity_signature": "north america regional stakeholders:sovereign_stakeholder:xpeng ceo says humanoid robots could become more profitable than its cars",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-29T23:52:04.962017+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "XPeng CEO says humanoid robots could become more profitable than its cars"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "65e695a1-aacb-4c18-84e0-f4290acb781e",
-            "title": "Meta has been selling a sunny story about AI, but",
-            "keywords": [
-                "ai",
-                "chief",
-                "different",
-                "meta",
-                "officer",
-                "paint",
-                "pictur",
-                "privat",
-                "sell",
-                "stori"
-            ],
-            "entity_signature": "meta:meta has been:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "4ec594c5-558f-4059-9f9d-b3062a203c9d",
-            "title": "Glasgow police investigate assault on woman at",
-            "keywords": [
-                "assault",
-                "attack",
-                "cuba",
-                "glasgow",
-                "investigat",
-                "polic",
-                "protest",
-                "woman"
-            ],
-            "entity_signature": "CU:US:assault:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Glasgow police investigate assault on woman at protest over US attack on Cuba"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "720864d5-9177-4dc0-bada-8dc75c3dfc91",
-            "title": "Cuba attack lays bare the unravelling of the",
-            "keywords": [
-                "american",
-                "attack",
-                "bar",
-                "cuba",
-                "empir",
-                "lay",
-                "unravell"
-            ],
-            "entity_signature": "CU:US:attack:conflict:cu",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cuba attack lays bare the unravelling of the American empire"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "8f3e9011-2fb3-4171-92f9-ad1ecd0bc6b0",
-            "title": "New police unit set up in Normandy to intercept",
-            "keywords": [
-                "boat",
-                "intercept",
-                "new",
-                "normandi",
-                "peopl",
-                "polic",
-                "set",
-                "smuggl",
-                "taxi",
-                "unit"
-            ],
-            "entity_signature": "FR:collective_faction:fr:france",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New police unit set up in Normandy to intercept people-smuggling 'taxi boats'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "9e1f86b2-6b65-4c0f-9131-f3cedebe75f1",
-            "title": "German police suspect Leverkusen explosion that",
-            "keywords": [
-                "deliberat",
-                "eight",
-                "explosion",
-                "german",
-                "kill",
-                "leverkusen",
-                "polic",
-                "suspect"
-            ],
-            "entity_signature": "DE:collective_faction:de:eight was deliberate",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "German police suspect Leverkusen explosion that killed eight was deliberate"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "52de49f0-2f8b-4f16-a58e-12da6e5499ea",
-            "title": "Google pulls yet another Pixel AI feature that it",
-            "keywords": [
-                "ai",
-                "another",
-                "featur",
-                "googl",
-                "hyp",
-                "launch",
-                "pixel",
-                "pull",
-                "yet"
-            ],
-            "entity_signature": "google:google pulls yet another pixel ai feature that it hyped at:launch",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Google pulls yet another Pixel AI feature that it hyped at launch"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "0b7aea84-cf26-4520-8889-8e86593f4bf6",
-            "title": "Avalanche alert in 5 Uttarakhand districts; IMD",
-            "keywords": [
-                "alert",
-                "avalanch",
-                "dens",
-                "district",
-                "fog",
-                "imd",
-                "plain",
-                "uttarakhand"
-            ],
-            "entity_signature": "imd:india regional stakeholders:of dense fog",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Avalanche alert in 5 Uttarakhand districts; IMD warns of dense fog in plains"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "f963622d-59d9-4ea7-b920-9d9921ba8f32",
-            "title": "Over 1,000 stranded in snowbound Sonamarg rescued",
-            "keywords": [
-                "conclud",
-                "official",
-                "ops",
-                "rescu",
-                "snowbound",
-                "sonamarg",
-                "strand"
-            ],
-            "entity_signature": "collective_faction:conclude:india regional stakeholders",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Over 1,000 stranded in snowbound Sonamarg rescued in 24 hours, ops conclude: Officials"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "fe462ead-f4d9-41cb-b769-33a8602652fe",
-            "title": "Delhi traffic police advisory for New Year's eve",
-            "keywords": [
-                "7pm",
-                "advisori",
-                "ban",
-                "delhi",
-                "eve",
-                "move",
-                "new",
-                "polic",
-                "toward",
-                "traffic"
-            ],
-            "entity_signature": "bans:collective_faction:delhi traffic police",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Delhi traffic police advisory for New Year's eve bans vehicular movement towards CP from 7pm"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "f5c928f4-a641-4ba1-b6a6-487070e80ded",
-            "title": "'Dummy CM': Udhayanidhi targets TVK's Vijay over",
-            "keywords": [
-                "adviser",
-                "appoint",
-                "dummi",
-                "secret",
-                "target",
-                "tvk",
-                "two",
-                "udhayanidhi",
-                "vijay"
-            ],
-            "entity_signature": "india regional stakeholders:syntactic_subject:targets",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-30T13:01:39.780493+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'Dummy CM': Udhayanidhi targets TVK's Vijay over secret appointment of two advisers"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "9ee4c2ec-2b41-4a33-a02b-16156225e8c9",
-            "title": "Israeli military says it struck Hezbollah's chief",
-            "keywords": [
-                "chief",
-                "hezbollah",
-                "israeli",
-                "militari",
-                "struck"
-            ],
-            "entity_signature": "IL:collective_faction:geopolitics:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-26T23:24:50.177099+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 15,
-            "chapter_titles": [
-                "Israeli military says it struck Hezbollah's chief of staff",
-                "Hezbollah's top military commander targeted in air strike, Israel says",
-                "Israel says it killed Hezbollah chief of staff in Lebanon",
-                "Israel says it targeted Hezbollah's chief of staff ‌in Lebanon",
-                "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-                "Hezbollah's top military commander killed in Israeli air strike",
-                "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-                "Hezbollah confirms death of chief of staff in Israeli strike",
-                "Israel Targets Senior Hezbollah Leader in Lebanon",
-                "Hezbollah commander killed near Beirut",
-                "Hezbollah holds funeral for commander killed in Israeli strike",
-                "Hezbollah says commander's killing by Israel will have 'dangerous consequences'",
-                "Israel kills Hezbollah military chief in major attack in Lebanon",
-                "Hezbollah warns commander's killing will have 'dangerous consequences'",
-                "Hezbollah says commander's killing by Israel will have 'dangerous consequences' on region"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News",
-                "France 24",
-                "NPR News",
-                "New York Times",
-                "Reuters",
-                "SCMP"
-            ]
-        },
-        {
-            "arc_id": "70f921d8-1868-4430-9255-6fb288f5354b",
-            "title": "Cuba calls for emergency meeting of UN Security",
-            "keywords": [
-                "call",
-                "council",
-                "cuba",
-                "emergenci",
-                "meet",
-                "secur",
-                "strik"
-            ],
-            "entity_signature": "CU:US:crisis:cu:cuba",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 5,
-            "chapter_titles": [
-                "Cuba calls for emergency meeting of UN Security Council after US strikes",
-                "Military analyst calls U.S. strikes on Cuba 'reckless'",
-                "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
-                "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-                "US isolated as UN security council members condemn attack on Cuba"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC News",
-                "NPR News",
-                "Reuters",
-                "SCMP",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "db2935ac-7625-47dd-8efb-b79e07a7dae2",
-            "title": "Megaspeed now faces criminal charges in Singapore",
-            "keywords": [
-                "charg",
-                "criminal",
-                "fac",
-                "megaspe",
-                "now",
-                "singapor"
-            ],
-            "entity_signature": "SG:US:criminal charges:faces:justice",
-            "category": "Tech",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Megaspeed now faces criminal charges in Singapore",
-                "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-                "How Megaspeed Became a Conduit for Nvidia Chips to China",
-                "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia",
-                "NYT Business",
-                "New York Times",
-                "TechCrunch"
-            ]
-        },
-        {
-            "arc_id": "90be97be-4c43-4d40-b43b-001e1f00e7a7",
-            "title": "Turkey : Building collapses onto highway",
-            "keywords": [
-                "build",
-                "collaps",
-                "highway",
-                "onto",
-                "turkey"
-            ],
-            "entity_signature": "TR:building:collapses onto highway:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Turkey : Building collapses onto highway",
-                "Turkey: Building collapses onto highway"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "64caa323-5671-4be8-bd13-9623335a379c",
-            "title": "Dozens Killed in Saudi Strikes on Red Sea Port",
-            "keywords": [
-                "citi",
-                "dozen",
-                "houthi",
-                "kill",
-                "port",
-                "red",
-                "saudi",
-                "say",
-                "sea",
-                "strik"
-            ],
-            "entity_signature": "IR:SA:collective_faction:dozens:houthis",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T18:15:03.166168+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-                "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "947e3e95-cd50-4b88-a7eb-73137c89390b",
-            "title": "Ex-Syrian military police chief sentenced to",
-            "keywords": [
-                "chief",
-                "death",
-                "militari",
-                "polic",
-                "prison",
-                "saydnaya",
-                "sentenc",
-                "syrian",
-                "tortur"
-            ],
-            "entity_signature": "SY:collective_faction:death:ex-syrian military police chief",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-23T21:05:59.148852+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "09831274-1310-4f0e-9ae6-9125c9db05e3",
-            "title": "'No basis' to suggest majority in Northern",
-            "keywords": [
-                "basi",
-                "govern",
-                "ireland",
-                "leav",
-                "major",
-                "northern",
-                "suggest",
-                "union",
-                "wish"
-            ],
-            "entity_signature": "IE:UK:Harris:Kamala:ie",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "'No basis' to suggest majority in Northern Ireland wish to leave union, says UK government"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "63862141-b13c-4db5-946e-cec4a120f0a4",
-            "title": "No immediate plan for further military action in",
-            "keywords": [
-                "action",
-                "eisenkot",
-                "immediat",
-                "iran",
-                "meet",
-                "militari",
-                "plan",
-                "trump"
-            ],
-            "entity_signature": "IL:IR:US:Donald:Donald Trump",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-30T05:11:30.135482+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
             ]
         }
     ],
