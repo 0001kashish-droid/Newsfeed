@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T22:29:19.596812+00:00",
+    "last_updated": "2027-01-01T03:07:00.411874+00:00",
     "arcs": [
         {
             "arc_id": "0bd95887-f131-4121-b413-a4003ecff712",
@@ -21,7 +21,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-21T18:08:39.572123+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
             "chapter_count": 58,
             "chapter_titles": [
                 "Russia suspends rail traffic on Kerch bridge after Ukraine's latest strike",
@@ -115,7 +115,7 @@
                 "Europe"
             ],
             "first_seen": "2026-12-23T07:39:46.265479+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
             "chapter_count": 37,
             "chapter_titles": [
                 "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -184,7 +184,7 @@
                 "North America"
             ],
             "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
             "chapter_count": 24,
             "chapter_titles": [
                 "Trump Says U.S. Has Launched Military Strike on Cuba",
@@ -227,37 +227,38 @@
             ]
         },
         {
-            "arc_id": "e49dfb44-63cd-4c23-b408-6af7c8503cba",
-            "title": "At least 21 killed in Cameroon crowd crush before",
+            "arc_id": "347b4f9a-65ab-471d-8580-c8fd4bf8b5ed",
+            "title": "Cubans tell of anxiety and fears over what could",
             "keywords": [
-                "cameroon",
-                "crowd",
-                "crush",
-                "french",
-                "kill",
-                "least",
-                "rapper",
-                "show"
+                "anxieti",
+                "cuban",
+                "fear",
+                "follow",
+                "strik",
+                "tell"
             ],
-            "entity_signature": "FR:at least 21:cameroon crowd crush:fr",
+            "entity_signature": "CU:US:conflict:cu:cuba",
             "category": "World",
             "regions": [
-                "Europe"
+                "North America"
             ],
-            "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 3,
+            "first_seen": "2026-12-30T05:11:30.135482+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 5,
             "chapter_titles": [
-                "At least 21 killed in Cameroon crowd crush before French rapper's show",
-                "At Least 21 Killed in Crush Before French Rapper's Concert in Cameroon",
-                "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+                "Cubans tell of anxiety and fears over what could follow US strikes",
+                "On the ground in Cuba after US strikes",
+                "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+                "Who can hold the US accountable for the Havana strike?",
+                "Betting on the Cuba strike: What we know"
             ],
             "importance_trend": "rising",
-            "peak_velocity": 0.7,
+            "peak_velocity": 0.15,
             "sources_involved": [
-                "New York Times",
-                "SCMP",
-                "The Guardian"
+                "Al Jazeera",
+                "BBC News",
+                "BBC US",
+                "New York Times"
             ]
         },
         {
@@ -278,20 +279,56 @@
                 "Asia-Pacific"
             ],
             "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 3,
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 4,
             "chapter_titles": [
                 "Trump signs legislation to ban Chinese cars from US market",
                 "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-                "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move"
+                "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+                "Why has the US banned Chinese cars?"
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.5,
             "sources_involved": [
+                "BBC Asia",
                 "BBC News",
                 "NYT Business",
                 "New York Times",
                 "SCMP"
+            ]
+        },
+        {
+            "arc_id": "e49dfb44-63cd-4c23-b408-6af7c8503cba",
+            "title": "At least 21 killed in Cameroon crowd crush before",
+            "keywords": [
+                "cameroon",
+                "crowd",
+                "crush",
+                "french",
+                "kill",
+                "least",
+                "rapper",
+                "show"
+            ],
+            "entity_signature": "FR:at least 21:cameroon crowd crush:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-27T16:48:37.328075+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "At least 21 killed in Cameroon crowd crush before French rapper's show",
+                "At Least 21 Killed in Crush Before French Rapper's Concert in Cameroon",
+                "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "New York Times",
+                "SCMP",
+                "The Guardian"
             ]
         },
         {
@@ -311,7 +348,7 @@
                 "North America"
             ],
             "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
             "chapter_count": 3,
             "chapter_titles": [
                 "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -323,6 +360,39 @@
             "sources_involved": [
                 "BBC Middle East",
                 "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "bfc9c36d-6668-437e-b984-2b11c4627ff1",
+            "title": "Pakistan says 45 militants, 23 soldiers killed in",
+            "keywords": [
+                "clash",
+                "kill",
+                "militant",
+                "pakistan",
+                "separat",
+                "soldier",
+                "two"
+            ],
+            "entity_signature": "PK:23 soldiers:collective_faction:killed",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 3,
+            "chapter_titles": [
+                "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+                "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+                "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.4,
+            "sources_involved": [
+                "Al Jazeera",
+                "Reuters",
+                "SCMP"
             ]
         },
         {
@@ -344,7 +414,7 @@
                 "Middle East"
             ],
             "first_seen": "2026-12-27T16:48:37.328075+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
             "chapter_count": 2,
             "chapter_titles": [
                 "Funeral taking place for Hezbollah commander killed in Israeli strike",
@@ -355,6 +425,1192 @@
             "sources_involved": [
                 "BBC Middle East",
                 "BBC News"
+            ]
+        },
+        {
+            "arc_id": "ccd0965d-85a7-4645-981c-0eb02d383017",
+            "title": "UAE orders trial of flydubai co-pilot over",
+            "keywords": [
+                "crash",
+                "flydubai",
+                "israel",
+                "order",
+                "pilot",
+                "plan",
+                "suicid",
+                "trial",
+                "uae"
+            ],
+            "entity_signature": "IL:economy:il:israel",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+                "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Middle East",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "7a3e1bcd-36c7-40fb-b4d9-50fc6c59e7b4",
+            "title": "Tour bus cliff crash kills 23 tourists in eastern",
+            "keywords": [
+                "bus",
+                "cliff",
+                "crash",
+                "eastern",
+                "kill",
+                "tour",
+                "tourist",
+                "turkey"
+            ],
+            "entity_signature": "TR:23 tourists:economy:kills",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+                "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera",
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "fbe09eb2-2afd-43c5-ba3c-7844f47609d9",
+            "title": "New Mexico Epstein report exposes missed chances",
+            "keywords": [
+                "abus",
+                "chanc",
+                "epstein",
+                "expos",
+                "investigat",
+                "mexico",
+                "miss",
+                "new",
+                "report"
+            ],
+            "entity_signature": "MX:abuse:investigate:mexico",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "New Mexico Epstein report exposes missed chances to investigate abuse",
+                "California storm disrupts New Year's plans. And, missed chances to investigate Epstein"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "58c785a6-09ef-412f-8c83-5028599f0bd7",
+            "title": "Tour bus crashes in Turkey, killing 23 and",
+            "keywords": [
+                "bus",
+                "crash",
+                "injur",
+                "kill",
+                "tour",
+                "turkey"
+            ],
+            "entity_signature": "TR:23 and injuring 25:killing:sovereign_stakeholder",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "Tour bus crashes in Turkey, killing 23 and injuring 25",
+                "Tour Bus Crash in Turkey Kills at Least 23"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Europe",
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "a72ef381-e2f6-48a5-ad3e-e4ce1efbbb67",
+            "title": "India's GDP grew at fastest pace in 7 decades",
+            "keywords": [
+                "covid",
+                "data",
+                "decad",
+                "fastest",
+                "gdp",
+                "govt",
+                "grew",
+                "india",
+                "pac",
+                "post"
+            ],
+            "entity_signature": "IN:crisis:economics:economy",
+            "category": "Business",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "India's GDP grew at fastest pace in 7 decades post-Covid, says govt data",
+                "Revised GDP using 2022-23 base year improves India's post-Covid data"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "d990d1cd-31c5-4a16-a4ee-63e821be2ca2",
+            "title": "US raises tariff on Canadian autos, intensifying",
+            "keywords": [
+                "auto",
+                "canadian",
+                "intensifi",
+                "rais",
+                "tariff",
+                "trad",
+                "war"
+            ],
+            "entity_signature": "CA:US:ca:canada:conflict",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 2,
+            "chapter_titles": [
+                "US raises tariff on Canadian autos, intensifying trade war",
+                "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NPR News",
+                "Reuters"
+            ]
+        },
+        {
+            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
+            "title": "No, Israel isn't getting ready to ban Christianity",
+            "keywords": [
+                "ban",
+                "christian",
+                "gett",
+                "isn",
+                "israel",
+                "readi"
+            ],
+            "entity_signature": "IL:ban:christianity:facebook",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-28T19:48:17.459241+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "No, Israel isn't getting ready to ban Christianity"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
+            "title": "Death toll in Gaza Strip reaches 75,000, health",
+            "keywords": [
+                "death",
+                "gaza",
+                "health",
+                "ministri",
+                "reach",
+                "strip",
+                "toll"
+            ],
+            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-29T02:46:38.085909+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Death toll in Gaza Strip reaches 75,000, health ministry says"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "73835137-85cc-464a-85c5-7b2976a3c483",
+            "title": "Record sightings, fatal attacks, brutal culls",
+            "keywords": [
+                "attack",
+                "bear",
+                "brutal",
+                "cull",
+                "fatal",
+                "record",
+                "sight"
+            ],
+            "entity_signature": ", brutal culls:asia-pacific regional stakeholders:attacks",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "c06e255d-14df-4d74-96f3-3ed298f9cb36",
+            "title": "Oliver Tree, Michelle DuBarry and Other Key",
+            "keywords": [
+                "died",
+                "dubarri",
+                "figur",
+                "key",
+                "michell",
+                "oliver",
+                "tree"
+            ],
+            "entity_signature": "2026:asia-pacific regional stakeholders:died",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "08d1f8c1-43e9-4913-beef-8676d681b7ed",
+            "title": "Corsican crime figure shot dead in French Riviera",
+            "keywords": [
+                "corsican",
+                "crim",
+                "dead",
+                "figur",
+                "french",
+                "riviera",
+                "shot"
+            ],
+            "entity_signature": "FR:corsican crime figure:dead:fr",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Corsican crime figure shot dead in French Riviera"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "ef147437-54c6-47f1-a86d-29fead0aaa2d",
+            "title": "Resident investigated after eight killed in",
+            "keywords": [
+                "build",
+                "collaps",
+                "eight",
+                "german",
+                "investigat",
+                "kill",
+                "resident"
+            ],
+            "entity_signature": "DE:civilians & impacted communities:civilians & impacted communities (resident):crisis",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Resident investigated after eight killed in German building collapse"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "BBC Europe"
+            ]
+        },
+        {
+            "arc_id": "219995a3-dd02-4dfc-975f-4a376428346f",
+            "title": "Britons detained in Iran sign joint letter by",
+            "keywords": [
+                "appeal",
+                "briton",
+                "detain",
+                "european",
+                "help",
+                "iran",
+                "joint",
+                "letter",
+                "sign"
+            ],
+            "entity_signature": "IR:britons detained in iran:ir:iran",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Britons detained in Iran sign joint letter by Europeans appealing for help"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "5369561f-afd1-4fd4-a4ae-c631eaf61b5f",
+            "title": "Two women killed by intercepted Houthi missile",
+            "keywords": [
+                "debri",
+                "houthi",
+                "intercept",
+                "kill",
+                "missil",
+                "official",
+                "riyadh",
+                "say",
+                "two",
+                "women"
+            ],
+            "entity_signature": "IR:SA:by intercepted houthi:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-30T13:01:39.780493+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Middle East"
+            ]
+        },
+        {
+            "arc_id": "60004af2-28e4-447c-a0de-641b3db8d49d",
+            "title": "Chinese Intelligence Used WilmerHale Lawyer to",
+            "keywords": [
+                "chines",
+                "diplomat",
+                "intelligenc",
+                "lawyer",
+                "sex",
+                "target",
+                "used",
+                "wilmerhal"
+            ],
+            "entity_signature": "CN:US:china:chinese intelligence used wilmerhale lawyer:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "119d05e3-e026-43b5-b830-2b1cacd77e2b",
+            "title": "Trump signs ban on prediction market gambling",
+            "keywords": [
+                "ban",
+                "death",
+                "gambl",
+                "involv",
+                "market",
+                "predic",
+                "sign",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "Donald:Donald Trump:ban:commission:conflict",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-30T20:22:26.054171+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump signs ban on prediction market gambling involving war and death"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "40e1a5ca-fcdb-4be3-8f77-d7bc0515708a",
+            "title": "New Dune film to be released in China despite",
+            "keywords": [
+                "cancella",
+                "china",
+                "despit",
+                "dun",
+                "film",
+                "new",
+                "premier",
+                "releas"
+            ],
+            "entity_signature": "CN:china:china despite cancellation of premiere:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "New Dune film to be released in China despite cancellation of premiere"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "1679c36c-7b84-469b-90ef-824f43bbd5bf",
+            "title": "The EPA won't pull the plug on its online archive",
+            "keywords": [
+                "archiv",
+                "epa",
+                "just",
+                "onlin",
+                "plug",
+                "pull",
+                "won",
+                "yet"
+            ],
+            "entity_signature": "collective_faction:epa:north america regional stakeholders",
+            "category": "Tech",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T01:13:42.906223+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "The EPA won't pull the plug on its online archive just yet"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Verge"
+            ]
+        },
+        {
+            "arc_id": "aa120b22-5587-4edc-98cf-476d72d5ce26",
+            "title": "Woolworths says cyber-attack cost the Australian",
+            "keywords": [
+                "647m",
+                "attack",
+                "australian",
+                "cost",
+                "cyber",
+                "giant",
+                "supermarket",
+                "woolworth"
+            ],
+            "entity_signature": "AU:attack:au:australia",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "844465f7-431d-4e9e-95d5-7c1b8649fec1",
+            "title": "Islamabad tries to go 'cashless' as Pakistan",
+            "keywords": [
+                "cashless",
+                "digital",
+                "fac",
+                "islamabad",
+                "issu",
+                "pakistan",
+                "pay",
+                "tri"
+            ],
+            "entity_signature": "PK:digital payment issues:faces:islamabad tries to go 'cashless' as pakistan",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC Asia"
+            ]
+        },
+        {
+            "arc_id": "02d91ad7-ed4c-4124-ac6d-75ea71930afc",
+            "title": "Crans-Montana survivors, loved ones brace for",
+            "keywords": [
+                "anniversari",
+                "brac",
+                "cran",
+                "fir",
+                "first",
+                "lov",
+                "montana",
+                "one",
+                "survivor",
+                "tragedi"
+            ],
+            "entity_signature": "CH:ch:civilians & impacted communities:civilians & impacted communities (survivors)",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "France 24"
+            ]
+        },
+        {
+            "arc_id": "7bd29b17-e46f-44c2-a013-4a5f42bc01eb",
+            "title": "Asian stocks fall, oil gains as Trump weighs Iran",
+            "keywords": [
+                "asian",
+                "fall",
+                "gain",
+                "iran",
+                "oil",
+                "stock",
+                "strik",
+                "trump",
+                "weigh"
+            ],
+            "entity_signature": "IR:Donald:Donald Trump:asian stocks fall, oil gains as trump:economics",
+            "category": "Business",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T08:22:04.422665+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Asian stocks fall, oil gains as Trump weighs Iran strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "HT Business"
+            ]
+        },
+        {
+            "arc_id": "880acce4-7177-4422-9214-10858cd0be06",
+            "title": "Cubans tell BBC in Havana they want lives to",
+            "keywords": [
+                "cuban",
+                "havana",
+                "help",
+                "improv",
+                "liv",
+                "ques",
+                "strik",
+                "tell",
+                "want",
+                "whether"
+            ],
+            "entity_signature": "CU:US:cu:cuba:cuba sovereign authorities",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News",
+                "BBC US"
+            ]
+        },
+        {
+            "arc_id": "fc84b414-66e4-45f6-922c-0f6f914ac1eb",
+            "title": "Hungarian police arrest man after nine-year-old",
+            "keywords": [
+                "arrest",
+                "girl",
+                "hungarian",
+                "kill",
+                "man",
+                "nin",
+                "old",
+                "polic",
+                "roma",
+                "shot"
+            ],
+            "entity_signature": "HU:arrest:collective_faction:conflict",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Hungarian police arrest man after nine-year-old Roma girl shot and killed"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "39ff7277-44a4-4dd0-ac2f-f915c9d7129d",
+            "title": "Stock Investors Survived 2026, but Few of Their",
+            "keywords": [
+                "assump",
+                "earli",
+                "investor",
+                "stock",
+                "surviv"
+            ],
+            "entity_signature": "2026, but few of their early assumptions did:economics:economy",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Stock Investors Survived 2026, but Few of Their Early Assumptions Did"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "5cb36f97-b903-4b39-9cb8-04023a7cd1bc",
+            "title": "Iran 'Ready for War,' Foreign Minister Says, as",
+            "keywords": [
+                "consider",
+                "foreign",
+                "iran",
+                "minister",
+                "readi",
+                "renew",
+                "strik",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "IR:Abbas:Donald:conflict:geopolitics",
+            "category": "World",
+            "regions": [
+                "Middle East"
+            ],
+            "first_seen": "2026-12-31T16:38:36.675053+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Iran 'Ready for War,' Foreign Minister Says, as Trump Considers Renewed Strikes"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "New York Times"
+            ]
+        },
+        {
+            "arc_id": "7299776a-d7a2-4868-a35e-1b11114dea07",
+            "title": "Trump to Raise Tariffs on Canadian Cars",
+            "keywords": [
+                "canadian",
+                "car",
+                "rais",
+                "reignit",
+                "tariff",
+                "trad",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "CA:Donald:Donald Trump:ca:canada",
+            "category": "Business",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "NYT Business"
+            ]
+        },
+        {
+            "arc_id": "e0886f1b-f5ee-46e1-afcd-9e75a58118fd",
+            "title": "In Greece, efforts grow to revive the craft of",
+            "keywords": [
+                "boat",
+                "build",
+                "craft",
+                "effort",
+                "greec",
+                "grow",
+                "reviv",
+                "traditional",
+                "wooden"
+            ],
+            "entity_signature": "GR:building:gr:greece",
+            "category": "National",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2026-12-31T22:29:19.294646+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "In Greece, efforts grow to revive the craft of traditional wooden boat-building"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "NPR News"
+            ]
+        },
+        {
+            "arc_id": "4913bb92-931e-4da2-8727-4cb9b7834db6",
+            "title": "Lifelong smoking ban for under-18s starts in UK",
+            "keywords": [
+                "18s",
+                "ban",
+                "lifelong",
+                "smok",
+                "start"
+            ],
+            "entity_signature": "UK:ban:legislation:lifelong smoking",
+            "category": "World",
+            "regions": [
+                "Europe"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Lifelong smoking ban for under-18s starts in UK"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.15,
+            "sources_involved": [
+                "BBC News"
+            ]
+        },
+        {
+            "arc_id": "503d2794-7e2f-448b-9b19-05c2c9132afe",
+            "title": "Trump seeks use of 1950s anti-communist law to",
+            "keywords": [
+                "1950",
+                "anti",
+                "communist",
+                "cuban",
+                "govern",
+                "law",
+                "seek",
+                "supporter",
+                "target",
+                "trump"
+            ],
+            "entity_signature": "CU:Donald:Donald Trump:cu:cuba",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Guardian"
+            ]
+        },
+        {
+            "arc_id": "ec284ac8-52e4-4c46-b857-88b9233aa292",
+            "title": "Trump urges US probes under Cold War-era",
+            "keywords": [
+                "anti",
+                "cold",
+                "communist",
+                "era",
+                "law",
+                "prob",
+                "trump",
+                "war"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:conflict:geopolitics",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump urges US probes under Cold War-era anti-communist law"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.7,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "9b528f39-23f2-4246-a0af-3eee244f98c8",
+            "title": "Taiwan question and tech rivalry to test US-China",
+            "keywords": [
+                "china",
+                "jisi",
+                "ques",
+                "rivalri",
+                "taiwan",
+                "tech",
+                "test",
+                "tie",
+                "wang"
+            ],
+            "entity_signature": "CN:TW:US:china:cn",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "eff2676f-a296-4e92-86c5-9207b2406db2",
+            "title": "Mainland Chinese woman dies after being hit by",
+            "keywords": [
+                "chai",
+                "chines",
+                "die",
+                "hit",
+                "hong",
+                "kong",
+                "mainland",
+                "taxi",
+                "wan",
+                "woman"
+            ],
+            "entity_signature": "CN:china:cn:dies",
+            "category": "World",
+            "regions": [
+                "Asia-Pacific"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Mainland Chinese woman dies after being hit by taxi in Hong Kong's Wan Chai"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "SCMP"
+            ]
+        },
+        {
+            "arc_id": "f7b60925-cc3c-4375-bdbb-2654468a5105",
+            "title": "Trump announces 15 percent tariff on copper",
+            "keywords": [
+                "copper",
+                "import",
+                "percent",
+                "tariff",
+                "trump"
+            ],
+            "entity_signature": "US:Donald:Donald Trump:15 percent tariff:announces",
+            "category": "World",
+            "regions": [
+                "North America"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Trump announces 15 percent tariff on copper imports to US"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "ed91b3f8-0bbb-4666-9f48-2f64ef385be7",
+            "title": "Kenya aid cuts deepen refugee hunger",
+            "keywords": [
+                "aid",
+                "cut",
+                "deepen",
+                "hunger",
+                "kenya",
+                "refugee"
+            ],
+            "entity_signature": "KE:civilians & impacted communities:civilians & impacted communities (refugee):cuts",
+            "category": "World",
+            "regions": [
+                "Global"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Kenya aid cuts deepen refugee hunger"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Al Jazeera"
+            ]
+        },
+        {
+            "arc_id": "f79e6fc5-a481-4db4-8cf8-664adf0319ce",
+            "title": "Firing incidents, extortion and death threats put",
+            "keywords": [
+                "bollywood",
+                "death",
+                "extor",
+                "fir",
+                "incident",
+                "put",
+                "secur",
+                "spotlight",
+                "threat"
+            ],
+            "entity_signature": "firing:incidents, extortion and death threats put bollywood's security:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Firing incidents, extortion and death threats put Bollywood's security under spotlight in 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "fd682bfb-6b06-403e-a247-1ce0fd373e4c",
+            "title": "USTR Greer lists trade deal with India among",
+            "keywords": [
+                "among",
+                "concret",
+                "deal",
+                "greer",
+                "india",
+                "list",
+                "trad",
+                "ustr",
+                "win"
+            ],
+            "entity_signature": "IN:Donald:Donald Trump:2026:diplomacy",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "USTR Greer lists trade deal with India among concrete wins in 2026"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "7d91ba47-1a19-41ca-b48d-7147efc6a69c",
+            "title": "December avalanches unusual for J&K's Gurez; 65%",
+            "keywords": [
+                "avalanch",
+                "december",
+                "expert",
+                "februari",
+                "gurez",
+                "incident",
+                "march",
+                "occurr",
+                "past",
+                "unusual"
+            ],
+            "entity_signature": ": expert:december avalanches unusual for j&k's gurez; 65% of past incidents occurred in february–:india regional stakeholders",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "December avalanches unusual for J&K's Gurez; 65% of past incidents occurred in February–March: Expert"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "The Hindu"
+            ]
+        },
+        {
+            "arc_id": "4b68ead8-c465-4f61-bc6b-b20c7ac08f0f",
+            "title": "Man charged Rs 120 extra for beer, wins Rs 12,500",
+            "keywords": [
+                "beer",
+                "charg",
+                "extra",
+                "liquor",
+                "man",
+                "shop",
+                "win"
+            ],
+            "entity_signature": "india regional stakeholders:man charged rs 120 extra for beer,:rs 12,500",
+            "category": "National",
+            "regions": [
+                "India"
+            ],
+            "first_seen": "2027-01-01T03:07:00.093870+00:00",
+            "last_seen": "2027-01-01T03:07:00.093870+00:00",
+            "chapter_count": 1,
+            "chapter_titles": [
+                "Man charged Rs 120 extra for beer, wins Rs 12,500 from liquor shop"
+            ],
+            "importance_trend": "rising",
+            "peak_velocity": 0.25,
+            "sources_involved": [
+                "Indian Express"
             ]
         },
         {
@@ -391,134 +1647,6 @@
             ]
         },
         {
-            "arc_id": "ccd0965d-85a7-4645-981c-0eb02d383017",
-            "title": "UAE orders trial of flydubai co-pilot over",
-            "keywords": [
-                "crash",
-                "flydubai",
-                "israel",
-                "order",
-                "pilot",
-                "plan",
-                "suicid",
-                "trial",
-                "uae"
-            ],
-            "entity_signature": "IL:economy:il:israel",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
-                "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Middle East",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "7a3e1bcd-36c7-40fb-b4d9-50fc6c59e7b4",
-            "title": "Tour bus cliff crash kills 23 tourists in eastern",
-            "keywords": [
-                "bus",
-                "cliff",
-                "crash",
-                "eastern",
-                "kill",
-                "tour",
-                "tourist",
-                "turkey"
-            ],
-            "entity_signature": "TR:23 tourists:economy:kills",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-                "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Al Jazeera",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "fbe09eb2-2afd-43c5-ba3c-7844f47609d9",
-            "title": "New Mexico Epstein report exposes missed chances",
-            "keywords": [
-                "abus",
-                "chanc",
-                "epstein",
-                "expos",
-                "investigat",
-                "mexico",
-                "miss",
-                "new",
-                "report"
-            ],
-            "entity_signature": "MX:abuse:investigate:mexico",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "New Mexico Epstein report exposes missed chances to investigate abuse",
-                "California storm disrupts New Year's plans. And, missed chances to investigate Epstein"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NPR News",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "58c785a6-09ef-412f-8c83-5028599f0bd7",
-            "title": "Tour bus crashes in Turkey, killing 23 and",
-            "keywords": [
-                "bus",
-                "crash",
-                "injur",
-                "kill",
-                "tour",
-                "turkey"
-            ],
-            "entity_signature": "TR:23 and injuring 25:killing:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Tour bus crashes in Turkey, killing 23 and injuring 25",
-                "Tour Bus Crash in Turkey Kills at Least 23"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Europe",
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "619fe3c5-190c-4081-b27c-f88e9946db53",
             "title": "Al Jazeera cameraman killed in drone strike on",
             "keywords": [
@@ -550,486 +1678,6 @@
             ]
         },
         {
-            "arc_id": "bfc9c36d-6668-437e-b984-2b11c4627ff1",
-            "title": "Pakistan says 45 militants, 23 soldiers killed in",
-            "keywords": [
-                "clash",
-                "kill",
-                "militant",
-                "pakistan",
-                "separat",
-                "soldier",
-                "two"
-            ],
-            "entity_signature": "PK:23 soldiers:collective_faction:killed",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T22:29:19.294646+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
-                "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.4,
-            "sources_involved": [
-                "Al Jazeera",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "346d367e-e75b-4867-91a3-fcd692f125b1",
-            "title": "No, Israel isn't getting ready to ban Christianity",
-            "keywords": [
-                "ban",
-                "christian",
-                "gett",
-                "isn",
-                "israel",
-                "readi"
-            ],
-            "entity_signature": "IL:ban:christianity:facebook",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T19:48:17.459241+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "No, Israel isn't getting ready to ban Christianity"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "1c17b82c-47a5-4892-a5d3-5c6e6f319052",
-            "title": "Death toll in Gaza Strip reaches 75,000, health",
-            "keywords": [
-                "death",
-                "gaza",
-                "health",
-                "ministri",
-                "reach",
-                "strip",
-                "toll"
-            ],
-            "entity_signature": "PS:US:collective_faction:death toll in gaza strip reaches 75,000, health ministry says:diplomacy",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-29T02:46:38.085909+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Death toll in Gaza Strip reaches 75,000, health ministry says"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "73835137-85cc-464a-85c5-7b2976a3c483",
-            "title": "Record sightings, fatal attacks, brutal culls",
-            "keywords": [
-                "attack",
-                "bear",
-                "brutal",
-                "cull",
-                "fatal",
-                "record",
-                "sight"
-            ],
-            "entity_signature": ", brutal culls:asia-pacific regional stakeholders:attacks",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "c06e255d-14df-4d74-96f3-3ed298f9cb36",
-            "title": "Oliver Tree, Michelle DuBarry and Other Key",
-            "keywords": [
-                "died",
-                "dubarri",
-                "figur",
-                "key",
-                "michell",
-                "oliver",
-                "tree"
-            ],
-            "entity_signature": "2026:asia-pacific regional stakeholders:died",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "08d1f8c1-43e9-4913-beef-8676d681b7ed",
-            "title": "Corsican crime figure shot dead in French Riviera",
-            "keywords": [
-                "corsican",
-                "crim",
-                "dead",
-                "figur",
-                "french",
-                "riviera",
-                "shot"
-            ],
-            "entity_signature": "FR:corsican crime figure:dead:fr",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Corsican crime figure shot dead in French Riviera"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "ef147437-54c6-47f1-a86d-29fead0aaa2d",
-            "title": "Resident investigated after eight killed in",
-            "keywords": [
-                "build",
-                "collaps",
-                "eight",
-                "german",
-                "investigat",
-                "kill",
-                "resident"
-            ],
-            "entity_signature": "DE:civilians & impacted communities:civilians & impacted communities (resident):crisis",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Resident investigated after eight killed in German building collapse"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "BBC Europe"
-            ]
-        },
-        {
-            "arc_id": "219995a3-dd02-4dfc-975f-4a376428346f",
-            "title": "Britons detained in Iran sign joint letter by",
-            "keywords": [
-                "appeal",
-                "briton",
-                "detain",
-                "european",
-                "help",
-                "iran",
-                "joint",
-                "letter",
-                "sign"
-            ],
-            "entity_signature": "IR:britons detained in iran:ir:iran",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Britons detained in Iran sign joint letter by Europeans appealing for help"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "5369561f-afd1-4fd4-a4ae-c631eaf61b5f",
-            "title": "Two women killed by intercepted Houthi missile",
-            "keywords": [
-                "debri",
-                "houthi",
-                "intercept",
-                "kill",
-                "missil",
-                "official",
-                "riyadh",
-                "say",
-                "two",
-                "women"
-            ],
-            "entity_signature": "IR:SA:by intercepted houthi:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Middle East"
-            ]
-        },
-        {
-            "arc_id": "60004af2-28e4-447c-a0de-641b3db8d49d",
-            "title": "Chinese Intelligence Used WilmerHale Lawyer to",
-            "keywords": [
-                "chines",
-                "diplomat",
-                "intelligenc",
-                "lawyer",
-                "sex",
-                "target",
-                "used",
-                "wilmerhal"
-            ],
-            "entity_signature": "CN:US:china:chinese intelligence used wilmerhale lawyer:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "119d05e3-e026-43b5-b830-2b1cacd77e2b",
-            "title": "Trump signs ban on prediction market gambling",
-            "keywords": [
-                "ban",
-                "death",
-                "gambl",
-                "involv",
-                "market",
-                "predic",
-                "sign",
-                "trump",
-                "war"
-            ],
-            "entity_signature": "Donald:Donald Trump:ban:commission:conflict",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump signs ban on prediction market gambling involving war and death"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "40e1a5ca-fcdb-4be3-8f77-d7bc0515708a",
-            "title": "New Dune film to be released in China despite",
-            "keywords": [
-                "cancella",
-                "china",
-                "despit",
-                "dun",
-                "film",
-                "new",
-                "premier",
-                "releas"
-            ],
-            "entity_signature": "CN:china:china despite cancellation of premiere:cn",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "New Dune film to be released in China despite cancellation of premiere"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "1679c36c-7b84-469b-90ef-824f43bbd5bf",
-            "title": "The EPA won't pull the plug on its online archive",
-            "keywords": [
-                "archiv",
-                "epa",
-                "just",
-                "onlin",
-                "plug",
-                "pull",
-                "won",
-                "yet"
-            ],
-            "entity_signature": "collective_faction:epa:north america regional stakeholders",
-            "category": "Tech",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T01:13:42.906223+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "The EPA won't pull the plug on its online archive just yet"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Verge"
-            ]
-        },
-        {
-            "arc_id": "aa120b22-5587-4edc-98cf-476d72d5ce26",
-            "title": "Woolworths says cyber-attack cost the Australian",
-            "keywords": [
-                "647m",
-                "attack",
-                "australian",
-                "cost",
-                "cyber",
-                "giant",
-                "supermarket",
-                "woolworth"
-            ],
-            "entity_signature": "AU:attack:au:australia",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "844465f7-431d-4e9e-95d5-7c1b8649fec1",
-            "title": "Islamabad tries to go 'cashless' as Pakistan",
-            "keywords": [
-                "cashless",
-                "digital",
-                "fac",
-                "islamabad",
-                "issu",
-                "pakistan",
-                "pay",
-                "tri"
-            ],
-            "entity_signature": "PK:digital payment issues:faces:islamabad tries to go 'cashless' as pakistan",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC Asia"
-            ]
-        },
-        {
-            "arc_id": "02d91ad7-ed4c-4124-ac6d-75ea71930afc",
-            "title": "Crans-Montana survivors, loved ones brace for",
-            "keywords": [
-                "anniversari",
-                "brac",
-                "cran",
-                "fir",
-                "first",
-                "lov",
-                "montana",
-                "one",
-                "survivor",
-                "tragedi"
-            ],
-            "entity_signature": "CH:ch:civilians & impacted communities:civilians & impacted communities (survivors)",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24"
-            ]
-        },
-        {
             "arc_id": "810e98a3-48a5-4fa7-ba64-ab5d65506bab",
             "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on",
             "keywords": [
@@ -1056,102 +1704,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "7bd29b17-e46f-44c2-a013-4a5f42bc01eb",
-            "title": "Asian stocks fall, oil gains as Trump weighs Iran",
-            "keywords": [
-                "asian",
-                "fall",
-                "gain",
-                "iran",
-                "oil",
-                "stock",
-                "strik",
-                "trump",
-                "weigh"
-            ],
-            "entity_signature": "IR:Donald:Donald Trump:asian stocks fall, oil gains as trump:economics",
-            "category": "Business",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Asian stocks fall, oil gains as Trump weighs Iran strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
-            ]
-        },
-        {
-            "arc_id": "880acce4-7177-4422-9214-10858cd0be06",
-            "title": "Cubans tell BBC in Havana they want lives to",
-            "keywords": [
-                "cuban",
-                "havana",
-                "help",
-                "improv",
-                "liv",
-                "ques",
-                "strik",
-                "tell",
-                "want",
-                "whether"
-            ],
-            "entity_signature": "CU:US:cu:cuba:cuba sovereign authorities",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "BBC News",
-                "BBC US"
-            ]
-        },
-        {
-            "arc_id": "fc84b414-66e4-45f6-922c-0f6f914ac1eb",
-            "title": "Hungarian police arrest man after nine-year-old",
-            "keywords": [
-                "arrest",
-                "girl",
-                "hungarian",
-                "kill",
-                "man",
-                "nin",
-                "old",
-                "polic",
-                "roma",
-                "shot"
-            ],
-            "entity_signature": "HU:arrest:collective_faction:conflict",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hungarian police arrest man after nine-year-old Roma girl shot and killed"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
             ]
         },
         {
@@ -1185,33 +1737,6 @@
             ]
         },
         {
-            "arc_id": "39ff7277-44a4-4dd0-ac2f-f915c9d7129d",
-            "title": "Stock Investors Survived 2026, but Few of Their",
-            "keywords": [
-                "assump",
-                "earli",
-                "investor",
-                "stock",
-                "surviv"
-            ],
-            "entity_signature": "2026, but few of their early assumptions did:economics:economy",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Stock Investors Survived 2026, but Few of Their Early Assumptions Did"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
             "arc_id": "7755640d-6d1d-413e-9e24-993b3e58e85d",
             "title": "4 tiny tweaks to help you get back into an old",
             "keywords": [
@@ -1241,37 +1766,6 @@
             ]
         },
         {
-            "arc_id": "5cb36f97-b903-4b39-9cb8-04023a7cd1bc",
-            "title": "Iran 'Ready for War,' Foreign Minister Says, as",
-            "keywords": [
-                "consider",
-                "foreign",
-                "iran",
-                "minister",
-                "readi",
-                "renew",
-                "strik",
-                "trump",
-                "war"
-            ],
-            "entity_signature": "IR:Abbas:Donald:conflict:geopolitics",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Iran 'Ready for War,' Foreign Minister Says, as Trump Considers Renewed Strikes"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
             "arc_id": "9d35cbdc-cc18-4b98-aa1b-fc2470eceb0c",
             "title": "Jazz historian Kevin Whitehead remembers a few",
             "keywords": [
@@ -1298,38 +1792,6 @@
             "peak_velocity": 0.15,
             "sources_involved": [
                 "NPR News"
-            ]
-        },
-        {
-            "arc_id": "a72ef381-e2f6-48a5-ad3e-e4ce1efbbb67",
-            "title": "India's GDP grew at fastest pace in 7 decades",
-            "keywords": [
-                "covid",
-                "data",
-                "decad",
-                "fastest",
-                "gdp",
-                "govt",
-                "grew",
-                "india",
-                "pac",
-                "post"
-            ],
-            "entity_signature": "IN:crisis:economics:economy",
-            "category": "Business",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-31T16:38:36.675053+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "India's GDP grew at fastest pace in 7 decades post-Covid, says govt data"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "HT Business"
             ]
         },
         {
@@ -1563,67 +2025,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Al Jazeera"
-            ]
-        },
-        {
-            "arc_id": "7299776a-d7a2-4868-a35e-1b11114dea07",
-            "title": "Trump to Raise Tariffs on Canadian Cars",
-            "keywords": [
-                "canadian",
-                "car",
-                "rais",
-                "reignit",
-                "tariff",
-                "trad",
-                "trump",
-                "war"
-            ],
-            "entity_signature": "CA:Donald:Donald Trump:ca:canada",
-            "category": "Business",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-31T22:29:19.294646+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "NYT Business"
-            ]
-        },
-        {
-            "arc_id": "e0886f1b-f5ee-46e1-afcd-9e75a58118fd",
-            "title": "In Greece, efforts grow to revive the craft of",
-            "keywords": [
-                "boat",
-                "build",
-                "craft",
-                "effort",
-                "greec",
-                "grow",
-                "reviv",
-                "traditional",
-                "wooden"
-            ],
-            "entity_signature": "GR:building:gr:greece",
-            "category": "National",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-31T22:29:19.294646+00:00",
-            "last_seen": "2026-12-31T22:29:19.294646+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "In Greece, efforts grow to revive the craft of traditional wooden boat-building"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "NPR News"
             ]
         },
         {
@@ -2081,40 +2482,6 @@
             "peak_velocity": 0.25,
             "sources_involved": [
                 "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "347b4f9a-65ab-471d-8580-c8fd4bf8b5ed",
-            "title": "Cubans tell of anxiety and fears over what could",
-            "keywords": [
-                "anxieti",
-                "cuban",
-                "fear",
-                "follow",
-                "strik",
-                "tell"
-            ],
-            "entity_signature": "CU:US:conflict:cu:cuba",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-31T08:22:04.422665+00:00",
-            "chapter_count": 4,
-            "chapter_titles": [
-                "Cubans tell of anxiety and fears over what could follow US strikes",
-                "On the ground in Cuba after US strikes",
-                "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-                "Who can hold the US accountable for the Havana strike?"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Al Jazeera",
-                "BBC News",
-                "BBC US",
-                "New York Times"
             ]
         },
         {
@@ -2825,383 +3192,6 @@
             ],
             "importance_trend": "rising",
             "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "f15a203f-a298-405d-a6b1-9fa83e47c0a8",
-            "title": "Hyderabad NY Eve restrictions | Hussain Sagar",
-            "keywords": [
-                "basi",
-                "clos",
-                "eve",
-                "expressway",
-                "flyover",
-                "hussain",
-                "hyderabad",
-                "need",
-                "open",
-                "pvnr"
-            ],
-            "entity_signature": "hyderabad ny eve restrictions | hussain sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, pvnr expressway:india regional stakeholders:open",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T08:22:04.422665+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Hyderabad NY Eve restrictions | Hussain Sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, PVNR Expressway open"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "5d898aa4-a703-4e27-889e-4716dd7cb391",
-            "title": "On-duty CRPF head constable hit by moving train",
-            "keywords": [
-                "constabl",
-                "crpf",
-                "delhi",
-                "die",
-                "duti",
-                "head",
-                "hit",
-                "hospital",
-                "mov",
-                "train"
-            ],
-            "entity_signature": "dies:health:hospital",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T08:22:04.422665+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "On-duty CRPF head constable hit by moving train in Delhi, dies in hospital"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "8c9b9d70-aa02-4bf4-a7c0-41768be9935f",
-            "title": "Sabarimala pilgrim killed in wild elephant attack",
-            "keywords": [
-                "attack",
-                "elephant",
-                "forest",
-                "kill",
-                "pilgrim",
-                "rout",
-                "sabarimala",
-                "wild"
-            ],
-            "entity_signature": "conflict:india regional stakeholders:killed",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-31T08:22:04.422665+00:00",
-            "last_seen": "2026-12-31T08:22:04.422665+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Sabarimala pilgrim killed in wild elephant attack on forest route"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Hindu"
-            ]
-        },
-        {
-            "arc_id": "1792f1c7-3ce7-4594-a1ba-c2d38cccbdde",
-            "title": "Taiwan Rejects Trump's Claim that Island is Part",
-            "keywords": [
-                "china",
-                "claim",
-                "island",
-                "part",
-                "reject",
-                "taiwan",
-                "trump"
-            ],
-            "entity_signature": "CN:TW:Donald:Donald Trump:china",
-            "category": "World",
-            "regions": [
-                "Asia-Pacific"
-            ],
-            "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 3,
-            "chapter_titles": [
-                "Taiwan Rejects Trump's Claim that Island is Part of China",
-                "Trump's Remarks on Taiwan Hint at Major Policy Change",
-                "Trump's Strike on Cuba Could Embolden China on Taiwan"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.5,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "5b06d6b7-4772-4009-a8e9-30b7a45d201b",
-            "title": "Explosions in south Beirut caused by factory",
-            "keywords": [
-                "beirut",
-                "caus",
-                "chemical",
-                "explosion",
-                "factori",
-                "hezbollah",
-                "reac",
-                "south"
-            ],
-            "entity_signature": "IL:LB:collective_faction:explosions in south beirut caused by factory chemical reaction, hezbollah says:hezbollah",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-28T08:45:09.794747+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-                "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.3,
-            "sources_involved": [
-                "Al Jazeera",
-                "France 24"
-            ]
-        },
-        {
-            "arc_id": "46641e46-6877-496e-8149-e8be6d4074b5",
-            "title": "Turkey says its Russian S-400 defence systems",
-            "keywords": [
-                "countri",
-                "defenc",
-                "left",
-                "russian",
-                "system",
-                "turkey"
-            ],
-            "entity_signature": "RU:TR:ru:russia:sovereign_stakeholder",
-            "category": "World",
-            "regions": [
-                "Middle East"
-            ],
-            "first_seen": "2026-12-30T13:01:39.780493+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Turkey says its Russian S-400 defence systems have left the country",
-                "Turkey removes Russian S-400s in major step towards ending US dispute"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "France 24",
-                "Reuters"
-            ]
-        },
-        {
-            "arc_id": "dfbc36d3-9a89-437c-8c67-be549f51d654",
-            "title": "Philomena Lee, whose search for her son inspired",
-            "keywords": [
-                "aged",
-                "die",
-                "film",
-                "inspir",
-                "lee",
-                "nominat",
-                "oscar",
-                "philomena",
-                "search",
-                "son"
-            ],
-            "entity_signature": "IE:aged 93:dies:ie",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 2,
-            "chapter_titles": [
-                "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-                "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "SCMP",
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "836e22f4-cae6-4c42-8b85-6d37b66511ab",
-            "title": "Economic hardship bites as Nigeria's president",
-            "keywords": [
-                "bit",
-                "economic",
-                "elec",
-                "hardship",
-                "nigeria",
-                "pain",
-                "president",
-                "seek"
-            ],
-            "entity_signature": "NG:economic hardship bites as nigeria's president 't-pain:election:ng",
-            "category": "World",
-            "regions": [
-                "Global"
-            ],
-            "first_seen": "2026-12-26T15:04:36.690323+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Economic hardship bites as Nigeria's president 'T-Pain' seeks re-election"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "7032e1bd-7e79-4f85-8c0b-4d22b4135afb",
-            "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North",
-            "keywords": [
-                "cuba",
-                "deploy",
-                "jong",
-                "kim",
-                "korea",
-                "long",
-                "missil",
-                "north",
-                "rang",
-                "strik"
-            ],
-            "entity_signature": "CU:KP:US:Jong:Kim",
-            "category": "World",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T05:11:30.135482+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "New York Times"
-            ]
-        },
-        {
-            "arc_id": "4883f4f4-270d-4ced-9426-16c47dadb607",
-            "title": "Gucci battles PR disaster after boss says top",
-            "keywords": [
-                "battl",
-                "boss",
-                "cow",
-                "customer",
-                "disaster",
-                "gucci",
-                "lik",
-                "milk",
-                "top"
-            ],
-            "entity_signature": "crisis:europe regional stakeholders:gucci battles pr disaster after boss says top customers 'milked like cows",
-            "category": "World",
-            "regions": [
-                "Europe"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Gucci battles PR disaster after boss says top customers 'milked like cows'"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.25,
-            "sources_involved": [
-                "The Guardian"
-            ]
-        },
-        {
-            "arc_id": "9046b5fa-c56b-44b8-ae16-f1d3b2a3ad7c",
-            "title": "Medical condition of three Indians injured in",
-            "keywords": [
-                "attack",
-                "condi",
-                "embassi",
-                "improv",
-                "indian",
-                "injur",
-                "medical",
-                "missil",
-                "saudi",
-                "three"
-            ],
-            "entity_signature": "IN:SA:attack:conflict:health",
-            "category": "National",
-            "regions": [
-                "India"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Medical condition of three Indians injured in Saudi missile attack improves: Embassy"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
-            "sources_involved": [
-                "Hindustan Times"
-            ]
-        },
-        {
-            "arc_id": "7941ab5e-0ebe-49af-a6ef-e9010afde73c",
-            "title": "Police remand of US national arrested in Jaipur",
-            "keywords": [
-                "arrest",
-                "child",
-                "extend",
-                "jaipur",
-                "nate",
-                "polic",
-                "pornographi",
-                "remand",
-                "three"
-            ],
-            "entity_signature": "US:arrested:collective_faction:jaipur",
-            "category": "National",
-            "regions": [
-                "North America"
-            ],
-            "first_seen": "2026-12-30T20:22:26.054171+00:00",
-            "last_seen": "2026-12-31T01:13:42.906223+00:00",
-            "chapter_count": 1,
-            "chapter_titles": [
-                "Police remand of US national arrested in Jaipur for child pornography extended by three days"
-            ],
-            "importance_trend": "rising",
-            "peak_velocity": 0.15,
             "sources_involved": [
                 "Hindustan Times"
             ]
